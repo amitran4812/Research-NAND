@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T08:23:33Z",
+ "updated": "2026-11-29T07:54:51Z",
  "quotes": [
   {
    "symbol": "MU",
@@ -7,7 +7,7 @@
    "price": 646.95,
    "change_pct": 7.6,
    "currency": "USD",
-   "as_of": "2026-11-28T08:23:32Z"
+   "as_of": "2026-11-29T07:54:50Z"
   },
   {
    "symbol": "005930.KS",
@@ -15,7 +15,7 @@
    "price": 179100.0,
    "change_pct": 4.55,
    "currency": "KRW",
-   "as_of": "2026-11-28T08:23:32Z"
+   "as_of": "2026-11-29T07:54:50Z"
   },
   {
    "symbol": "000660.KS",
@@ -23,7 +23,7 @@
    "price": 1110000.0,
    "change_pct": 5.41,
    "currency": "KRW",
-   "as_of": "2026-11-28T08:23:32Z"
+   "as_of": "2026-11-29T07:54:50Z"
   },
   {
    "symbol": "285A.T",
@@ -31,7 +31,7 @@
    "price": 8450.0,
    "change_pct": 8.86,
    "currency": "JPY",
-   "as_of": "2026-11-28T08:23:32Z"
+   "as_of": "2026-11-29T07:54:50Z"
   },
   {
    "symbol": "SNDK",
@@ -39,7 +39,7 @@
    "price": 85.36,
    "change_pct": -9.57,
    "currency": "USD",
-   "as_of": "2026-11-28T08:23:32Z"
+   "as_of": "2026-11-29T07:54:50Z"
   },
   {
    "symbol": "WDC",
@@ -47,7 +47,7 @@
    "price": 292.11,
    "change_pct": 7.22,
    "currency": "USD",
-   "as_of": "2026-11-28T08:23:32Z"
+   "as_of": "2026-11-29T07:54:50Z"
   },
   {
    "symbol": "STX",
@@ -55,7 +55,7 @@
    "price": 509.66,
    "change_pct": 7.9,
    "currency": "USD",
-   "as_of": "2026-11-28T08:23:32Z"
+   "as_of": "2026-11-29T07:54:50Z"
   },
   {
    "symbol": "TSM",
@@ -63,7 +63,7 @@
    "price": 353.34,
    "change_pct": 3.21,
    "currency": "USD",
-   "as_of": "2026-11-28T08:23:32Z"
+   "as_of": "2026-11-29T07:54:50Z"
   },
   {
    "symbol": "INTC",
@@ -71,7 +71,7 @@
    "price": 57.4,
    "change_pct": 5.38,
    "currency": "USD",
-   "as_of": "2026-11-28T08:23:32Z"
+   "as_of": "2026-11-29T07:54:50Z"
   },
   {
    "symbol": "NVDA",
@@ -79,7 +79,7 @@
    "price": 150.49,
    "change_pct": 0.8,
    "currency": "USD",
-   "as_of": "2026-11-28T08:23:32Z"
+   "as_of": "2026-11-29T07:54:50Z"
   },
   {
    "symbol": "AMD",
@@ -87,7 +87,7 @@
    "price": 424.54,
    "change_pct": 4.56,
    "currency": "USD",
-   "as_of": "2026-11-28T08:23:32Z"
+   "as_of": "2026-11-29T07:54:50Z"
   },
   {
    "symbol": "ASML",
@@ -95,7 +95,7 @@
    "price": 1325.82,
    "change_pct": 1.75,
    "currency": "USD",
-   "as_of": "2026-11-28T08:23:32Z"
+   "as_of": "2026-11-29T07:54:50Z"
   },
   {
    "symbol": "AMAT",
@@ -103,7 +103,7 @@
    "price": 322.04,
    "change_pct": 3.49,
    "currency": "USD",
-   "as_of": "2026-11-28T08:23:33Z"
+   "as_of": "2026-11-29T07:54:50Z"
   },
   {
    "symbol": "LRCX",
@@ -111,7 +111,7 @@
    "price": 192.69,
    "change_pct": 4.15,
    "currency": "USD",
-   "as_of": "2026-11-28T08:23:33Z"
+   "as_of": "2026-11-29T07:54:50Z"
   },
   {
    "symbol": "KLAC",
@@ -119,7 +119,7 @@
    "price": 140.86,
    "change_pct": 4.96,
    "currency": "USD",
-   "as_of": "2026-11-28T08:23:33Z"
+   "as_of": "2026-11-29T07:54:50Z"
   },
   {
    "symbol": "8035.T",
@@ -127,7 +127,7 @@
    "price": 8220.0,
    "change_pct": 4.43,
    "currency": "JPY",
-   "as_of": "2026-11-28T08:23:33Z"
+   "as_of": "2026-11-29T07:54:50Z"
   },
   {
    "symbol": "SNPS",
@@ -135,7 +135,7 @@
    "price": 420.07,
    "change_pct": 3.7,
    "currency": "USD",
-   "as_of": "2026-11-28T08:23:33Z"
+   "as_of": "2026-11-29T07:54:50Z"
   },
   {
    "symbol": "CDNS",
@@ -143,7 +143,7 @@
    "price": 303.91,
    "change_pct": 3.06,
    "currency": "USD",
-   "as_of": "2026-11-28T08:23:33Z"
+   "as_of": "2026-11-29T07:54:51Z"
   },
   {
    "symbol": "^SOX",
@@ -151,7 +151,7 @@
    "price": 9186.71,
    "change_pct": 4.69,
    "currency": "USD",
-   "as_of": "2026-11-28T08:23:33Z"
+   "as_of": "2026-11-29T07:54:51Z"
   }
  ]
 }
