@@ -1,6 +1,19 @@
 {
- "updated": "2026-11-29T07:54:53Z",
+ "updated": "2026-11-29T21:00:12Z",
  "items": [
+  {
+   "id": "9b10d928581c",
+   "title": "Kioxia's 80% Profit Margin: No Bonus Demands Amid Cooperative Labor Relations",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUzRDODJxeDdXbFZreC1aNFkxRmNPRDcyUHRiajlfazA1ZEszTUlyVmlTbkZyM2l4Z25jZmltajhYeFJoREJIRjhqSWdKLXlENHdQTTQxTDZadl9uOUVaOFZNUmtnbHA3SjRod2dEZUt4bGhTX2pWY1gwUXQ4QXhLSmcwOHI?oc=5",
+   "source": "조선일보",
+   "kind": "interview",
+   "thumbnail": null,
+   "description": "",
+   "published": "2026-11-29T15:37:59Z",
+   "topics": [
+    "nand"
+   ]
+  },
   {
    "id": "99dbe3403628",
    "title": "Huawei Advances AI Semiconductor Trio Amid U.S. Sanctions",
@@ -1155,17 +1168,6 @@
     "dram",
     "vlsi"
    ]
-  },
-  {
-   "id": "81ff4302a4d5",
-   "title": "[54] The Man Who Built OpenAI's First Chip",
-   "url": "https://www.youtube.com/watch?v=8s7uYtCM1bc",
-   "source": "TechTechPotato",
-   "kind": "video",
-   "thumbnail": "https://i1.ytimg.com/vi/8s7uYtCM1bc/hqdefault.jpg",
-   "description": "Today's sponsor is https://www.amtechmicro.com Richard Ho leads hardware at OpenAI. He joined Google's TPU program as one of its first engineers, built Anton supercomputers at D. E. Shaw before that, and now runs the team behind Jalapeño. He tells me how close he came to a…",
-   "published": "2026-09-30T13:10:53Z",
-   "topics": []
   }
  ],
  "courses": [
