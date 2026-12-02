@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T16:36:02Z",
+ "updated": "2026-12-02T11:23:15Z",
  "items": [
   {
    "id": "doi:10.1061/jpcfev.cfeng-5649",
@@ -606,6 +606,30 @@
    "week": "2026-W46"
   },
   {
+   "id": "openalex:W7237329521",
+   "title": "Onderzoek naar de dynamiek van lege ruimten in metalen verbindingen onder elektrisch-mechanische stimuli met behulp van op fysica gebaseerde modellen aangevuld met machinaal leren",
+   "abstract": "Electromigration (EM), stress induced voiding (SIV), stress migration (SM) and thermomigration (TM) have long been major reliability challenges for the microelectronics sector. Drastic increase of power densities and modern integration approaches have increased the intensity of electrical, mechanical and thermal stimuli that induce metallization voiding, thereby necessitating predictive physics-based models that can provide quantitative understanding of void dynamics. Nevertheless, the state of the art in physics-based void dynamics modelling is limited by simplifications due to the surfeit of involved phenomena and the computational cost associated with their comprehensive modelling. Therefore, such models have rarely been adopted by the industry where variability of involved fabrication parameters such as geometry and microstructure require highly efficient low-cost models for reliability predictions. To this aim, in this PhD an efficient and comprehensive physics-based void dynamics modelling framework will be developed which will simulate evolution and interaction of voids with electrical-mechanical stimuli and microstructure. Machine learning approaches will be employed to complement the standard numerical methods in favor of computational efficiency and thus applicability of the modelling framework. Experimental void dynamics analysis using in-situ microscopy will be used to calibrate and corroborate the simulation findings.",
+   "authors": [
+    "A. S. Saleh"
+   ],
+   "url": "https://lirias.kuleuven.be/handle/20.500.12942/797585",
+   "pdf": null,
+   "doi": null,
+   "venue": "Lirias (KU Leuven)",
+   "source": "OpenAlex",
+   "published": "2026-12-02T00:00:00Z",
+   "cited_by": 0,
+   "field": "Materials Science",
+   "search_topic": "interconnects",
+   "hub": "device",
+   "topics": [
+    "reliability"
+   ],
+   "companies": [],
+   "first_seen": "2026-12-02T11:22:24Z",
+   "week": "2026-W49"
+  },
+  {
    "id": "doi:10.1145/3829333.3847891",
    "title": "Where Should It Belong? Context-Aware Physical Object Arrangement in Mixed Reality",
    "abstract": "Existing mixed reality (MR) object placement methods primarily consider geometric constraints and scene semantics but do not explicitly account for user characteristics or task intent. We present an interactive MR system that provides virtual guidance for arranging physical objects by integrating geometric scene perception with a multi-agent large language model framework. The system identifies valid supporting surfaces, recognizes the target object, recommends a suitable placement based on user characteristics and task intent, and provides a rationale for its recommendation. It also updates its workspace representation after each placement to support sequential object arrangement. We implement the system on a Samsung Galaxy XR headset. A preliminary user study suggests that the system can provide context-aware placement guidance in dynamic workspaces.",
@@ -869,7 +893,7 @@
    "cited_by": 0,
    "s2_url": "https://www.semanticscholar.org/paper/1f133dd70b821a175f6d1c76a7c98c5dc8614aaa",
    "s2_fields": [],
-   "search_topic": "process",
+   "search_topic": "emerging-memory",
    "hub": "device",
    "topics": [
     "emerging-memory",
@@ -2774,8 +2798,8 @@
     "vlsi"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/26452f88db89719b860f68e03ce1e2ee696cb806",
    "first_seen": "2026-11-14T11:05:09Z",
+   "s2_url": "https://www.semanticscholar.org/paper/26452f88db89719b860f68e03ce1e2ee696cb806",
    "week": "2026-W49"
   },
   {
@@ -4201,37 +4225,6 @@
    "image": "https://arxiv.org/html/2611.41148/2611.41148v1/figures/MoCap_comparison_TS.png"
   },
   {
-   "id": "arxiv:2611.41132",
-   "arxiv_id": "2611.41132",
-   "title": "Lattice: Alleviating the Shared-Channel Bottleneck in Solid-State Drives to Enable Scalable In-Flash Processing",
-   "abstract": "Data-intensive applications spend significant time and energy moving large volumes of data between storage, memory, and processing units. In-flash processing (IFP) reduces these costs by computing inside NAND flash chips, where datasets reside. Prior IFP techniques distribute computation across chips and aggregate partial results. However, two bottlenecks limit IFP's scalability in solid-state drives (SSDs). First, shared channels serialize transfers. While adding chips increases compute parallelism, channel bandwidth remains fixed. Second, every partial result passes through the SSD controller, increasing aggregation latency and energy. Prior network-in-SSD architectures provide more paths but still rely on controller-orchestrated transfers and lack in-network aggregation. We propose Lattice, a lightweight IFP architecture that enables flash chips to exchange and aggregate partial results directly. Lattice is based on three key ideas. First, Lattice places an IFP-aware router next to each flash chip and connects neighboring routers via short, high-speed links. Second, IFP-aware communication primitives support operand distribution, synchronization, and in-network aggregation. Third, Lattice performs complex computations (e.g., matrix multiplication) across flash chips and simple non-linear operations (e.g., masking) in routers during transfer. We reformulate general matrix-matrix multiplication (GEMM) and convolution as distributed vector-scalar multiplications that map efficiently to IFP primitives. Across five GEMM- (convolution-) intensive machine learning workloads, Lattice outperforms IFP on a state-of-the-art network-in-SSD architecture by 2.6x (2.5x) and reduces energy consumption by 1.3x (1.7x) on average. Each router chip adds printed circuit board area equal to 8% of a flash die's footprint and consumes 2.2 mW. Each link consumes 1.08 mW during a 4 KB page transfer.",
-   "authors": [
-    "Rakesh Nadig",
-    "Manos Frouzakis",
-    "Nika Mansouri Ghiasi",
-    "Yonggon Park",
-    "Mayank Kabra",
-    "Sahand Divsalar",
-    "Harshita Gupta",
-    "Andreas Kosmas Kakolyris"
-   ],
-   "url": "https://arxiv.org/abs/2611.41132",
-   "pdf": "https://arxiv.org/pdf/2611.41132v1",
-   "doi": null,
-   "venue": "arXiv cs.AR",
-   "source": "arXiv",
-   "published": "2026-11-30T13:06:03Z",
-   "search_topic": "nand",
-   "hub": "device",
-   "topics": [
-    "nand"
-   ],
-   "companies": [],
-   "first_seen": "2026-12-01T16:34:17Z",
-   "week": "2026-W49",
-   "image": "https://arxiv.org/html/2611.41132/2611.41132v1/motivation.png"
-  },
-  {
    "id": "arxiv:2611.41125",
    "arxiv_id": "2611.41125",
    "title": "Biomedical Evidence Conflicts: A Dataset and Benchmark for Multi-Source Question Answering",
@@ -4802,37 +4795,6 @@
    "image": ""
   },
   {
-   "id": "arxiv:2611.40587",
-   "arxiv_id": "2611.40587",
-   "title": "Soft Error Susceptibility of 4F2 DRAM and FeRAM: Roles of Cell Structure and Storage Mechanism",
-   "abstract": "Aggressive density scaling toward $4F^2$ vertical memory architectures introduces new radiation-reliability challenges, particularly as emerging memory technologies adopt fundamentally different storage and sensing mechanisms. This work systematically investigates heavy-ion-induced single-event effects in conventional 1T-1C or capacitorless 2T-0C DRAM, and single- and multi-capacitor ferroelectric RAM using experimentally calibrated 3D TCAD and mixed-mode simulations. Strike-induced floating-body effects are identified as a key mechanism enabling unintended charge transfer under nonzero drain-source bias. Our study finds that the density advantage of capacitorless DRAM comes at the expense of radiation resilience, exhibiting approximately an order-of-magnitude lower linear energy transfer upset threshold than 1T-1C DRAM (sub-1 versus $\\leq$6 MeV$\\cdot$cm$^2$/mg). While polarization-based storage in FeRAM prevents upsets at values up to 200 MeV$\\cdot$cm$^2$/mg under zero-bias hold, half-selected cell operations can introduce vulnerabilities that reduce this threshold to $\\sim$ 15 MeV$\\cdot$cm$^2$/mg. Material properties, operating biases, and capacitor geometry are identified as key design parameters governing polarization disturbance. Furthermore, vertical ferroelectric capacitor stacking simultaneously improves memory density and radiation resilience by increasing the effective storage-node capacitance. These findings establish device- and architecture-level guidelines for jointly optimizing memory density and radiation resilience.",
-   "authors": [
-    "Rudra Biswas",
-    "Jiahui Duan",
-    "Rajiv Joshi",
-    "Kai Ni",
-    "Vijaykrishnan Narayanan"
-   ],
-   "url": "https://arxiv.org/abs/2611.40587",
-   "pdf": "https://arxiv.org/pdf/2611.40587v1",
-   "doi": null,
-   "venue": "arXiv cs.ET",
-   "source": "arXiv",
-   "published": "2026-11-30T07:09:10Z",
-   "search_topic": "dram",
-   "hub": "device",
-   "topics": [
-    "dram",
-    "emerging-memory",
-    "dielectrics",
-    "reliability"
-   ],
-   "companies": [],
-   "first_seen": "2026-12-01T16:34:17Z",
-   "week": "2026-W49",
-   "image": "https://arxiv.org/html/2611.40587/2611.40587v1/Fig_1_mod.png"
-  },
-  {
    "id": "arxiv:2611.40538",
    "arxiv_id": "2611.40538",
    "title": "Let2Gain: Efficient LLM Inference on 2.5D Chiplet Architecture using 2T Gain-Cell Memory",
@@ -4984,37 +4946,6 @@
    "image": "https://arxiv.org/html/2611.40474/2611.40474v1/LLM-EBG_flowchart_EN.png"
   },
   {
-   "id": "arxiv:2611.40457",
-   "arxiv_id": "2611.40457",
-   "title": "TAMER: Taming Write Amplification and Wear to Extend High-Bandwidth Flash Lifetime for LLM Serving",
-   "abstract": "High-bandwidth flash (HBF) offers read bandwidth comparable to that of high-bandwidth memory at a much higher capacity, enough to hold the weights and the key-value (KV) cache of large language models (LLMs). However, flash wears out after a limited number of program/erase cycles, and HBF is integrated into the package and cannot be replaced, so wear leveling is essential for HBF-based LLM serving systems. Yet no existing HBF design provides it, and the device fails far earlier than its erase budget allows, because per-request KV eviction amplifies writes, block selection ignores erase counts, and the blocks that hold weights are never erased. To address these challenges, we propose TAMER, the first runtime-level wear-leveling framework for HBF without hardware flash translation layer, which requires no hardware modification, removes almost all write amplification with session packing and garbage collection, and evens out wear with wear-aware block selection. Moreover, TAMER introduces periodic weight-KV rotation to migrate static weights onto heavily worn blocks, allowing all blocks to evenly share the erase budget. Evaluations across four LLMs and four production traces show that TAMER reduces write amplification to at most 1.01 and extends HBF lifetime by 8.5$\\times$ to 123.1$\\times$ with negligible overhead, demonstrating the strong potential of durable HBF-based next-generation AI infrastructure.",
-   "authors": [
-    "Yi Sun",
-    "Weikai Xu",
-    "Shuzhang Zhong",
-    "Xin Fan",
-    "Qi Liu",
-    "Tongbin Zhao",
-    "Meng Li",
-    "Yuan Xie"
-   ],
-   "url": "https://arxiv.org/abs/2611.40457",
-   "pdf": "https://arxiv.org/pdf/2611.40457v1",
-   "doi": null,
-   "venue": "arXiv cs.AR",
-   "source": "arXiv",
-   "published": "2026-11-30T05:12:48Z",
-   "search_topic": "dram",
-   "hub": "device",
-   "topics": [
-    "hbf"
-   ],
-   "companies": [],
-   "first_seen": "2026-12-01T16:34:17Z",
-   "week": "2026-W49",
-   "image": ""
-  },
-  {
    "id": "arxiv:2611.40443",
    "arxiv_id": "2611.40443",
    "title": "Vision Transformers Need Separated Local and Global Information Processing",
@@ -5089,7 +5020,8 @@
    ],
    "companies": [],
    "first_seen": "2026-12-01T16:34:17Z",
-   "week": "2026-W49"
+   "week": "2026-W49",
+   "image": "https://arxiv.org/html/2611.40418/2611.40418v1/atcpaper_pp.png"
   },
   {
    "id": "arxiv:2611.40407",
@@ -5119,7 +5051,8 @@
    ],
    "companies": [],
    "first_seen": "2026-12-01T16:34:17Z",
-   "week": "2026-W49"
+   "week": "2026-W49",
+   "image": "https://arxiv.org/html/2611.40407/2611.40407v1/elemental_scorecard_qet.png"
   },
   {
    "id": "arxiv:2611.40397",
@@ -5148,7 +5081,8 @@
    ],
    "companies": [],
    "first_seen": "2026-12-01T16:34:17Z",
-   "week": "2026-W49"
+   "week": "2026-W49",
+   "image": "https://arxiv.org/html/2611.40397/2611.40397v1/title_mosaic.png"
   },
   {
    "id": "arxiv:2611.40336",
@@ -5173,7 +5107,8 @@
    ],
    "companies": [],
    "first_seen": "2026-12-01T16:34:17Z",
-   "week": "2026-W49"
+   "week": "2026-W49",
+   "image": ""
   },
   {
    "id": "arxiv:2611.40287",
@@ -5201,7 +5136,8 @@
    ],
    "companies": [],
    "first_seen": "2026-12-01T16:34:17Z",
-   "week": "2026-W49"
+   "week": "2026-W49",
+   "image": "https://arxiv.org/html/2611.40287/2611.40287v1/task.png"
   },
   {
    "id": "arxiv:2611.40272",
@@ -5228,7 +5164,8 @@
    ],
    "companies": [],
    "first_seen": "2026-12-01T16:34:17Z",
-   "week": "2026-W49"
+   "week": "2026-W49",
+   "image": "https://arxiv.org/html/2611.40272/2611.40272v1/performance.png"
   },
   {
    "id": "arxiv:2611.40245",
@@ -5257,7 +5194,8 @@
    ],
    "companies": [],
    "first_seen": "2026-12-01T16:34:17Z",
-   "week": "2026-W49"
+   "week": "2026-W49",
+   "image": "https://arxiv.org/html/2611.40245/2611.40245v1/Fig1.png"
   },
   {
    "id": "arxiv:2611.40234",
@@ -5283,7 +5221,8 @@
    ],
    "companies": [],
    "first_seen": "2026-12-01T16:34:17Z",
-   "week": "2026-W49"
+   "week": "2026-W49",
+   "image": "https://arxiv.org/html/2611.40234/2611.40234v1/figures/MEROS_main_figure_20261116_v41.png"
   },
   {
    "id": "arxiv:2611.40230",
@@ -5313,7 +5252,8 @@
    ],
    "companies": [],
    "first_seen": "2026-12-01T16:34:17Z",
-   "week": "2026-W49"
+   "week": "2026-W49",
+   "image": "https://arxiv.org/html/2611.40230/2611.40230v1/figure6_lobe_transfer.png"
   },
   {
    "id": "arxiv:2611.40218",
@@ -5337,7 +5277,8 @@
    ],
    "companies": [],
    "first_seen": "2026-12-01T16:34:17Z",
-   "week": "2026-W49"
+   "week": "2026-W49",
+   "image": ""
   },
   {
    "id": "arxiv:2611.40194",
@@ -5363,7 +5304,8 @@
    ],
    "companies": [],
    "first_seen": "2026-12-01T16:34:17Z",
-   "week": "2026-W49"
+   "week": "2026-W49",
+   "image": "https://arxiv.org/html/2611.40194/2611.40194v1/fig7_fingerprint_heatmaps_belief_qwen.png"
   },
   {
    "id": "arxiv:2611.40182",
@@ -5392,7 +5334,8 @@
     "Nvidia"
    ],
    "first_seen": "2026-12-01T16:34:17Z",
-   "week": "2026-W49"
+   "week": "2026-W49",
+   "image": ""
   },
   {
    "id": "doi:10.1145/3829340.3842371",
@@ -5685,6 +5628,42 @@
    "week": "2026-W49"
   },
   {
+   "id": "arxiv:2611.40457",
+   "title": "TAMER: Taming Write Amplification and Wear to Extend High-Bandwidth Flash Lifetime for LLM Serving",
+   "abstract": "High-bandwidth flash (HBF) offers read bandwidth comparable to that of high-bandwidth memory at a much higher capacity, enough to hold the weights and the key-value (KV) cache of large language models (LLMs). However, flash wears out after a limited number of program/erase cycles, and HBF is integrated into the package and cannot be replaced, so wear leveling is essential for HBF-based LLM serving systems. Yet no existing HBF design provides it, and the device fails far earlier than its erase budget allows, because per-request KV eviction amplifies writes, block selection ignores erase counts, and the blocks that hold weights are never erased. To address these challenges, we propose TAMER, the first runtime-level wear-leveling framework for HBF without hardware flash translation layer, which requires no hardware modification, removes almost all write amplification with session packing and garbage collection, and evens out wear with wear-aware block selection. Moreover, TAMER introduces periodic weight-KV rotation to migrate static weights onto heavily worn blocks, allowing all blocks to evenly share the erase budget. Evaluations across four LLMs and four production traces show that TAMER reduces write amplification to at most 1.01 and extends HBF lifetime by 8.5$\\times$ to 123.1$\\times$ with negligible overhead, demonstrating the strong potential of durable HBF-based next-generation AI infrastructure.",
+   "authors": [
+    "Yi Sun",
+    "Wei-Kai Xu",
+    "Shu-Zhang Zhong",
+    "Xin Fan",
+    "Qi Liu",
+    "Tong Zhao",
+    "Meng Li",
+    "Yuan Xie"
+   ],
+   "url": "https://arxiv.org/abs/2611.40457",
+   "pdf": "https://arxiv.org/pdf/2611.40457v1",
+   "doi": null,
+   "venue": "arXiv",
+   "source": "Semantic Scholar",
+   "published": "2026-11-30T00:00:00Z",
+   "cited_by": 0,
+   "s2_url": "https://www.semanticscholar.org/paper/6ead50465b4b131a1ffc987f15d492446cbfa02a",
+   "s2_fields": [
+    "Computer Science"
+   ],
+   "search_topic": "hbf",
+   "hub": "device",
+   "topics": [
+    "hbf"
+   ],
+   "companies": [],
+   "image": "",
+   "arxiv_id": "2611.40457",
+   "first_seen": "2026-12-01T16:34:17Z",
+   "week": "2026-W49"
+  },
+  {
    "id": "doi:10.25442/hku.34801872",
    "title": "Supporting data for “Bridging the Computational Duality: A Co-Designed RRAM-based CIM and Streaming-Centric Architecture for Efficient Mamba Inference”",
    "abstract": "The emergence of Mamba-2 and other sub-quadratic state space models (SSMs) represents a fundamental shift in sequence modeling, offering linear-time inference that overcomes the O(N^2) computational bottleneck of Transformers. However, Mamba-2 introduces a pronounced computational duality—memory-bound matrix vector multiplications (MVMs) in its projection layers coexist with compute-bound, strictly recurrent state updates in its selective SSM core—that exposes deep structural mismatches with existing hardware. Von Neumann architectures such as Graphics Processing Units (GPUs) suffer from the memory wall during projection operations, while conventional hybrid Compute-in-Memory (CIM) accelerators, which assign Resistive Random-Access Memory (RRAM)-based MVMs and digital state-update logic to separate processing islands, retain a store-and-forward dataflow paradigm that introduces synchronous stalls and excessive buffer overhead—a suite of pathologies this thesis terms the dataflow crisis. This thesis presents MamCIMFlow, a hardware architecture co-designed specifically for efficient Mamba-2 inference that resolves the dataflow crisis by erasing the architectural boundary between the projection and SSM computational phases. The architecture’s primary contribution is the State Space Streaming (SSS) unit, a three-stage hardware pipeline—comprising the Input Expansion Processing Element (IEPE), the Hidden State Processing Element (HSPE), and the Output Contraction Processing Element (OCPE)—that directly instantiates Mamba-2’s state transition equations as dedicated digital logic. The HSPE incorporates a look-ahead mechanism that pre-computes the decay term for the subsequent token during the current token’s processing cycle, effectively decoupling the recurrent dependency that would otherwise serialize the pipeline and degrade throughput. Complementing the SSS unit, this thesis introduces a streaming-centric redesign of the RRAM-CIM frontend. Weight matrices are partitioned into six semantically distinct groups corresponding to the projection targets of Mamba-2’s input, B, C, discretization, gating, and output pathways. Each group operates as a controller-activated, synchronized streaming source: upon receiving the input token orchestrated by the controller, the RRAM arrays produce result vectors whose output cadence is co-designed to match the consumption rate of the SSS pipeline, thereby bypassing intermediate buffering and fine-grained programmatic orchestration of internal data transfers. Non-linear activation functions and quantization are absorbed into the RRAM peripheral circuitry, delivering fully formatted streams that eliminate the intermediate staging Static Random Access Memory (SRAM) buffers. A dedicated ∆ Processing Unit handles the Zero-Order Hold discretization of the state transition matrix, providing the SSS unit with pre-discretized parameters on a per-token basis. Experimental evaluation demonstrates that MamCIMFlow achieves a peak throughput improvement of 14.1× over an NVIDIA RTX 4090 GPU and 2.29× over a conventional RRAM-CIM baseline. Energy efficiency improvements reach 319.3× and 3.43× over the respective baselines. Separately, an SSM-related SRAM ablation against a controlled store-and-forward variant—with matched RRAM mapping and comparably efficient post-processing—shows an average per-block capacity reduction of 65.7% across five Mamba configurations. These results validate the core design philosophy: achieving efficient Mamba-2 inference requires co-designing the memory subsystem and the arithmetic pipeline as a unified streaming system rather than composing independently optimized modules.",
@@ -5738,6 +5717,42 @@
    ],
    "companies": [],
    "first_seen": "2026-11-19T07:53:58Z",
+   "week": "2026-W49"
+  },
+  {
+   "id": "arxiv:2611.40587",
+   "title": "Soft Error Susceptibility of 4F2 DRAM and FeRAM: Roles of Cell Structure and Storage Mechanism",
+   "abstract": "Aggressive density scaling toward $4F^2$ vertical memory architectures introduces new radiation-reliability challenges, particularly as emerging memory technologies adopt fundamentally different storage and sensing mechanisms. This work systematically investigates heavy-ion-induced single-event effects in conventional 1T-1C or capacitorless 2T-0C DRAM, and single- and multi-capacitor ferroelectric RAM using experimentally calibrated 3D TCAD and mixed-mode simulations. Strike-induced floating-body effects are identified as a key mechanism enabling unintended charge transfer under nonzero drain-source bias. Our study finds that the density advantage of capacitorless DRAM comes at the expense of radiation resilience, exhibiting approximately an order-of-magnitude lower linear energy transfer upset threshold than 1T-1C DRAM (sub-1 versus $\\leq$6 MeV$\\cdot$cm$^2$/mg). While polarization-based storage in FeRAM prevents upsets at values up to 200 MeV$\\cdot$cm$^2$/mg under zero-bias hold, half-selected cell operations can introduce vulnerabilities that reduce this threshold to $\\sim$ 15 MeV$\\cdot$cm$^2$/mg. Material properties, operating biases, and capacitor geometry are identified as key design parameters governing polarization disturbance. Furthermore, vertical ferroelectric capacitor stacking simultaneously improves memory density and radiation resilience by increasing the effective storage-node capacitance. These findings establish device- and architecture-level guidelines for jointly optimizing memory density and radiation resilience.",
+   "authors": [
+    "Rudra Biswas",
+    "Jia-Hui Duan",
+    "R. Joshi",
+    "K. Ni",
+    "V. Narayanan"
+   ],
+   "url": "https://arxiv.org/abs/2611.40587",
+   "pdf": "https://arxiv.org/pdf/2611.40587v1",
+   "doi": null,
+   "venue": "arXiv",
+   "source": "Semantic Scholar",
+   "published": "2026-11-30T00:00:00Z",
+   "cited_by": 0,
+   "s2_url": "https://www.semanticscholar.org/paper/55e8eef6338d2db6ffa8c57ac6374f0239852f12",
+   "s2_fields": [
+    "Computer Science"
+   ],
+   "search_topic": "emerging-memory",
+   "hub": "device",
+   "topics": [
+    "dram",
+    "emerging-memory",
+    "dielectrics",
+    "reliability"
+   ],
+   "companies": [],
+   "image": "https://arxiv.org/html/2611.40587/2611.40587v1/Fig_1_mod.png",
+   "arxiv_id": "2611.40587",
+   "first_seen": "2026-12-01T16:34:17Z",
    "week": "2026-W49"
   },
   {
@@ -5974,6 +5989,7 @@
     "process"
    ],
    "companies": [],
+   "s2_url": "https://www.semanticscholar.org/paper/56f5527ce43d911d7a2fcf8e6244faf85919813e",
    "first_seen": "2026-12-01T16:34:17Z",
    "week": "2026-W49"
   },
@@ -6255,6 +6271,42 @@
    "companies": [],
    "first_seen": "2026-11-18T21:02:25Z",
    "field": "Computer Science",
+   "week": "2026-W49"
+  },
+  {
+   "id": "arxiv:2611.41132",
+   "title": "Lattice: Alleviating the Shared-Channel Bottleneck in Solid-State Drives to Enable Scalable In-Flash Processing",
+   "abstract": "Data-intensive applications spend significant time and energy moving large volumes of data between storage, memory, and processing units. In-flash processing (IFP) reduces these costs by computing inside NAND flash chips, where datasets reside. Prior IFP techniques distribute computation across chips and aggregate partial results. However, two bottlenecks limit IFP's scalability in solid-state drives (SSDs). First, shared channels serialize transfers. While adding chips increases compute parallelism, channel bandwidth remains fixed. Second, every partial result passes through the SSD controller, increasing aggregation latency and energy. Prior network-in-SSD architectures provide more paths but still rely on controller-orchestrated transfers and lack in-network aggregation. We propose Lattice, a lightweight IFP architecture that enables flash chips to exchange and aggregate partial results directly. Lattice is based on three key ideas. First, Lattice places an IFP-aware router next to each flash chip and connects neighboring routers via short, high-speed links. Second, IFP-aware communication primitives support operand distribution, synchronization, and in-network aggregation. Third, Lattice performs complex computations (e.g., matrix multiplication) across flash chips and simple non-linear operations (e.g., masking) in routers during transfer. We reformulate general matrix-matrix multiplication (GEMM) and convolution as distributed vector-scalar multiplications that map efficiently to IFP primitives. Across five GEMM- (convolution-) intensive machine learning workloads, Lattice outperforms IFP on a state-of-the-art network-in-SSD architecture by 2.6x (2.5x) and reduces energy consumption by 1.3x (1.7x) on average. Each router chip adds printed circuit board area equal to 8% of a flash die's footprint and consumes 2.2 mW. Each link consumes 1.08 mW during a 4 KB page transfer.",
+   "authors": [
+    "Rakesh Nadig",
+    "Manos Frouzakis",
+    "Nika Mansouri-Ghiasi",
+    "Yonggon Park",
+    "Mayank Kabra",
+    "Sahand Divsalar",
+    "Harshita Gupta",
+    "Andreas Kosmas Kakolyris"
+   ],
+   "url": "https://arxiv.org/abs/2611.41132",
+   "pdf": "https://arxiv.org/pdf/2611.41132v1",
+   "doi": null,
+   "venue": "arXiv",
+   "source": "Semantic Scholar",
+   "published": "2026-11-30T00:00:00Z",
+   "cited_by": 0,
+   "s2_url": "https://www.semanticscholar.org/paper/2e4c9c6852e8d64bccba89dff19c9eb3e0332697",
+   "s2_fields": [
+    "Computer Science"
+   ],
+   "search_topic": "nand",
+   "hub": "device",
+   "topics": [
+    "nand"
+   ],
+   "companies": [],
+   "image": "https://arxiv.org/html/2611.41132/2611.41132v1/motivation.png",
+   "arxiv_id": "2611.41132",
+   "first_seen": "2026-12-01T16:34:17Z",
    "week": "2026-W49"
   },
   {
@@ -7082,8 +7134,8 @@
    "companies": [
     "TSMC"
    ],
-   "s2_url": "https://www.semanticscholar.org/paper/f72bb14785917e3f5606cf0fc6dea09aa939246d",
    "first_seen": "2026-11-14T11:05:09Z",
+   "s2_url": "https://www.semanticscholar.org/paper/f72bb14785917e3f5606cf0fc6dea09aa939246d",
    "week": "2026-W49"
   },
   {
@@ -7146,7 +7198,8 @@
    ],
    "companies": [],
    "first_seen": "2026-12-01T16:34:17Z",
-   "week": "2026-W48"
+   "week": "2026-W48",
+   "image": ""
   },
   {
    "id": "arxiv:2611.40122",
@@ -7174,7 +7227,8 @@
    ],
    "companies": [],
    "first_seen": "2026-12-01T16:34:17Z",
-   "week": "2026-W48"
+   "week": "2026-W48",
+   "image": "https://arxiv.org/html/2611.40122/2611.40122v1/figures/fig1/300444937_default_019_k1_attempt_000_ref_020.png"
   },
   {
    "id": "arxiv:2611.40112",
@@ -7200,7 +7254,8 @@
    ],
    "companies": [],
    "first_seen": "2026-12-01T16:34:17Z",
-   "week": "2026-W48"
+   "week": "2026-W48",
+   "image": "https://arxiv.org/html/2611.40112/2611.40112v1/figure_paper.png"
   },
   {
    "id": "arxiv:2611.40109",
@@ -7223,7 +7278,8 @@
    ],
    "companies": [],
    "first_seen": "2026-12-01T16:34:17Z",
-   "week": "2026-W48"
+   "week": "2026-W48",
+   "image": ""
   },
   {
    "id": "arxiv:2611.40049",
@@ -7252,7 +7308,8 @@
    ],
    "companies": [],
    "first_seen": "2026-12-01T16:34:17Z",
-   "week": "2026-W48"
+   "week": "2026-W48",
+   "image": "https://arxiv.org/html/2611.40049/2611.40049v1/fig_overview.png"
   },
   {
    "id": "arxiv:2611.40007",
@@ -7282,7 +7339,8 @@
    ],
    "companies": [],
    "first_seen": "2026-12-01T16:34:17Z",
-   "week": "2026-W48"
+   "week": "2026-W48",
+   "image": "https://arxiv.org/html/2611.40007/2611.40007v1/weighted_score_overview.png"
   },
   {
    "id": "arxiv:2611.40001",
@@ -7309,38 +7367,8 @@
    ],
    "companies": [],
    "first_seen": "2026-12-01T16:34:17Z",
-   "week": "2026-W48"
-  },
-  {
-   "id": "arxiv:2611.39751",
-   "arxiv_id": "2611.39751",
-   "title": "HBFWeave: Coordinating DRAM and High Bandwidth Flash for Sparse LLM Inference",
-   "abstract": "Long-context sparse attention reduces computation and read traffic, but the full KV cache must still be stored. High-bandwidth Flash (HBF) provides the needed capacity, but irregular sparse KV accesses can waste data in Flash page reads and cause plane imbalance. Continuous KV writes can stall reads during Flash program and stress endurance. To address these challenges, we present HBFWeave, a mixed DRAM-HBF system. It replaces a few Flash dies with DRAM to cache frequently reused KV pages while retaining most Flash capacity and read bandwidth. HBFWeave uses reuse-aware admission to reduce Flash reads within this cache budget and ready-plane scheduling to serve residual misses without waiting behind busy planes. Read-prioritized program waves and request-grouped blocks further limit write interference and garbage-collection (GC) copying. Across four sparse models and 16 workloads, HBFWeave achieves an average throughput speedup of 2.65$\\times$ and P50/P90 TPOT speedups of 2.55$\\times$/3.81$\\times$ over HBF-only.",
-   "authors": [
-    "Tenghao Zhao",
-    "Shuzhang Zhong",
-    "HongKai Liao",
-    "Zizhuo Fu",
-    "Tongbin Zhao",
-    "Yifan Zhou",
-    "Weikai Xu",
-    "Meng Li"
-   ],
-   "url": "https://arxiv.org/abs/2611.39751",
-   "pdf": "https://arxiv.org/pdf/2611.39751v1",
-   "doi": null,
-   "venue": "arXiv cs.AR",
-   "source": "arXiv",
-   "published": "2026-11-29T15:14:08Z",
-   "search_topic": "dram",
-   "hub": "device",
-   "topics": [
-    "dram",
-    "hbf"
-   ],
-   "companies": [],
-   "first_seen": "2026-12-01T16:34:17Z",
-   "week": "2026-W48"
+   "week": "2026-W48",
+   "image": ""
   },
   {
    "id": "arxiv:2611.39308",
@@ -7368,7 +7396,8 @@
    ],
    "companies": [],
    "first_seen": "2026-12-01T16:34:17Z",
-   "week": "2026-W48"
+   "week": "2026-W48",
+   "image": "https://arxiv.org/html/2611.39308/2611.39308v2/flow.png"
   },
   {
    "id": "arxiv:2611.39251",
@@ -7621,6 +7650,7 @@
     "vlsi"
    ],
    "companies": [],
+   "s2_url": "https://www.semanticscholar.org/paper/e5285e3420ee3e72453f2bdb79e8c49a314a580f",
    "first_seen": "2026-12-01T03:12:21Z",
    "week": "2026-W48"
   },
@@ -7759,6 +7789,7 @@
     "reliability"
    ],
    "companies": [],
+   "s2_url": "https://www.semanticscholar.org/paper/5b588d606ca1711b7722af7ccd84d924e2745009",
    "first_seen": "2026-12-01T03:12:21Z",
    "week": "2026-W48"
   },
@@ -7812,6 +7843,43 @@
    "companies": [],
    "first_seen": "2026-12-01T03:12:21Z",
    "week": "2026-W48"
+  },
+  {
+   "id": "arxiv:2611.39751",
+   "title": "HBFWeave: Coordinating DRAM and High Bandwidth Flash for Sparse LLM Inference",
+   "abstract": "Long-context sparse attention reduces computation and read traffic, but the full KV cache must still be stored. High-bandwidth Flash (HBF) provides the needed capacity, but irregular sparse KV accesses can waste data in Flash page reads and cause plane imbalance. Continuous KV writes can stall reads during Flash program and stress endurance. To address these challenges, we present HBFWeave, a mixed DRAM-HBF system. It replaces a few Flash dies with DRAM to cache frequently reused KV pages while retaining most Flash capacity and read bandwidth. HBFWeave uses reuse-aware admission to reduce Flash reads within this cache budget and ready-plane scheduling to serve residual misses without waiting behind busy planes. Read-prioritized program waves and request-grouped blocks further limit write interference and garbage-collection (GC) copying. Across four sparse models and 16 workloads, HBFWeave achieves an average throughput speedup of 2.65$\\times$ and P50/P90 TPOT speedups of 2.55$\\times$/3.81$\\times$ over HBF-only.",
+   "authors": [
+    "Teng-Hao Zhao",
+    "Shu-Zhang Zhong",
+    "Hong-Kai Liao",
+    "Zi-Zhuo Fu",
+    "Tong Zhao",
+    "Yi-Fan Zhou",
+    "Wei-Kai Xu",
+    "Meng Li"
+   ],
+   "url": "https://arxiv.org/abs/2611.39751",
+   "pdf": "https://arxiv.org/pdf/2611.39751v1",
+   "doi": null,
+   "venue": "arXiv",
+   "source": "Semantic Scholar",
+   "published": "2026-11-29T00:00:00Z",
+   "cited_by": 0,
+   "s2_url": "https://www.semanticscholar.org/paper/07de2cae6f325591ea7715b554a726375f3b9e09",
+   "s2_fields": [
+    "Computer Science"
+   ],
+   "search_topic": "hbf",
+   "hub": "device",
+   "topics": [
+    "dram",
+    "hbf"
+   ],
+   "companies": [],
+   "arxiv_id": "2611.39751",
+   "first_seen": "2026-12-01T16:34:17Z",
+   "week": "2026-W48",
+   "image": "https://arxiv.org/html/2611.39751/2611.39751v1/sparse-workload-access-fp8.png"
   },
   {
    "id": "doi:10.1002/adma.75877",
@@ -8145,36 +8213,6 @@
    "first_seen": "2026-12-01T03:12:21Z",
    "week": "2026-W48",
    "image": "https://arxiv.org/html/2611.38843/2611.38843v1/figures/mnist_grid.png"
-  },
-  {
-   "id": "arxiv:2611.38811",
-   "arxiv_id": "2611.38811",
-   "title": "VeriSegue: Local RL and Cloud LLM Collaborative Verification Across RISC-V Processors and AI Accelerators",
-   "abstract": "Pre-silicon verification of RISC-V processors and AI accelerators faces a trade-off between local throughput and deep-state reachability: local reinforcement-learning (RL) generators stall before multi-step preconditions, whereas one-way large language model (LLM) pipelines suffer from template ceilings, retry latency, hidden offsets, parameter collapse, and cold-reset restarting. We present VeriSegue, a closed-loop local-cloud framework pairing compact on-premise RL with execution-guided frozen-LLM reasoning. Grounded in our findings, this paradigm points to a promising direction across chip design and verification, keeping proprietary RTL and waveforms local for R&D privacy while uniting local speed with bounded cloud reasoning for stronger effectiveness. VeriSegue triggers handoff via control-flow velocity ($γ_{\\mathrm{cf}}$) and returns deep contexts to local rollouts at zero extra cloud cost; Stage 2 integrates backward-slice CF-UCB scheduling, constructor synthesis (SynLib), hybrid formal/trace inversion (TraceSMT), and boundary batching under a three-oracle gate. Across five open-source RTL designs (RocketChip, SonicBOOM, Gemmini, AxCore, and unseen CVA6), eight LLMs, and Verilator/VCS, Stage-1 GRPO outperforms masked GenHuzz PPO on all five VCS metrics in 1.96x less time. Under equal wall-clock horizons, VeriSegue wins 5/5 seeds ($p=0.0079$) over FLAME on every target, lifting real RTL coverage by +20.2%-41.4% (+9.17 pp VCS Score), reaching 100% zero-shot CVA6 functional closure, and cutting accelerator cost by 4.1x-4.5x (9.0/10 AxCore defects). Differential triage exposes 20 new root causes (11 RTL bugs and live 0-day GEM-D8), 53 silent Gemmini escapes, and a formally checked 45 nm AxCore patch eliminating a -47.8 pp ImageNet-1K ResNet-18 collapse and 100% quantized-LLM NaN failure.",
-   "authors": [
-    "Yiran He",
-    "Haihua Shen",
-    "Pei Chen",
-    "Shan Li",
-    "Huawei Li"
-   ],
-   "url": "https://arxiv.org/abs/2611.38811",
-   "pdf": "https://arxiv.org/pdf/2611.38811v1",
-   "doi": null,
-   "venue": "arXiv cs.AR",
-   "source": "arXiv",
-   "published": "2026-11-28T13:16:46Z",
-   "search_topic": "ai-hardware",
-   "hub": "ai",
-   "topics": [
-    "ai-for-vlsi",
-    "ai-hardware",
-    "ai-general"
-   ],
-   "companies": [],
-   "image": "https://arxiv.org/html/2611.38811/2611.38811v1/fig02_bidirectional.png",
-   "first_seen": "2026-12-01T03:12:21Z",
-   "week": "2026-W48"
   },
   {
    "id": "arxiv:2611.38800",
@@ -8756,6 +8794,41 @@
    "week": "2026-W48"
   },
   {
+   "id": "arxiv:2611.38811",
+   "title": "VeriSegue: Local RL and Cloud LLM Collaborative Verification Across RISC-V Processors and AI Accelerators",
+   "abstract": "Pre-silicon verification of RISC-V processors and AI accelerators faces a trade-off between local throughput and deep-state reachability: local reinforcement-learning (RL) generators stall before multi-step preconditions, whereas one-way large language model (LLM) pipelines suffer from template ceilings, retry latency, hidden offsets, parameter collapse, and cold-reset restarting. We present VeriSegue, a closed-loop local-cloud framework pairing compact on-premise RL with execution-guided frozen-LLM reasoning. Grounded in our findings, this paradigm points to a promising direction across chip design and verification, keeping proprietary RTL and waveforms local for R&D privacy while uniting local speed with bounded cloud reasoning for stronger effectiveness. VeriSegue triggers handoff via control-flow velocity ($\\gamma_{\\mathrm{cf}}$) and returns deep contexts to local rollouts at zero extra cloud cost; Stage 2 integrates backward-slice CF-UCB scheduling, constructor synthesis (SynLib), hybrid formal/trace inversion (TraceSMT), and boundary batching under a three-oracle gate. Across five open-source RTL designs (RocketChip, SonicBOOM, Gemmini, AxCore, and unseen CVA6), eight LLMs, and Verilator/VCS, Stage-1 GRPO outperforms masked GenHuzz PPO on all five VCS metrics in 1.96x less time. Under equal wall-clock horizons, VeriSegue wins 5/5 seeds ($p=0.0079$) over FLAME on every target, lifting real RTL coverage by +20.2%-41.4% (+9.17 pp VCS Score), reaching 100% zero-shot CVA6 functional closure, and cutting accelerator cost by 4.1x-4.5x (9.0/10 AxCore defects). Differential triage exposes 20 new root causes (11 RTL bugs and live 0-day GEM-D8), 53 silent Gemmini escapes, and a formally checked 45 nm AxCore patch eliminating a -47.8 pp ImageNet-1K ResNet-18 collapse and 100% quantized-LLM NaN failure.",
+   "authors": [
+    "Yi-Ran He",
+    "Hai-Hua Shen",
+    "Pei Chen",
+    "Shan Li",
+    "Hua-Wei Li"
+   ],
+   "url": "https://arxiv.org/abs/2611.38811",
+   "pdf": "https://arxiv.org/pdf/2611.38811v1",
+   "doi": null,
+   "venue": "arXiv",
+   "source": "Semantic Scholar",
+   "published": "2026-11-28T00:00:00Z",
+   "cited_by": 0,
+   "s2_url": "https://www.semanticscholar.org/paper/4ce89a258e5e66a269b00dc6cf0a1d45058270eb",
+   "s2_fields": [
+    "Computer Science"
+   ],
+   "search_topic": "ai-hardware",
+   "hub": "ai",
+   "topics": [
+    "ai-for-vlsi",
+    "ai-hardware",
+    "ai-general"
+   ],
+   "companies": [],
+   "image": "https://arxiv.org/html/2611.38811/2611.38811v1/fig02_bidirectional.png",
+   "arxiv_id": "2611.38811",
+   "first_seen": "2026-12-01T03:12:21Z",
+   "week": "2026-W48"
+  },
+  {
    "id": "doi:10.5281/zenodo.24627638",
    "title": "Underlying Physical Traceability of Breakthroughs in Two‑Dimensional Semiconductor Devices: A Comparative Analysis Based on Topological Constraints of FQ Atomic‑Flow‑Field Self‑Assembly",
    "abstract": "This report is a posteriori technical traceability analysis. Taking the Standard Process Parameter Manual for 2D Semiconductor Atomic Self‑Assembly, permanently archived on Zenodo on June 10, 2026 (DOI: 10.5281/zenodo.20627713) as the engineering reference basis, this report compares the recent two‑dimensional semiconductor breakthroughs represented by Professor Peng Hailin’s Bi₂O₂Se gate‑all‑around transistors and Professor Liu Kaihui’s InSe two‑dimensional wafers from Peking University, and sorts out the corresponding relationships between them in process routes, engineering constraints and physical paradigms. The core point of this report is that the breakthrough of Peking University’s two‑dimensional devices lies in the additive‑manufacturing paradigm. The Atomic Self‑Growth Manual archived by the author on June 10, 2026 has previously given three quantitative thresholds for breaking through this paradigm: a high‑vacuum low‑noise environment, external‑field directional constraints, and inter‑layer stacking‑offset thresholds. Under the physical picture of the FQ (graviton‑fluid) unified‑field theory, the leakage and tunneling problems of advanced silicon‑based nodes are described as runaway topological‑boundary squeezing effects dominated by short‑range repulsive forces, while the high mobility and low power consumption of two‑dimensional devices are described as the suppression of local topological defects by graviton‑fluid channels. This report is an independent posterior interpretation and does not negate the original contributions of the Peking University research team in conducting experiments and designing materials and devices. The manual is a general‑purpose engineering‑parameter framework for multiple types of two‑dimensional materials, and is not a dedicated experimental‑calibration record for Bi₂O₂Se and InSe. Keywords: Two‑dimensional semiconductors; Atomic layer deposition; Atomic self‑assembly; Topological constraints; FQ unified‑field theory; EUV lithography; Process traceability 摘要 本报告为后验技术溯源分析。报告以作者于 2026 年 6 月 10 日在 Zenodo 永久存证的《二维半导体原子自生长标准化工艺参数手册》(DOI: 10.5281/zenodo.20627713)为工程参照基础,对照近期北京大学彭海琳团队 Bi₂O₂Se(硒氧化铋)环栅晶体管与刘开辉团队 InSe(硒化铟)二维晶圆所代表的二维半导体突破,梳理二者在工艺路线、工程约束与物理范式上的对应关系。 本报告核心指出:北大二维器件突破的核心在于“加法制造范式”,而作者于 2026 年 6 月 10 日存证的《原子自生长手册》,已经提前给出了突破该范式的三大量化门槛——高真空低噪声环境、外场定向约束、层间堆垛偏移阈值。报告在 FQ(引力子流体)统一场论的物理图景下,将硅基先进节点的漏电与隧穿问题描述为短程排斥力主导的拓扑边界挤压效应失控,将二维器件的高迁移率、低功耗描述为引力子流体通道对局部拓扑缺陷的抑制结果。 本报告属于独立的后验解读,不否定北大研究团队独立开展实验、设计材料与器件的原创贡献;手册为面向多类二维材料的通用工程参数框架,并非针对 Bi₂O₂Se、InSe 的专属实验标定记录。 关键词:二维半导体;原子层沉积;原子自组装;拓扑约束;FQ 统一场论;EUV 光刻;工艺溯源",
@@ -9052,6 +9125,7 @@
     "vlsi"
    ],
    "companies": [],
+   "s2_url": "https://www.semanticscholar.org/paper/af96926aeac0656d0a09a6dda6732b0d9d910fe2",
    "first_seen": "2026-11-29T20:59:39Z",
    "week": "2026-W48"
   },
@@ -10445,6 +10519,7 @@
     "vlsi"
    ],
    "companies": [],
+   "s2_url": "https://www.semanticscholar.org/paper/b769ff627420b262ba5b310a5f1b355e46df4349",
    "first_seen": "2026-11-29T20:59:39Z",
    "week": "2026-W48"
   },
@@ -10539,10 +10614,10 @@
     "vlsi"
    ],
    "companies": [],
-   "arxiv_id": "2611.37738",
-   "s2_url": "https://www.semanticscholar.org/paper/9e12934d017f7498e7a3bf04b2974ac22019c0ad",
    "image": "https://arxiv.org/html/2611.37738/2611.37738v1/overview_cpu.png",
+   "arxiv_id": "2611.37738",
    "first_seen": "2026-11-30T09:00:41Z",
+   "s2_url": "https://www.semanticscholar.org/paper/9e12934d017f7498e7a3bf04b2974ac22019c0ad",
    "week": "2026-W48"
   },
   {
@@ -10865,10 +10940,10 @@
     "packaging"
    ],
    "companies": [],
-   "arxiv_id": "2611.37169",
-   "s2_url": "https://www.semanticscholar.org/paper/e664428357ee3fb174a144f436d6922e459f0ee4",
    "image": "",
+   "arxiv_id": "2611.37169",
    "first_seen": "2026-11-30T09:00:41Z",
+   "s2_url": "https://www.semanticscholar.org/paper/e664428357ee3fb174a144f436d6922e459f0ee4",
    "week": "2026-W48"
   },
   {
@@ -11161,6 +11236,7 @@
     "process"
    ],
    "companies": [],
+   "s2_url": "https://www.semanticscholar.org/paper/440d3db68e27469ef641bd534669433b17f1f683",
    "first_seen": "2026-11-28T20:45:52Z",
    "week": "2026-W48"
   },
@@ -11469,8 +11545,8 @@
     "dram"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/46340e731df751eaf38906585b387c7e6e2d4e77",
    "first_seen": "2026-12-01T03:12:21Z",
+   "s2_url": "https://www.semanticscholar.org/paper/46340e731df751eaf38906585b387c7e6e2d4e77",
    "week": "2026-W48"
   },
   {
@@ -11677,6 +11753,7 @@
     "process"
    ],
    "companies": [],
+   "s2_url": "https://www.semanticscholar.org/paper/a0aa658ac643f8b59497c6399c052c18c688ae21",
    "first_seen": "2026-11-29T20:59:39Z",
    "week": "2026-W48"
   },
@@ -11855,6 +11932,7 @@
     "process"
    ],
    "companies": [],
+   "s2_url": "https://www.semanticscholar.org/paper/3cd5f7f600b3b881a661131730e4348a81fd6ded",
    "first_seen": "2026-11-28T20:45:52Z",
    "week": "2026-W48"
   },
@@ -11922,8 +12000,8 @@
     "ai-hardware"
    ],
    "companies": [],
-   "arxiv_id": "2611.36947",
    "image": "https://arxiv.org/html/2611.36947/2611.36947v1/framework.png",
+   "arxiv_id": "2611.36947",
    "first_seen": "2026-11-30T09:00:41Z",
    "week": "2026-W48"
   },
@@ -12220,9 +12298,9 @@
     "ai-for-devices"
    ],
    "companies": [],
-   "arxiv_id": "2611.37203",
    "s2_url": "https://www.semanticscholar.org/paper/6461e9f78a3af38dec08d84f559eee81dd858bd4",
    "image": "",
+   "arxiv_id": "2611.37203",
    "first_seen": "2026-11-30T09:00:41Z",
    "week": "2026-W48"
   },
@@ -13743,9 +13821,10 @@
    ],
    "companies": [],
    "arxiv_id": "2611.35524",
-   "s2_url": "https://www.semanticscholar.org/paper/f0b39d6e46ea0a9a775de57308f979caccfafc28",
    "first_seen": "2026-11-30T09:00:41Z",
-   "week": "2026-W48"
+   "s2_url": "https://www.semanticscholar.org/paper/f0b39d6e46ea0a9a775de57308f979caccfafc28",
+   "week": "2026-W48",
+   "image": "https://arxiv.org/html/2611.35524/2611.35524v1/fig_heat_comsol_3d.png"
   },
   {
    "id": "doi:10.5281/zenodo.24560451",
@@ -14046,6 +14125,7 @@
     "dielectrics"
    ],
    "companies": [],
+   "s2_url": "https://www.semanticscholar.org/paper/d946039d98f752f4a03db098d09a50027f98c2c2",
    "first_seen": "2026-11-27T21:45:32Z",
    "week": "2026-W48"
   },
@@ -14626,10 +14706,11 @@
     "reliability"
    ],
    "companies": [],
-   "arxiv_id": "2611.35406",
    "s2_url": "https://www.semanticscholar.org/paper/624429308154b3436234c22ae48c9d873bfde1b4",
+   "arxiv_id": "2611.35406",
    "first_seen": "2026-11-30T09:00:41Z",
-   "week": "2026-W48"
+   "week": "2026-W48",
+   "image": ""
   },
   {
    "id": "doi:10.1002/cta.70712",
@@ -14803,9 +14884,10 @@
    ],
    "companies": [],
    "arxiv_id": "2611.35615",
-   "s2_url": "https://www.semanticscholar.org/paper/f2acdf8e745ecdafcd7c9bb2dec3f4edf01add51",
    "first_seen": "2026-11-30T09:00:41Z",
-   "week": "2026-W48"
+   "s2_url": "https://www.semanticscholar.org/paper/f2acdf8e745ecdafcd7c9bb2dec3f4edf01add51",
+   "week": "2026-W48",
+   "image": "https://arxiv.org/html/2611.35615/2611.35615v1/technology_pathfinding.drawio.png"
   },
   {
    "id": "doi:10.5281/zenodo.24551770",
@@ -14918,10 +15000,10 @@
     "dram"
    ],
    "companies": [],
-   "arxiv_id": "2611.36579",
-   "s2_url": "https://www.semanticscholar.org/paper/9453edfb04a521caa2601ff86d44a47ca656f5dd",
    "image": "",
+   "arxiv_id": "2611.36579",
    "first_seen": "2026-11-30T09:00:41Z",
+   "s2_url": "https://www.semanticscholar.org/paper/9453edfb04a521caa2601ff86d44a47ca656f5dd",
    "week": "2026-W48"
   },
   {
@@ -17300,8 +17382,8 @@
     "power-devices"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/4427a3455891c76657a1fc4c36d0c7e997d0d9b9",
    "first_seen": "2026-11-26T22:01:55Z",
+   "s2_url": "https://www.semanticscholar.org/paper/4427a3455891c76657a1fc4c36d0c7e997d0d9b9",
    "week": "2026-W48"
   },
   {
@@ -17538,8 +17620,8 @@
     "power-devices"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/408ecde3581a995c5d38dfda0c91ac47beb0cebb",
    "first_seen": "2026-11-26T22:01:55Z",
+   "s2_url": "https://www.semanticscholar.org/paper/408ecde3581a995c5d38dfda0c91ac47beb0cebb",
    "week": "2026-W48"
   },
   {
@@ -17660,10 +17742,10 @@
     "packaging"
    ],
    "companies": [],
-   "arxiv_id": "2611.33691",
-   "s2_url": "https://www.semanticscholar.org/paper/fa161a33f02476e78d9ce4d9ca58be9f0f2dc396",
    "image": "https://arxiv.org/html/2611.33691/2611.33691v1/figure/fig_intro_10.png",
+   "arxiv_id": "2611.33691",
    "first_seen": "2026-11-26T08:52:25Z",
+   "s2_url": "https://www.semanticscholar.org/paper/fa161a33f02476e78d9ce4d9ca58be9f0f2dc396",
    "week": "2026-W48"
   },
   {
@@ -18764,6 +18846,39 @@
    ],
    "companies": [],
    "first_seen": "2026-11-27T21:45:32Z",
+   "week": "2026-W48"
+  },
+  {
+   "id": "doi:10.26599/nr.2026.94909355",
+   "title": "A thermally reconfigurable carbon nanotube field-effect transistor",
+   "abstract": "In dynamic thermal environments such as deep-space exploration and polar expeditions, conventional semiconductor devices rely on external temperature compensation or thermal management systems due to lack of intrinsic responsiveness to thermal variations. Consequently, the development of electronic devices capable of autonomous adaptation to dynamic thermal environments is required. Herein, a thermally induced reconfigurable field-effect transistor (T-RFET) is realized by utilizing interfacial charge traps at the carbon nanotube (CNT)/hafnium oxide (HfO2) heterojunction interface as a thermodynamic modulation factor. By modulating the thermodynamic equilibrium at the CNT/HfO2 interface via a local thermal field, a robust and reversible polarity transition is driven by the synergy between thermal desorption of surface adsorbates and oxygen vacancy-mediated (activation energy ≈ 0.18 eV) non-equilibrium electron injection, which deterministically shifts the channel Fermi level. As a result, the T-RFET exhibits a robust and reversible polarity transition from an ambipolar state at 278 K to an n-type transport state at 398 K, with the current ON/OFF ratio remaining above 104 at 278 K and above 103 at 398 K. Moreover, the monolithic circuit functions as an intrinsic ternary logic computing block capable of resolving three logic states at low temperatures, and thermally reconfigures into a binary inverter achieving a high output voltage swing and a peak voltage gain approaching 7 at elevated temperatures. This autonomous logic-mode switching behavior obviates the system-level reliance on redundant thermal sensors and complex compensation circuitry, thereby providing a compact and energy-efficient paradigm for environment-adaptive switchable logic electronics in dynamic thermal environments.",
+   "authors": [
+    "Tong-Jian Liu",
+    "Yu-Ning Wei",
+    "Tao Qin",
+    "Xin Yan",
+    "Chang-Ze Li",
+    "Xi Zhu",
+    "Yun Sun",
+    "Li Zhao"
+   ],
+   "url": "https://doi.org/10.26599/nr.2026.94909355",
+   "pdf": "https://doi.org/10.26599/nr.2026.94909355",
+   "doi": "10.26599/nr.2026.94909355",
+   "venue": "Nano Reseach",
+   "source": "Semantic Scholar",
+   "published": "2026-11-25T00:00:00Z",
+   "cited_by": 0,
+   "s2_url": "https://www.semanticscholar.org/paper/b19ef854ba5c3102a1a222cb9e0dd276a98d9a20",
+   "s2_fields": [],
+   "search_topic": "nand",
+   "hub": "device",
+   "topics": [
+    "materials",
+    "dielectrics"
+   ],
+   "companies": [],
+   "first_seen": "2026-12-02T11:22:24Z",
    "week": "2026-W48"
   },
   {
@@ -20536,10 +20651,10 @@
     "packaging"
    ],
    "companies": [],
-   "arxiv_id": "2611.32082",
-   "s2_url": "https://www.semanticscholar.org/paper/445cac94e596a0d54c47382188cafd831a14e310",
    "image": "https://arxiv.org/html/2611.32082/2611.32082v1/T.png",
+   "arxiv_id": "2611.32082",
    "first_seen": "2026-11-25T09:06:32Z",
+   "s2_url": "https://www.semanticscholar.org/paper/445cac94e596a0d54c47382188cafd831a14e310",
    "week": "2026-W48"
   },
   {
@@ -20988,8 +21103,8 @@
     "vlsi"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/3bfcb398ed3c8d6b1a56537f62ea7dea34aefaf5",
    "first_seen": "2026-11-25T22:10:11Z",
+   "s2_url": "https://www.semanticscholar.org/paper/3bfcb398ed3c8d6b1a56537f62ea7dea34aefaf5",
    "week": "2026-W48"
   },
   {
@@ -21669,9 +21784,9 @@
     "hbf"
    ],
    "companies": [],
-   "arxiv_id": "2611.32264",
    "s2_url": "https://www.semanticscholar.org/paper/b8a978c66f4294cfea36d2f960180797d5dd2f56",
    "image": "",
+   "arxiv_id": "2611.32264",
    "first_seen": "2026-11-25T09:06:32Z",
    "week": "2026-W48"
   },
@@ -21762,10 +21877,10 @@
     "dielectrics"
    ],
    "companies": [],
-   "arxiv_id": "2611.33495",
-   "image": "https://arxiv.org/html/2611.33495/2611.33495v1/Figure1_V2.png",
-   "first_seen": "2026-11-26T08:52:25Z",
    "s2_url": "https://www.semanticscholar.org/paper/adcf836eda9bacbb3917957e6b33b7a4d4d9bc56",
+   "image": "https://arxiv.org/html/2611.33495/2611.33495v1/Figure1_V2.png",
+   "arxiv_id": "2611.33495",
+   "first_seen": "2026-11-26T08:52:25Z",
    "week": "2026-W48"
   },
   {
@@ -22285,8 +22400,8 @@
     "power-devices"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/e365965fc9ed88a245c7e8731cb26b4f62c85fc5",
    "first_seen": "2026-11-26T22:01:55Z",
+   "s2_url": "https://www.semanticscholar.org/paper/e365965fc9ed88a245c7e8731cb26b4f62c85fc5",
    "week": "2026-W48"
   },
   {
@@ -22307,10 +22422,12 @@
    "cited_by": 0,
    "s2_url": "https://www.semanticscholar.org/paper/7e2e06f20c08031a901427d7756dc1140394e29e",
    "s2_fields": [],
-   "search_topic": "sram",
-   "hub": "device",
+   "search_topic": "ai-hardware",
+   "hub": "ai",
    "topics": [
-    "sram"
+    "ai-for-devices",
+    "ai-for-vlsi",
+    "ai-general"
    ],
    "companies": [],
    "first_seen": "2026-11-26T22:01:55Z",
@@ -22684,8 +22801,8 @@
     "power-devices"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/d877cc9800743d48add2e680aaf1ba35c48820a4",
    "first_seen": "2026-11-25T22:10:11Z",
+   "s2_url": "https://www.semanticscholar.org/paper/d877cc9800743d48add2e680aaf1ba35c48820a4",
    "week": "2026-W48"
   },
   {
@@ -22994,9 +23111,9 @@
     "vlsi"
    ],
    "companies": [],
-   "arxiv_id": "2611.32223",
    "s2_url": "https://www.semanticscholar.org/paper/dbb690c59f85625b105ea022d6ceccfe3aec5adf",
    "image": "https://arxiv.org/html/2611.32223/2611.32223v1/Images/reason.png",
+   "arxiv_id": "2611.32223",
    "first_seen": "2026-11-25T09:06:32Z",
    "week": "2026-W48"
   },
@@ -23284,8 +23401,8 @@
     "ai-general"
    ],
    "companies": [],
-   "arxiv_id": "2611.33093",
    "image": "https://arxiv.org/html/2611.33093/2611.33093v1/F09_decoder_case.png",
+   "arxiv_id": "2611.33093",
    "first_seen": "2026-11-25T09:06:32Z",
    "week": "2026-W48"
   },
@@ -24863,9 +24980,9 @@
     "hbf"
    ],
    "companies": [],
-   "arxiv_id": "2611.29901",
    "s2_url": "https://www.semanticscholar.org/paper/2a8549dfa52b2b23a04e8d0394e20cfc9a39e037",
    "image": "https://arxiv.org/html/2611.29901/2611.29901v1/synapse_intro_workflow_image.png",
+   "arxiv_id": "2611.29901",
    "first_seen": "2026-11-24T10:26:14Z",
    "week": "2026-W48"
   },
@@ -25530,10 +25647,10 @@
     "dram"
    ],
    "companies": [],
-   "arxiv_id": "2611.30446",
-   "s2_url": "https://www.semanticscholar.org/paper/df59f47706fa7955993f58d258136f1b9da6874c",
    "image": "https://arxiv.org/html/2611.30446/2611.30446v1/Overview.png",
+   "arxiv_id": "2611.30446",
    "first_seen": "2026-11-24T10:26:14Z",
+   "s2_url": "https://www.semanticscholar.org/paper/df59f47706fa7955993f58d258136f1b9da6874c",
    "week": "2026-W48"
   },
   {
@@ -25774,8 +25891,8 @@
    "companies": [
     "AMD"
    ],
-   "s2_url": "https://www.semanticscholar.org/paper/bbad0997bb6545ce686afee2f1d1410c28a0b1a6",
    "first_seen": "2026-11-14T11:05:09Z",
+   "s2_url": "https://www.semanticscholar.org/paper/bbad0997bb6545ce686afee2f1d1410c28a0b1a6",
    "week": "2026-W48"
   },
   {
@@ -26376,10 +26493,10 @@
     "packaging"
    ],
    "companies": [],
-   "arxiv_id": "2611.30505",
-   "s2_url": "https://www.semanticscholar.org/paper/83231da3010eb1720477eafdd2eb64136f656b40",
    "image": "",
+   "arxiv_id": "2611.30505",
    "first_seen": "2026-11-24T10:26:14Z",
+   "s2_url": "https://www.semanticscholar.org/paper/83231da3010eb1720477eafdd2eb64136f656b40",
    "week": "2026-W48"
   },
   {
@@ -26804,8 +26921,8 @@
     "packaging"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/adcd98f46f0356c041d9cc4c7d95837c70d37938",
    "first_seen": "2026-11-24T22:54:58Z",
+   "s2_url": "https://www.semanticscholar.org/paper/adcd98f46f0356c041d9cc4c7d95837c70d37938",
    "week": "2026-W48"
   },
   {
@@ -27297,10 +27414,10 @@
     "emerging-memory"
    ],
    "companies": [],
-   "arxiv_id": "2611.30740",
-   "image": "",
-   "first_seen": "2026-11-24T10:26:14Z",
    "s2_url": "https://www.semanticscholar.org/paper/8b480fd590341f42acbf974640098eb6c9927e33",
+   "image": "",
+   "arxiv_id": "2611.30740",
+   "first_seen": "2026-11-24T10:26:14Z",
    "week": "2026-W48"
   },
   {
@@ -27423,10 +27540,10 @@
     "dram"
    ],
    "companies": [],
-   "arxiv_id": "2611.30417",
-   "s2_url": "https://www.semanticscholar.org/paper/bd8e237fea855dc4dc677787699687559c84e5e4",
    "image": "",
+   "arxiv_id": "2611.30417",
    "first_seen": "2026-11-24T10:26:14Z",
+   "s2_url": "https://www.semanticscholar.org/paper/bd8e237fea855dc4dc677787699687559c84e5e4",
    "week": "2026-W48"
   },
   {
@@ -28799,8 +28916,8 @@
     "nand"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/77479ec0d98e257a8ba6d329dccd9f62a5bc941b",
    "first_seen": "2026-11-25T09:06:32Z",
+   "s2_url": "https://www.semanticscholar.org/paper/77479ec0d98e257a8ba6d329dccd9f62a5bc941b",
    "week": "2026-W47"
   },
   {
@@ -28825,8 +28942,8 @@
     "packaging"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/84b83ad43a045d05591d905f46b56103a81d0647",
    "first_seen": "2026-11-24T22:54:58Z",
+   "s2_url": "https://www.semanticscholar.org/paper/84b83ad43a045d05591d905f46b56103a81d0647",
    "week": "2026-W47"
   },
   {
@@ -29643,8 +29760,8 @@
     "emerging-memory"
    ],
    "companies": [],
-   "first_seen": "2026-11-24T22:54:58Z",
    "s2_url": "https://www.semanticscholar.org/paper/c82ba1c599151468db6f11d75e2148cfc1ac7dcc",
+   "first_seen": "2026-11-24T22:54:58Z",
    "week": "2026-W47"
   },
   {
@@ -30592,6 +30709,7 @@
     "logic-devices"
    ],
    "companies": [],
+   "s2_url": "https://www.semanticscholar.org/paper/d94324978570324625663f61f28414c3bf134bba",
    "first_seen": "2026-11-21T19:52:37Z",
    "week": "2026-W47"
   },
@@ -30905,8 +31023,8 @@
     "power-devices"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/8df916abbf9556bd587f1c025ac72113a519524e",
    "first_seen": "2026-11-22T20:07:49Z",
+   "s2_url": "https://www.semanticscholar.org/paper/8df916abbf9556bd587f1c025ac72113a519524e",
    "week": "2026-W47"
   },
   {
@@ -31518,8 +31636,8 @@
     "ai-general"
    ],
    "companies": [],
-   "arxiv_id": "2611.27686",
    "image": "",
+   "arxiv_id": "2611.27686",
    "first_seen": "2026-11-24T00:27:14Z",
    "week": "2026-W47"
   },
@@ -31620,8 +31738,8 @@
     "ai-general"
    ],
    "companies": [],
-   "arxiv_id": "2611.28282",
    "image": "",
+   "arxiv_id": "2611.28282",
    "first_seen": "2026-11-24T10:26:14Z",
    "week": "2026-W47"
   },
@@ -32000,8 +32118,8 @@
     "power-devices"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/7fca25c6d9d7945b327d4c89f214cbbe7f033cf3",
    "first_seen": "2026-11-20T20:50:36Z",
+   "s2_url": "https://www.semanticscholar.org/paper/7fca25c6d9d7945b327d4c89f214cbbe7f033cf3",
    "week": "2026-W47"
   },
   {
@@ -32096,9 +32214,9 @@
    "companies": [
     "Nvidia"
    ],
-   "arxiv_id": "2611.27701",
    "s2_url": "https://www.semanticscholar.org/paper/1051a1606a69349242579a50956ab0207504a384",
    "image": "https://arxiv.org/html/2611.27701/2611.27701v1/figures/fig1.png",
+   "arxiv_id": "2611.27701",
    "first_seen": "2026-11-23T08:09:28Z",
    "week": "2026-W47"
   },
@@ -32217,8 +32335,8 @@
     "process"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/3598153ecda234d2a8c7f0bc5170451588f6fcf5",
    "first_seen": "2026-11-21T19:52:37Z",
+   "s2_url": "https://www.semanticscholar.org/paper/3598153ecda234d2a8c7f0bc5170451588f6fcf5",
    "week": "2026-W47"
   },
   {
@@ -33025,9 +33143,9 @@
     "vlsi"
    ],
    "companies": [],
-   "arxiv_id": "2611.27479",
    "s2_url": "https://www.semanticscholar.org/paper/e4e6bb15777f88e416a104f742073b3c506bbd28",
    "image": "https://arxiv.org/html/2611.27479/2611.27479v1/Figure1_Concept.png",
+   "arxiv_id": "2611.27479",
    "first_seen": "2026-11-23T08:09:28Z",
    "week": "2026-W47"
   },
@@ -35025,8 +35143,8 @@
     "dram"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/e965023bcfabc04cb54b77ff013c17ed63614529",
    "first_seen": "2026-11-21T07:40:09Z",
+   "s2_url": "https://www.semanticscholar.org/paper/e965023bcfabc04cb54b77ff013c17ed63614529",
    "week": "2026-W47"
   },
   {
@@ -35209,8 +35327,8 @@
     "ai-general"
    ],
    "companies": [],
-   "arxiv_id": "2611.26815",
    "image": "",
+   "arxiv_id": "2611.26815",
    "first_seen": "2026-11-24T00:27:14Z",
    "week": "2026-W47"
   },
@@ -35275,8 +35393,8 @@
     "reliability"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/9469d7a51e4e02fbd5c15a7f2e361327bdf5f92f",
    "first_seen": "2026-11-26T22:01:55Z",
+   "s2_url": "https://www.semanticscholar.org/paper/9469d7a51e4e02fbd5c15a7f2e361327bdf5f92f",
    "week": "2026-W47"
   },
   {
@@ -35853,10 +35971,10 @@
     "sram"
    ],
    "companies": [],
-   "arxiv_id": "2611.25714",
-   "s2_url": "https://www.semanticscholar.org/paper/f90fc7883b89ed6a1529671a24100b50d3393b53",
    "image": "",
+   "arxiv_id": "2611.25714",
    "first_seen": "2026-11-20T07:43:46Z",
+   "s2_url": "https://www.semanticscholar.org/paper/f90fc7883b89ed6a1529671a24100b50d3393b53",
    "week": "2026-W47"
   },
   {
@@ -36560,9 +36678,9 @@
     "nand"
    ],
    "companies": [],
-   "arxiv_id": "2611.25580",
    "s2_url": "https://www.semanticscholar.org/paper/04c2c3f21b34ce395142260d25a3327c06fd20a8",
    "image": "https://arxiv.org/html/2611.25580/2611.25580v1/figure/fig1.png",
+   "arxiv_id": "2611.25580",
    "first_seen": "2026-11-20T07:43:46Z",
    "week": "2026-W47"
   },
@@ -36721,8 +36839,8 @@
     "reliability"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/f7b54f9a708a29c450d610f6544b67081bbf2059",
    "first_seen": "2026-11-20T20:50:36Z",
+   "s2_url": "https://www.semanticscholar.org/paper/f7b54f9a708a29c450d610f6544b67081bbf2059",
    "week": "2026-W47"
   },
   {
@@ -36753,10 +36871,10 @@
     "vlsi"
    ],
    "companies": [],
-   "arxiv_id": "2611.26567",
-   "image": "",
-   "first_seen": "2026-11-20T07:43:46Z",
    "s2_url": "https://www.semanticscholar.org/paper/ceb49d47cf3d429088f04d37918e5776b4efb697",
+   "image": "",
+   "arxiv_id": "2611.26567",
+   "first_seen": "2026-11-20T07:43:46Z",
    "week": "2026-W47"
   },
   {
@@ -37123,9 +37241,9 @@
     "process"
    ],
    "companies": [],
-   "arxiv_id": "2611.26735",
    "s2_url": "https://www.semanticscholar.org/paper/e9553ee2f5852bbe2dda1640f6eb1ccb8253491f",
    "image": "https://arxiv.org/html/2611.26735/2611.26735v1/Fig1_v1.png",
+   "arxiv_id": "2611.26735",
    "first_seen": "2026-11-23T08:09:28Z",
    "week": "2026-W47"
   },
@@ -38295,10 +38413,10 @@
     "power-devices"
    ],
    "companies": [],
-   "arxiv_id": "2611.23866",
-   "s2_url": "https://www.semanticscholar.org/paper/4e0706a803a9b4253c6ee7ad39e548f3bb0714d0",
    "image": "https://arxiv.org/html/2611.23866/2611.23866v1/Figure1_combined.png",
+   "arxiv_id": "2611.23866",
    "first_seen": "2026-11-19T07:53:58Z",
+   "s2_url": "https://www.semanticscholar.org/paper/4e0706a803a9b4253c6ee7ad39e548f3bb0714d0",
    "week": "2026-W47"
   },
   {
@@ -38877,8 +38995,8 @@
     "power-devices"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/467bd95e7e8766fe6874ac37d640f614e0083d09",
    "first_seen": "2026-11-19T21:06:04Z",
+   "s2_url": "https://www.semanticscholar.org/paper/467bd95e7e8766fe6874ac37d640f614e0083d09",
    "week": "2026-W47"
   },
   {
@@ -39227,9 +39345,9 @@
     "dielectrics"
    ],
    "companies": [],
-   "arxiv_id": "2611.24092",
    "s2_url": "https://www.semanticscholar.org/paper/11672654e284e94ed83537f6faadb4664c5ff9f6",
    "image": "",
+   "arxiv_id": "2611.24092",
    "first_seen": "2026-11-19T07:53:58Z",
    "week": "2026-W47"
   },
@@ -40027,8 +40145,8 @@
     "power-devices"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/5448c9b9eed21a28ff6e31485b4f8c625f0c7403",
    "first_seen": "2026-11-19T21:06:04Z",
+   "s2_url": "https://www.semanticscholar.org/paper/5448c9b9eed21a28ff6e31485b4f8c625f0c7403",
    "week": "2026-W47"
   },
   {
@@ -40493,8 +40611,8 @@
     "modeling"
    ],
    "companies": [],
-   "first_seen": "2026-11-19T21:06:04Z",
    "s2_url": "https://www.semanticscholar.org/paper/e55818a3c6e60bf0601e07e883d31bd1a85dd7dd",
+   "first_seen": "2026-11-19T21:06:04Z",
    "week": "2026-W47"
   },
   {
@@ -40670,8 +40788,8 @@
     "materials"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/c1cb737276e6bd7be94dead9ab6de48cf762a7de",
    "first_seen": "2026-11-18T21:02:25Z",
+   "s2_url": "https://www.semanticscholar.org/paper/c1cb737276e6bd7be94dead9ab6de48cf762a7de",
    "week": "2026-W47"
   },
   {
@@ -41089,9 +41207,9 @@
     "nand"
    ],
    "companies": [],
-   "arxiv_id": "2611.25141",
    "s2_url": "https://www.semanticscholar.org/paper/5d1842afc0addb13a1198f12f074dc209c999b28",
    "image": "",
+   "arxiv_id": "2611.25141",
    "first_seen": "2026-11-20T07:43:46Z",
    "week": "2026-W47"
   },
@@ -41124,9 +41242,9 @@
     "vlsi"
    ],
    "companies": [],
-   "arxiv_id": "2611.23806",
    "s2_url": "https://www.semanticscholar.org/paper/585429e93f5ec82147a22b4669e22ab96200ec37",
    "image": "",
+   "arxiv_id": "2611.23806",
    "first_seen": "2026-11-19T07:53:58Z",
    "week": "2026-W47"
   },
@@ -41559,8 +41677,8 @@
     "packaging"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/286708fb2c1967c99eed05c22635dfc51ac84644",
    "first_seen": "2026-11-14T11:05:09Z",
+   "s2_url": "https://www.semanticscholar.org/paper/286708fb2c1967c99eed05c22635dfc51ac84644",
    "week": "2026-W47"
   },
   {
@@ -43002,9 +43120,9 @@
     "vlsi"
    ],
    "companies": [],
-   "arxiv_id": "2611.23489",
    "s2_url": "https://www.semanticscholar.org/paper/aec4993141b13640f51674dd8bfd1ec664501914",
    "image": "",
+   "arxiv_id": "2611.23489",
    "first_seen": "2026-11-19T07:53:58Z",
    "week": "2026-W47"
   },
@@ -43065,10 +43183,10 @@
     "packaging"
    ],
    "companies": [],
-   "arxiv_id": "2611.22694",
-   "s2_url": "https://www.semanticscholar.org/paper/c5a870e0923ed2ab11018f05a4fe9166e26e81af",
    "image": "",
+   "arxiv_id": "2611.22694",
    "first_seen": "2026-11-18T08:00:40Z",
+   "s2_url": "https://www.semanticscholar.org/paper/c5a870e0923ed2ab11018f05a4fe9166e26e81af",
    "week": "2026-W47"
   },
   {
@@ -43980,10 +44098,10 @@
     "packaging"
    ],
    "companies": [],
-   "arxiv_id": "2611.22772",
-   "s2_url": "https://www.semanticscholar.org/paper/10227cb257fcf76aacdc4ed593799b21fb20494e",
    "image": "",
+   "arxiv_id": "2611.22772",
    "first_seen": "2026-11-18T08:00:40Z",
+   "s2_url": "https://www.semanticscholar.org/paper/10227cb257fcf76aacdc4ed593799b21fb20494e",
    "week": "2026-W47"
   },
   {
@@ -44353,9 +44471,9 @@
     "process"
    ],
    "companies": [],
-   "arxiv_id": "2611.22413",
    "s2_url": "https://www.semanticscholar.org/paper/e323eb2b12064f3e7abeb265e43d0202becae6fa",
    "image": "https://arxiv.org/html/2611.22413/2611.22413v1/asmlmachine.jpg",
+   "arxiv_id": "2611.22413",
    "first_seen": "2026-11-18T08:00:40Z",
    "week": "2026-W47"
   },
@@ -44414,10 +44532,10 @@
     "vlsi"
    ],
    "companies": [],
-   "arxiv_id": "2611.22402",
-   "s2_url": "https://www.semanticscholar.org/paper/992cc7ecee66db0a36bd69dd5aed48828da52899",
    "image": "https://arxiv.org/html/2611.22402/2611.22402v1/section/figures/PengwenChen_photo_crop.jpg",
+   "arxiv_id": "2611.22402",
    "first_seen": "2026-11-18T08:00:40Z",
+   "s2_url": "https://www.semanticscholar.org/paper/992cc7ecee66db0a36bd69dd5aed48828da52899",
    "week": "2026-W47"
   },
   {
@@ -44693,9 +44811,9 @@
     "reliability"
    ],
    "companies": [],
-   "arxiv_id": "2611.22746",
    "s2_url": "https://www.semanticscholar.org/paper/75b1cf97d21548a08e7197b2d36ce05c6b2d5f0d",
    "image": "https://arxiv.org/html/2611.22746/2611.22746v1/figure/fig1.png",
+   "arxiv_id": "2611.22746",
    "first_seen": "2026-11-18T08:00:40Z",
    "week": "2026-W47"
   },
@@ -44722,10 +44840,10 @@
     "packaging"
    ],
    "companies": [],
-   "arxiv_id": "2611.22937",
-   "s2_url": "https://www.semanticscholar.org/paper/6a171d256aa4ea11ca3d0a1f593a2ede21575edb",
    "image": "https://arxiv.org/html/2611.22937/2611.22937v1/heatmap_cost_function_saturation_throughput.png",
+   "arxiv_id": "2611.22937",
    "first_seen": "2026-11-18T08:00:40Z",
+   "s2_url": "https://www.semanticscholar.org/paper/6a171d256aa4ea11ca3d0a1f593a2ede21575edb",
    "week": "2026-W47"
   },
   {
@@ -44885,8 +45003,8 @@
     "ai-general"
    ],
    "companies": [],
-   "arxiv_id": "2611.22844",
    "image": "https://arxiv.org/html/2611.22844/2611.22844v1/pipeline.png",
+   "arxiv_id": "2611.22844",
    "first_seen": "2026-11-18T08:00:40Z",
    "week": "2026-W47"
   },
@@ -46030,8 +46148,8 @@
     "ai-general"
    ],
    "companies": [],
-   "arxiv_id": "2611.22019",
    "image": "",
+   "arxiv_id": "2611.22019",
    "first_seen": "2026-11-18T08:00:40Z",
    "week": "2026-W47"
   },
@@ -46363,8 +46481,8 @@
     "modeling"
    ],
    "companies": [],
-   "arxiv_id": "2611.22400",
    "image": "https://arxiv.org/html/2611.22400/2611.22400v1/Figure1.png",
+   "arxiv_id": "2611.22400",
    "first_seen": "2026-11-18T08:00:40Z",
    "field": "Physics and Astronomy",
    "week": "2026-W47"
@@ -48367,8 +48485,8 @@
     "modeling"
    ],
    "companies": [],
-   "arxiv_id": "2611.21594",
    "image": "https://arxiv.org/html/2611.21594/2611.21594v1/rrms_single_device_chart.png",
+   "arxiv_id": "2611.21594",
    "first_seen": "2026-11-17T08:23:46Z",
    "field": "Engineering",
    "week": "2026-W47"
@@ -48624,8 +48742,8 @@
    "companies": [
     "Nvidia"
    ],
-   "s2_url": "https://www.semanticscholar.org/paper/311e32ccf87fbfb3a4e42371e61bb90bc839341b",
    "first_seen": "2026-11-24T22:54:58Z",
+   "s2_url": "https://www.semanticscholar.org/paper/311e32ccf87fbfb3a4e42371e61bb90bc839341b",
    "week": "2026-W47"
   },
   {
@@ -48914,8 +49032,8 @@
     "vlsi"
    ],
    "companies": [],
-   "first_seen": "2026-11-14T11:05:09Z",
    "s2_url": "https://www.semanticscholar.org/paper/95e982d6356aef8d0b1ff1ad45e59b36df3f9ce8",
+   "first_seen": "2026-11-14T11:05:09Z",
    "week": "2026-W47"
   },
   {
@@ -49597,8 +49715,8 @@
     "emerging-memory"
    ],
    "companies": [],
-   "first_seen": "2026-11-17T20:22:43Z",
    "s2_url": "https://www.semanticscholar.org/paper/17900bd5c2da0b927558d1b60aa51cd2bf2e4b59",
+   "first_seen": "2026-11-17T20:22:43Z",
    "week": "2026-W47"
   },
   {
@@ -53384,9 +53502,9 @@
     "hbf"
    ],
    "companies": [],
-   "arxiv_id": "2611.19861",
    "s2_url": "https://www.semanticscholar.org/paper/a5e9606d51bf21f619ecaf9b35da243939622305",
    "image": "https://arxiv.org/html/2611.19861/2611.19861v1/capacity-configuration.png",
+   "arxiv_id": "2611.19861",
    "first_seen": "2026-11-17T08:23:46Z",
    "week": "2026-W46"
   },
@@ -57258,8 +57376,8 @@
     "vlsi"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/ea6f834bb7b535789423eebe34f35ba1364e0897",
    "first_seen": "2026-11-15T19:15:09Z",
+   "s2_url": "https://www.semanticscholar.org/paper/ea6f834bb7b535789423eebe34f35ba1364e0897",
    "week": "2026-W46"
   },
   {
@@ -58898,8 +59016,8 @@
     "packaging"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/6f599d239156e098c690f60f06ec00528c2663af",
    "first_seen": "2026-11-16T22:39:05Z",
+   "s2_url": "https://www.semanticscholar.org/paper/6f599d239156e098c690f60f06ec00528c2663af",
    "week": "2026-W46"
   },
   {
@@ -59386,9 +59504,9 @@
     "modeling"
    ],
    "companies": [],
-   "arxiv_id": "2611.17627",
    "s2_url": "https://www.semanticscholar.org/paper/8d247283d80e688ac5659f15e97202f30984a501",
    "image": "https://arxiv.org/html/2611.17627/2611.17627v1/fig1.png",
+   "arxiv_id": "2611.17627",
    "first_seen": "2026-11-16T07:05:00Z",
    "week": "2026-W46"
   },
@@ -59422,8 +59540,8 @@
     "vlsi"
    ],
    "companies": [],
-   "first_seen": "2026-11-14T18:40:36Z",
    "s2_url": "https://www.semanticscholar.org/paper/b8ad0606e1bc84409e620351eb8a555b2d7f2774",
+   "first_seen": "2026-11-14T18:40:36Z",
    "week": "2026-W46"
   },
   {
@@ -59625,8 +59743,8 @@
     "nand"
    ],
    "companies": [],
-   "arxiv_id": "2611.18888",
    "image": "https://arxiv.org/html/2611.18888/2611.18888v1/Fig1.png",
+   "arxiv_id": "2611.18888",
    "first_seen": "2026-11-17T08:23:46Z",
    "week": "2026-W46"
   },
@@ -59763,10 +59881,10 @@
     "dram"
    ],
    "companies": [],
-   "arxiv_id": "2611.17908",
-   "s2_url": "https://www.semanticscholar.org/paper/de76f942950f0b17f73abc354b2f6dbf60dca85b",
    "image": "https://arxiv.org/html/2611.17908/2611.17908v1/intro_liang.png",
+   "arxiv_id": "2611.17908",
    "first_seen": "2026-11-16T07:05:00Z",
+   "s2_url": "https://www.semanticscholar.org/paper/de76f942950f0b17f73abc354b2f6dbf60dca85b",
    "week": "2026-W46"
   },
   {
@@ -59936,8 +60054,8 @@
    "companies": [
     "AMD"
    ],
-   "arxiv_id": "2611.17785",
    "image": "https://arxiv.org/html/2611.17785/2611.17785v1/CHARMING-HLFLOW.png",
+   "arxiv_id": "2611.17785",
    "first_seen": "2026-11-16T07:05:00Z",
    "field": "Computer Science",
    "week": "2026-W46"
@@ -59970,8 +60088,8 @@
     "ai-hardware"
    ],
    "companies": [],
-   "arxiv_id": "2611.18492",
    "image": "https://arxiv.org/html/2611.18492/2611.18492v1/sketch_v100.jpg",
+   "arxiv_id": "2611.18492",
    "first_seen": "2026-11-16T07:05:00Z",
    "field": "Physics and Astronomy",
    "week": "2026-W46"
@@ -60085,10 +60203,10 @@
     "reliability"
    ],
    "companies": [],
-   "arxiv_id": "2611.17634",
-   "s2_url": "https://www.semanticscholar.org/paper/64f00a6820f23ed8c5487aad857856f3af1ad97b",
    "image": "",
+   "arxiv_id": "2611.17634",
    "first_seen": "2026-11-16T07:05:00Z",
+   "s2_url": "https://www.semanticscholar.org/paper/64f00a6820f23ed8c5487aad857856f3af1ad97b",
    "week": "2026-W46"
   },
   {
@@ -61765,8 +61883,8 @@
    "companies": [
     "imec"
    ],
-   "s2_url": "https://www.semanticscholar.org/paper/4efee1e599ff0fceee35379dc16bcd0491e09720",
    "first_seen": "2026-11-21T19:52:37Z",
+   "s2_url": "https://www.semanticscholar.org/paper/4efee1e599ff0fceee35379dc16bcd0491e09720",
    "week": "2026-W46"
   },
   {
@@ -61937,9 +62055,9 @@
     "ai-for-devices"
    ],
    "companies": [],
-   "arxiv_id": "2611.16172",
    "s2_url": "https://www.semanticscholar.org/paper/97603ea46c2c5443e59c8b35190a9f8f038e47c4",
    "image": "https://arxiv.org/html/2611.16172/2611.16172v1/figures/architecture.drawio.png",
+   "arxiv_id": "2611.16172",
    "first_seen": "2026-11-13T07:00:26Z",
    "week": "2026-W46"
   },
@@ -62632,8 +62750,8 @@
     "dielectrics"
    ],
    "companies": [],
-   "first_seen": "2026-11-13T19:59:48Z",
    "s2_url": "https://www.semanticscholar.org/paper/bb7eff219a7d6ae9364bed7d6fe43e3da54841e2",
+   "first_seen": "2026-11-13T19:59:48Z",
    "week": "2026-W46"
   },
   {
@@ -62960,12 +63078,10 @@
    "cited_by": 0,
    "s2_url": "https://www.semanticscholar.org/paper/4aeea0e6b2228c03d02e2c390a8880678f6a15ea",
    "s2_fields": [],
-   "search_topic": "ai-hardware",
-   "hub": "ai",
+   "search_topic": "emerging-memory",
+   "hub": "device",
    "topics": [
-    "ai-for-devices",
-    "ai-hardware",
-    "ai-general"
+    "emerging-memory"
    ],
    "companies": [],
    "first_seen": "2026-11-13T19:59:48Z",
@@ -63212,8 +63328,8 @@
     "interconnects"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/4f1256b434795091c31f2859eb49a8554d72058d",
    "first_seen": "2026-11-13T19:59:48Z",
+   "s2_url": "https://www.semanticscholar.org/paper/4f1256b434795091c31f2859eb49a8554d72058d",
    "week": "2026-W46"
   },
   {
@@ -65460,8 +65576,8 @@
     "dielectrics"
    ],
    "companies": [],
-   "first_seen": "2026-11-12T20:21:23Z",
    "s2_url": "https://www.semanticscholar.org/paper/c4c1399c34dd7ff063b5417e6614178d818ebede",
+   "first_seen": "2026-11-12T20:21:23Z",
    "week": "2026-W46"
   },
   {
@@ -65779,8 +65895,8 @@
     "packaging"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/b9b9e56fa5c894c82a435f9190419c982b9bfabe",
    "first_seen": "2026-11-14T11:05:09Z",
+   "s2_url": "https://www.semanticscholar.org/paper/b9b9e56fa5c894c82a435f9190419c982b9bfabe",
    "week": "2026-W46"
   },
   {
@@ -65804,9 +65920,9 @@
     "modeling"
    ],
    "companies": [],
-   "arxiv_id": "2611.15438",
    "s2_url": "https://www.semanticscholar.org/paper/fdbcefdf3e554440667397cbea68ba5543a9ca90",
    "image": "https://arxiv.org/html/2611.15438/2611.15438v1/fig1_halo_maps.png",
+   "arxiv_id": "2611.15438",
    "first_seen": "2026-11-13T07:00:26Z",
    "week": "2026-W46"
   },
@@ -65953,7 +66069,7 @@
    "cited_by": 0,
    "s2_url": "https://www.semanticscholar.org/paper/dac2de27cfd51681c3a2b9d919e34e1fc14110c9",
    "s2_fields": [],
-   "search_topic": "sram",
+   "search_topic": "process",
    "hub": "device",
    "topics": [
     "sram",
@@ -66160,10 +66276,10 @@
     "dram"
    ],
    "companies": [],
-   "arxiv_id": "2611.15469",
-   "s2_url": "https://www.semanticscholar.org/paper/d2658b8b7db3c174fb99f756e4b1ff7d3eafe719",
    "image": "",
+   "arxiv_id": "2611.15469",
    "first_seen": "2026-11-13T07:00:26Z",
+   "s2_url": "https://www.semanticscholar.org/paper/d2658b8b7db3c174fb99f756e4b1ff7d3eafe719",
    "week": "2026-W46"
   },
   {
@@ -66796,8 +66912,8 @@
     "packaging"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/05e3b19a927b999ee4af2dcc1c155df69d5c4936",
    "first_seen": "2026-11-12T20:21:23Z",
+   "s2_url": "https://www.semanticscholar.org/paper/05e3b19a927b999ee4af2dcc1c155df69d5c4936",
    "week": "2026-W46"
   },
   {
@@ -67693,9 +67809,9 @@
     "dram"
    ],
    "companies": [],
-   "arxiv_id": "2611.13644",
    "s2_url": "https://www.semanticscholar.org/paper/b26d4c62368d0efba6ae130edf849c4e1106e6a0",
    "image": "https://arxiv.org/html/2611.13644/2611.13644v1/attention_execution_timeline.png",
+   "arxiv_id": "2611.13644",
    "first_seen": "2026-11-11T06:51:56Z",
    "week": "2026-W46"
   },
@@ -68026,9 +68142,9 @@
     "sram"
    ],
    "companies": [],
-   "arxiv_id": "2611.14776",
    "s2_url": "https://www.semanticscholar.org/paper/e456b9716e50bb1b80bd1f53ed8fe1eb5d92c059",
    "image": "https://arxiv.org/html/2611.14776/2611.14776v1/intro.png",
+   "arxiv_id": "2611.14776",
    "first_seen": "2026-11-13T07:00:26Z",
    "week": "2026-W46"
   },
@@ -68689,7 +68805,7 @@
    "cited_by": 0,
    "s2_url": "https://www.semanticscholar.org/paper/52309f187e6ad986f512ed6f2dd9d5a77a66a9c2",
    "s2_fields": [],
-   "search_topic": "packaging",
+   "search_topic": "reliability",
    "hub": "device",
    "topics": [
     "logic-devices",
@@ -70718,8 +70834,8 @@
     "packaging"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/601b7f1d81a9ca51700fc2bde86cb1d983cbf6a0",
    "first_seen": "2026-11-18T21:02:25Z",
+   "s2_url": "https://www.semanticscholar.org/paper/601b7f1d81a9ca51700fc2bde86cb1d983cbf6a0",
    "week": "2026-W46"
   },
   {
@@ -71051,8 +71167,8 @@
    "companies": [
     "Nvidia"
    ],
-   "s2_url": "https://www.semanticscholar.org/paper/94878c30621057da4fdce58e1d73c12d37b629e0",
    "first_seen": "2026-11-18T21:02:25Z",
+   "s2_url": "https://www.semanticscholar.org/paper/94878c30621057da4fdce58e1d73c12d37b629e0",
    "week": "2026-W46"
   },
   {
@@ -72065,8 +72181,8 @@
     "reliability"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/133570ac0417de4927db9d378184d246cbfd63b1",
    "first_seen": "2026-11-11T19:51:02Z",
+   "s2_url": "https://www.semanticscholar.org/paper/133570ac0417de4927db9d378184d246cbfd63b1",
    "week": "2026-W46"
   },
   {
@@ -72831,6 +72947,33 @@
    "week": "2026-W46"
   },
   {
+   "id": "doi:10.5269/bspm.85835",
+   "title": "Computational Neuroscience–Inspired Neuromorphic Computing: A Review of Models, Hardware Architectures and Applications",
+   "abstract": "This is the era of data-intensive artificial intelligence. Conventional computing architectures face growing limits due to energy use and memory bandwidth issues. These constraints hinder scalability and ongoing innovation. Neuromorphic computing, inspired by the efficiency of biological neural systems, is developing by incorporating ideas from computational neuroscience. This review looks at neuromorphic computing inspired by computational neuroscience while covering neuron models, software ecosystems, hardware architectures, application areas, current challenges, and future research directions. It pays special attention to neuromorphic platforms and discusses their design trade-offs in terms of energy efficiency, scalability, and real-time processing capabilities. Current challenges, including training spiking neural networks, hardware constraints, and software portability, are also highlighted, along with emerging research directions. Overall, this review highlights the potential of neuromorphic systems as a foundation for the next generation of energy-efficient artificial intelligence.",
+   "authors": [
+    "Abhishek Kumar",
+    "Pragya Shukla"
+   ],
+   "url": "https://doi.org/10.5269/bspm.85835",
+   "pdf": "https://periodicos.uem.br/ojs/index.php/BSocParanMat/article/download/85835/751375164204",
+   "doi": "10.5269/bspm.85835",
+   "venue": "Boletim da Sociedade Paranaense de Matemática",
+   "source": "Semantic Scholar",
+   "published": "2026-11-09T00:00:00Z",
+   "cited_by": 0,
+   "s2_url": "https://www.semanticscholar.org/paper/abd68ec27ca62de6d6206bdf1607863f8581dde2",
+   "s2_fields": [],
+   "search_topic": "ai-hardware",
+   "hub": "ai",
+   "topics": [
+    "ai-hardware",
+    "ai-general"
+   ],
+   "companies": [],
+   "first_seen": "2026-12-02T11:22:24Z",
+   "week": "2026-W46"
+  },
+  {
    "id": "doi:10.1038/s41598-026-76486-w",
    "title": "Compact convolutional neural networks for AI-based drone detection system",
    "abstract": "The increasing use of first-person-view drones in modern conflicts has created a demand for compact and reliable detection systems capable of operating in complex electromagnetic environments. These drones continuously transmit video signals through onboard video transmitters, generating radio-frequency emissions that can be exploited for early detection. This study investigates the use of lightweight convolutional neural networks for automated detection of drone signals captured by a software-defined radio-based electronic warfare framework. Samples are converted into rasterized time-domain images, providing a computationally efficient input representation suitable for embedded systems. Several custom model architectures were designed and benchmarked in terms of accuracy, model size, and inference performance using a dataset containing approximately 40,000 labeled images. In addition to offline testing, the models were integrated into a GNU Radio signal processing chain for real-time evaluation. Under the evaluated conditions, the compact models achieved high detection accuracy while maintaining small model size and low inference latency, supporting the feasibility of embedded radio-frequency monitoring.",
@@ -73021,8 +73164,8 @@
     "reliability"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/5eed3e5acfb811fa484f9e54aa7d65a42cf3a4be",
    "first_seen": "2026-11-10T10:18:14Z",
+   "s2_url": "https://www.semanticscholar.org/paper/5eed3e5acfb811fa484f9e54aa7d65a42cf3a4be",
    "week": "2026-W46"
   },
   {
@@ -73412,9 +73555,9 @@
     "hbf"
    ],
    "companies": [],
-   "arxiv_id": "2611.11036",
    "s2_url": "https://www.semanticscholar.org/paper/2d0f10159ea4fe560a6e586c78cbf3ec6669fa87",
    "image": "",
+   "arxiv_id": "2611.11036",
    "first_seen": "2026-11-10T13:02:09Z",
    "week": "2026-W45"
   },
@@ -73558,8 +73701,8 @@
     "reliability"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/00da6a9c77dc6ed0b8a4a58a6ad0bb950e14ad65",
    "first_seen": "2026-11-10T10:18:14Z",
+   "s2_url": "https://www.semanticscholar.org/paper/00da6a9c77dc6ed0b8a4a58a6ad0bb950e14ad65",
    "week": "2026-W45"
   },
   {
@@ -73967,10 +74110,10 @@
     "vlsi"
    ],
    "companies": [],
-   "arxiv_id": "2611.11475",
-   "s2_url": "https://www.semanticscholar.org/paper/b0cdddaec967cf8c44496da87b432d8f4073a4e9",
    "image": "https://arxiv.org/html/2611.11475/2611.11475v1/fig7-layouts.png",
+   "arxiv_id": "2611.11475",
    "first_seen": "2026-11-10T10:18:14Z",
+   "s2_url": "https://www.semanticscholar.org/paper/b0cdddaec967cf8c44496da87b432d8f4073a4e9",
    "week": "2026-W45"
   },
   {
@@ -74230,9 +74373,9 @@
     "vlsi"
    ],
    "companies": [],
-   "arxiv_id": "2611.12968",
    "s2_url": "https://www.semanticscholar.org/paper/8ab2a64ca378c973763ad6dd90a5f006efa84021",
    "image": "https://arxiv.org/html/2611.12968/2611.12968v1/Figure_1.jpg",
+   "arxiv_id": "2611.12968",
    "first_seen": "2026-11-11T06:51:56Z",
    "week": "2026-W45"
   },
@@ -74709,10 +74852,10 @@
     "dram"
    ],
    "companies": [],
-   "arxiv_id": "2611.10930",
-   "s2_url": "https://www.semanticscholar.org/paper/e8efad69826b22759f7302282430014225a2c93c",
    "image": "",
+   "arxiv_id": "2611.10930",
    "first_seen": "2026-11-10T10:18:14Z",
+   "s2_url": "https://www.semanticscholar.org/paper/e8efad69826b22759f7302282430014225a2c93c",
    "week": "2026-W45"
   },
   {
@@ -74971,8 +75114,8 @@
     "sram"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/eb32fae2c8616a196f0b12f953bf1d50b3157c06",
    "first_seen": "2026-11-14T11:05:09Z",
+   "s2_url": "https://www.semanticscholar.org/paper/eb32fae2c8616a196f0b12f953bf1d50b3157c06",
    "week": "2026-W45"
   },
   {
@@ -75846,8 +75989,8 @@
     "ai-general"
    ],
    "companies": [],
-   "arxiv_id": "2611.09141",
    "image": "https://arxiv.org/html/2611.09141/2611.09141v1/fig_spklyrs.png",
+   "arxiv_id": "2611.09141",
    "first_seen": "2026-11-10T10:18:14Z",
    "week": "2026-W45"
   },
@@ -76080,6 +76223,7 @@
     "vlsi"
    ],
    "companies": [],
+   "s2_url": "https://www.semanticscholar.org/paper/1ccfd4c4a4b7f946468c2f992c3e9ea5dfeeaaca",
    "first_seen": "2026-11-10T10:18:14Z",
    "week": "2026-W45"
   },
@@ -76107,34 +76251,6 @@
    ],
    "companies": [],
    "first_seen": "2026-11-20T20:50:36Z",
-   "week": "2026-W45"
-  },
-  {
-   "id": "arxiv:2611.08693",
-   "arxiv_id": "2611.08693",
-   "title": "Enabling Retraining-Free Accurate Inference in Analog Compute in Memory Accelerators",
-   "abstract": "Analog compute-in-memory (CIM) accelerators compute matrix-vector products directly inside memory arrays, eliminating weight movement and promising order-of-magnitude gains in inference efficiency. However, converter and device errors make pretrained models unusable on these arrays, and hardware-aware retraining is costly. We enable retraining-free, accurate inference of pretrained models on simple analog arrays with low-cost, shared calibration. Our key observation is that analog error depends on how each layer is represented on the array, and that this representation can be changed offline without changing the computation. We center the inputs and apply Hadamard rotations designed for analog arrays, which keep shared reference errors spread and confine input mixing to each array. Across CNNs, vision transformers and LLMs up to 14B parameters on PCM and ReRAM, the method brings vision models and larger LLMs within a few points of floating-point accuracy and matches or approaches published hardware-aware training without training any weights. On ReRAM with 6-bit ADCs, it restores ViT-B/16 from 37.4% to 82.9% and Phi-4 from 27.0% to 72.2%, both within 2.2 points of floating-point accuracy.",
-   "authors": [
-    "George Karfakis",
-    "Puneet Gupta"
-   ],
-   "url": "https://arxiv.org/abs/2611.08693",
-   "pdf": "https://arxiv.org/pdf/2611.08693v1",
-   "doi": "10.48550/arxiv.2611.08693",
-   "venue": "arXiv cs.AR",
-   "source": "arXiv",
-   "published": "2026-11-05T20:49:55Z",
-   "search_topic": "emerging-memory",
-   "hub": "device",
-   "topics": [
-    "emerging-memory",
-    "vlsi"
-   ],
-   "companies": [],
-   "image": "",
-   "first_seen": "2026-11-10T10:18:14Z",
-   "field": "Engineering",
-   "s2_url": "https://www.semanticscholar.org/paper/4e47df6d8a5c2bc7b7f8f9237adf4bbae0c8cba4",
    "week": "2026-W45"
   },
   {
@@ -76333,8 +76449,8 @@
     "power-devices"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/08924a9f058d21b9c9399cb57911a8e7832836f3",
    "first_seen": "2026-11-14T11:05:09Z",
+   "s2_url": "https://www.semanticscholar.org/paper/08924a9f058d21b9c9399cb57911a8e7832836f3",
    "week": "2026-W45"
   },
   {
@@ -76429,10 +76545,10 @@
     "vlsi"
    ],
    "companies": [],
-   "arxiv_id": "2611.08405",
-   "image": "https://arxiv.org/html/2611.08405/2611.08405v1/Fig1.png",
-   "first_seen": "2026-11-10T10:18:14Z",
    "s2_url": "https://www.semanticscholar.org/paper/68c4fbf8c37ea2389e194837d4b32ceff55820d0",
+   "image": "https://arxiv.org/html/2611.08405/2611.08405v1/Fig1.png",
+   "arxiv_id": "2611.08405",
+   "first_seen": "2026-11-10T10:18:14Z",
    "week": "2026-W45"
   },
   {
@@ -77006,9 +77122,9 @@
     "emerging-memory"
    ],
    "companies": [],
-   "arxiv_id": "2611.07506",
    "s2_url": "https://www.semanticscholar.org/paper/3d939a8c768d0df54b2c6745411e2416dbe87e4e",
    "image": "https://arxiv.org/html/2611.07506/2611.07506v1/redis-memory-fit.png",
+   "arxiv_id": "2611.07506",
    "first_seen": "2026-11-10T10:18:14Z",
    "week": "2026-W45"
   },
@@ -77348,6 +77464,38 @@
    "week": "2026-W45"
   },
   {
+   "id": "arxiv:2611.08693",
+   "title": "Enabling Retraining-Free Accurate Inference in Analog Compute in Memory Accelerators",
+   "abstract": "Analog compute-in-memory (CIM) accelerators compute matrix-vector products directly inside memory arrays, eliminating weight movement and promising order-of-magnitude gains in inference efficiency. However, converter and device errors make pretrained models unusable on these arrays, and hardware-aware retraining is costly. We enable retraining-free, accurate inference of pretrained models on simple analog arrays with low-cost, shared calibration. Our key observation is that analog error depends on how each layer is represented on the array, and that this representation can be changed offline without changing the computation. We center the inputs and apply Hadamard rotations designed for analog arrays, which keep shared reference errors spread and confine input mixing to each array. Across CNNs, vision transformers and LLMs up to 14B parameters on PCM and ReRAM, the method brings vision models and larger LLMs within a few points of floating-point accuracy and matches or approaches published hardware-aware training without training any weights. On ReRAM with 6-bit ADCs, it restores ViT-B/16 from 37.4% to 82.9% and Phi-4 from 27.0% to 72.2%, both within 2.2 points of floating-point accuracy.",
+   "authors": [
+    "George Karfakis",
+    "Puneet Gupta"
+   ],
+   "url": "https://arxiv.org/abs/2611.08693",
+   "pdf": "https://arxiv.org/pdf/2611.08693v1",
+   "doi": "10.48550/arxiv.2611.08693",
+   "venue": "arXiv",
+   "source": "Semantic Scholar",
+   "published": "2026-11-05T00:00:00Z",
+   "cited_by": 0,
+   "s2_url": "https://www.semanticscholar.org/paper/4e47df6d8a5c2bc7b7f8f9237adf4bbae0c8cba4",
+   "s2_fields": [
+    "Computer Science"
+   ],
+   "search_topic": "emerging-memory",
+   "hub": "device",
+   "topics": [
+    "emerging-memory",
+    "vlsi"
+   ],
+   "companies": [],
+   "image": "",
+   "arxiv_id": "2611.08693",
+   "first_seen": "2026-11-10T10:18:14Z",
+   "field": "Engineering",
+   "week": "2026-W45"
+  },
+  {
    "id": "doi:10.1117/1.jmm.26.1.011204",
    "title": "Effect of photoacid generator loading and quencher on development pathways in a model chemically amplified photoresist",
    "abstract": "BackgroundThe development in photolithography proceeds through multiple steps that require precise monitoring to capture each procedure. Although standard sensitivity analysis defines the static dose-to-clear endpoint, these conventional metrics fail to resolve the time-dependent physical and chemical pathways that dictate final pattern quality.AimWe aim to determine the effect of photoacid generator (PAG) loading and quencher additives on the sensitivity and time-resolved development pathways of a model chemically amplified photoresist exposed under extreme ultraviolet (EUV).ApproachInitial sensitivity analysis on silicon substrates established a dose-to-clear reference window for all resist formulations. Using this defined exposure range, a quartz crystal microbalance with resistance monitoring tracked real-time dissolution kinetics from low doses through full clearance in a diluted developer.ResultsDevelopment behavior was categorized into four distinct modes based on resonant frequency and motional resistance. Increasing PAG concentration or exposure dose systematically shifted the observed development behavior from diffusion-dominated uptake toward rapid bulk dissolution.ConclusionsSamples exhibiting similar final thicknesses can evolve through fundamentally distinct time-resolved development pathways. Here, we report a model photoresist formulation that transitions from swelling (at 5 wt.% PAG) to nonswelling behavior (at 10 and 20 wt.% PAG) during dissolution in a diluted developer. In addition, resists containing a photo-decomposable quencher required a higher exposure dose than their quencher-free counterparts to achieve similar dissolution behavior. Ultimately, these findings demonstrate that real-time kinetic measurements are essential to capture the critical, transient interfacial states that govern EUV resist dissolution.",
@@ -77521,8 +77669,8 @@
     "process"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/18bb3b23f0caffbcf2d9b61de81a40bd02e97f3b",
    "first_seen": "2026-11-10T10:18:14Z",
+   "s2_url": "https://www.semanticscholar.org/paper/18bb3b23f0caffbcf2d9b61de81a40bd02e97f3b",
    "week": "2026-W45"
   },
   {
@@ -77551,8 +77699,8 @@
    "companies": [
     "Cadence"
    ],
-   "s2_url": "https://www.semanticscholar.org/paper/b4b5a7e0074a35d80e2fa392139cfefcf0c5739a",
    "first_seen": "2026-11-10T10:18:14Z",
+   "s2_url": "https://www.semanticscholar.org/paper/b4b5a7e0074a35d80e2fa392139cfefcf0c5739a",
    "week": "2026-W45"
   },
   {
@@ -77610,8 +77758,8 @@
     "ai-general"
    ],
    "companies": [],
-   "arxiv_id": "2611.07707",
    "image": "https://arxiv.org/html/2611.07707/2611.07707v1/paper_overview_v4.png",
+   "arxiv_id": "2611.07707",
    "first_seen": "2026-11-10T10:18:14Z",
    "field": "Engineering",
    "week": "2026-W45"
@@ -78607,15 +78755,15 @@
    "s2_fields": [
     "Computer Science"
    ],
-   "search_topic": "modeling",
+   "search_topic": "emerging-memory",
    "hub": "device",
    "topics": [
     "emerging-memory",
     "modeling"
    ],
    "companies": [],
-   "arxiv_id": "2611.06127",
    "image": "https://arxiv.org/html/2611.06127/2611.06127v1/measurement_setup.png",
+   "arxiv_id": "2611.06127",
    "first_seen": "2026-11-10T10:18:14Z",
    "field": "Engineering",
    "week": "2026-W45"
@@ -78672,8 +78820,8 @@
     "sram"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/c16b6c14c4373ae2e6a859348d818847a3a2813c",
    "first_seen": "2026-11-14T11:05:09Z",
+   "s2_url": "https://www.semanticscholar.org/paper/c16b6c14c4373ae2e6a859348d818847a3a2813c",
    "week": "2026-W45"
   },
   {
@@ -78879,8 +79027,8 @@
     "packaging"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/1a8bceaf6f0c6c6318b32a33df2415089896b17b",
    "first_seen": "2026-11-14T11:05:09Z",
+   "s2_url": "https://www.semanticscholar.org/paper/1a8bceaf6f0c6c6318b32a33df2415089896b17b",
    "week": "2026-W45"
   },
   {
@@ -79805,9 +79953,9 @@
     "hbf"
    ],
    "companies": [],
-   "arxiv_id": "2611.04144",
    "s2_url": "https://www.semanticscholar.org/paper/60ed914a94e2f698b10d6e2de25bf2c4db49d056",
    "image": "https://arxiv.org/html/2611.04144/2611.04144v1/fig4a_qwen35_1dgx.png",
+   "arxiv_id": "2611.04144",
    "first_seen": "2026-11-10T13:02:09Z",
    "week": "2026-W45"
   },
@@ -80147,8 +80295,8 @@
     "process"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/5cac377a5b7025ffd911fdc6891fc0ba24e27bc2",
    "first_seen": "2026-11-14T11:05:09Z",
+   "s2_url": "https://www.semanticscholar.org/paper/5cac377a5b7025ffd911fdc6891fc0ba24e27bc2",
    "week": "2026-W45"
   },
   {
@@ -80263,10 +80411,10 @@
    "cited_by": 0,
    "s2_url": "https://www.semanticscholar.org/paper/003e3e4b9177c2f91d1b852c94419dfccda1bb6b",
    "s2_fields": [],
-   "search_topic": "dram",
-   "hub": "device",
+   "search_topic": "ai-hardware",
+   "hub": "ai",
    "topics": [
-    "vlsi"
+    "ai-general"
    ],
    "companies": [],
    "first_seen": "2026-11-14T18:40:36Z",
@@ -80295,9 +80443,9 @@
     "modeling"
    ],
    "companies": [],
-   "arxiv_id": "2611.05194",
    "s2_url": "https://www.semanticscholar.org/paper/41c22d97bb0a9d0aa99b2a23f553d3e491ca5524",
    "image": "",
+   "arxiv_id": "2611.05194",
    "first_seen": "2026-11-10T10:18:14Z",
    "week": "2026-W45"
   },
@@ -80326,8 +80474,8 @@
     "ai-general"
    ],
    "companies": [],
-   "arxiv_id": "2611.04740",
    "image": "https://arxiv.org/html/2611.04740/2611.04740v1/images/tensix.png",
+   "arxiv_id": "2611.04740",
    "first_seen": "2026-11-14T07:14:54Z",
    "week": "2026-W45"
   },
@@ -80595,8 +80743,8 @@
    "companies": [
     "Micron"
    ],
-   "s2_url": "https://www.semanticscholar.org/paper/79214601a23aa6e415439953185b25d070088962",
    "first_seen": "2026-11-10T10:18:14Z",
+   "s2_url": "https://www.semanticscholar.org/paper/79214601a23aa6e415439953185b25d070088962",
    "week": "2026-W45"
   },
   {
@@ -81628,8 +81776,8 @@
     "vlsi"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/d3ee77d0ac71c3829b28068ca0b4298cd92be4fb",
    "first_seen": "2026-11-14T07:14:54Z",
+   "s2_url": "https://www.semanticscholar.org/paper/d3ee77d0ac71c3829b28068ca0b4298cd92be4fb",
    "week": "2026-W45"
   },
   {
@@ -82044,9 +82192,9 @@
     "vlsi"
    ],
    "companies": [],
-   "arxiv_id": "2611.02520",
    "s2_url": "https://www.semanticscholar.org/paper/0cc64856e09241b76c24442cb5dc6aad2b92c609",
    "image": "https://arxiv.org/html/2611.02520/2611.02520v1/Figure1.jpg",
+   "arxiv_id": "2611.02520",
    "first_seen": "2026-11-10T10:18:14Z",
    "week": "2026-W45"
   },
@@ -82170,10 +82318,10 @@
     "dram"
    ],
    "companies": [],
-   "arxiv_id": "2611.02401",
-   "s2_url": "https://www.semanticscholar.org/paper/22450515addd153781810625f58f7f3df7aeee0b",
    "image": "",
+   "arxiv_id": "2611.02401",
    "first_seen": "2026-11-10T10:18:14Z",
+   "s2_url": "https://www.semanticscholar.org/paper/22450515addd153781810625f58f7f3df7aeee0b",
    "week": "2026-W45"
   },
   {
@@ -82411,7 +82559,7 @@
    "cited_by": 0,
    "s2_url": "https://www.semanticscholar.org/paper/ed1b3ab1b70508ed5d904e4d23717e9594774600",
    "s2_fields": [],
-   "search_topic": "dram",
+   "search_topic": "materials",
    "hub": "device",
    "topics": [
     "dram",
@@ -82817,7 +82965,7 @@
    "cited_by": 0,
    "s2_url": "https://www.semanticscholar.org/paper/f14210c5a910b01c1b21453e12399faab69f664c",
    "s2_fields": [],
-   "search_topic": "sram",
+   "search_topic": "logic-devices",
    "hub": "device",
    "topics": [
     "dram",
@@ -82996,11 +83144,10 @@
    "cited_by": 0,
    "s2_url": "https://www.semanticscholar.org/paper/d12c90891137937f0fb7587cc3360fe8957eae29",
    "s2_fields": [],
-   "search_topic": "packaging",
-   "hub": "device",
+   "search_topic": "ai-hardware",
+   "hub": "ai",
    "topics": [
-    "interconnects",
-    "packaging"
+    "ai-hardware"
    ],
    "companies": [],
    "first_seen": "2026-11-14T11:05:09Z",
@@ -83148,9 +83295,9 @@
     "vlsi"
    ],
    "companies": [],
-   "arxiv_id": "2611.01707",
    "s2_url": "https://www.semanticscholar.org/paper/ffb325fc3bfd88fe1e676fb8226e009ae574b240",
    "image": "https://arxiv.org/html/2611.01707/2611.01707v1/figures/imc_intro.png",
+   "arxiv_id": "2611.01707",
    "first_seen": "2026-11-10T10:18:14Z",
    "week": "2026-W44"
   },
@@ -83525,7 +83672,7 @@
    "cited_by": 0,
    "s2_url": "https://www.semanticscholar.org/paper/287c7a917b06f5c1287e336d7e43e443d07fce9c",
    "s2_fields": [],
-   "search_topic": "dram",
+   "search_topic": "nand",
    "hub": "device",
    "topics": [
     "dram",
@@ -86556,7 +86703,7 @@
    "cited_by": 0,
    "s2_url": "https://www.semanticscholar.org/paper/dfa252addfb34c6d62f3467d8a19e7d886abe2a1",
    "s2_fields": [],
-   "search_topic": "reliability",
+   "search_topic": "emerging-memory",
    "hub": "device",
    "topics": [
     "reliability",
@@ -87109,9 +87256,9 @@
     "ai-for-devices"
    ],
    "companies": [],
-   "arxiv_id": "2611.00806",
    "s2_url": "https://www.semanticscholar.org/paper/70cbd4c13879ed4346bea4c8b8d7de4a30d387f8",
    "image": "https://arxiv.org/html/2611.00806/2611.00806v1/data-heterogenity-v2.png",
+   "arxiv_id": "2611.00806",
    "first_seen": "2026-11-10T10:18:14Z",
    "week": "2026-W44"
   },
@@ -87141,8 +87288,8 @@
     "vlsi"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/14df8d6c66ec34e71e7f6c165bf9778ddb8648f4",
    "first_seen": "2026-11-14T11:05:09Z",
+   "s2_url": "https://www.semanticscholar.org/paper/14df8d6c66ec34e71e7f6c165bf9778ddb8648f4",
    "week": "2026-W44"
   },
   {
@@ -87741,9 +87888,9 @@
     "sram"
    ],
    "companies": [],
-   "arxiv_id": "2611.00292",
    "s2_url": "https://www.semanticscholar.org/paper/321ec2af762c6f49790c37c691ce39e3c87f9b00",
    "image": "https://arxiv.org/html/2611.00292/2611.00292v1/Fig_3_elegante.png",
+   "arxiv_id": "2611.00292",
    "first_seen": "2026-11-10T10:18:14Z",
    "week": "2026-W44"
   },
@@ -87770,9 +87917,9 @@
     "process"
    ],
    "companies": [],
-   "arxiv_id": "2611.03707",
    "s2_url": "https://www.semanticscholar.org/paper/6df8d0307ef28bbc09c312b81a8773abee472b2b",
    "image": "https://arxiv.org/html/2611.03707/2611.03707v1/case4_gaas.png",
+   "arxiv_id": "2611.03707",
    "first_seen": "2026-11-10T10:18:14Z",
    "week": "2026-W44"
   },
@@ -88059,9 +88206,9 @@
     "vlsi"
    ],
    "companies": [],
-   "arxiv_id": "2611.05415",
    "s2_url": "https://www.semanticscholar.org/paper/231f88b6141f21c7b2575f8825e0ca44b496e934",
    "image": "https://arxiv.org/html/2611.05415/2611.05415v1/Figures/OverviewWorkingModel.png",
+   "arxiv_id": "2611.05415",
    "first_seen": "2026-11-10T10:18:14Z",
    "week": "2026-W44"
   },
@@ -89000,8 +89147,8 @@
     "process"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/a47d84b9a70d4c246566e3cbd72e4ef11fb7f9d3",
    "first_seen": "2026-11-14T11:05:09Z",
+   "s2_url": "https://www.semanticscholar.org/paper/a47d84b9a70d4c246566e3cbd72e4ef11fb7f9d3",
    "week": "2026-W44"
   },
   {
@@ -89176,14 +89323,14 @@
    "s2_fields": [
     "Physics"
    ],
-   "search_topic": "ai-hardware",
-   "hub": "ai",
+   "search_topic": "emerging-memory",
+   "hub": "device",
    "topics": [
-    "ai-hardware"
+    "emerging-memory"
    ],
    "companies": [],
-   "arxiv_id": "2610.39625",
    "image": "https://arxiv.org/html/2610.39625/2610.39625v1/Fig_23pt1.png",
+   "arxiv_id": "2610.39625",
    "first_seen": "2026-11-10T10:18:14Z",
    "week": "2026-W44"
   },
@@ -89216,9 +89363,9 @@
     "interconnects"
    ],
    "companies": [],
-   "arxiv_id": "2610.40000",
    "s2_url": "https://www.semanticscholar.org/paper/8e2adf138c695ce975d4e97f6a0a3a7a7563d34a",
    "image": "",
+   "arxiv_id": "2610.40000",
    "first_seen": "2026-11-10T10:18:14Z",
    "week": "2026-W44"
   },
@@ -89617,8 +89764,8 @@
     "vlsi"
    ],
    "companies": [],
-   "arxiv_id": "2610.39688",
    "image": "https://arxiv.org/html/2610.39688/2610.39688v2/1_Full_Attack_USE.png",
+   "arxiv_id": "2610.39688",
    "first_seen": "2026-11-10T10:18:14Z",
    "field": "Engineering",
    "week": "2026-W44"
@@ -89769,10 +89916,10 @@
     "emerging-memory"
    ],
    "companies": [],
-   "arxiv_id": "2610.39420",
-   "image": "https://arxiv.org/html/2610.39420/2610.39420v1/Depression_crop.png",
-   "first_seen": "2026-11-10T10:18:14Z",
    "s2_url": "https://www.semanticscholar.org/paper/2eb17b6304fd35adf822a2cf1cec7ff32ad5276d",
+   "image": "https://arxiv.org/html/2610.39420/2610.39420v1/Depression_crop.png",
+   "arxiv_id": "2610.39420",
+   "first_seen": "2026-11-10T10:18:14Z",
    "week": "2026-W44"
   },
   {
@@ -90104,8 +90251,8 @@
     "process"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/63e5c12d624cbb45cbc56a25d5d328c012e726c8",
    "first_seen": "2026-11-14T11:05:09Z",
+   "s2_url": "https://www.semanticscholar.org/paper/63e5c12d624cbb45cbc56a25d5d328c012e726c8",
    "week": "2026-W44"
   },
   {
@@ -90172,8 +90319,8 @@
     "power-devices"
    ],
    "companies": [],
-   "arxiv_id": "2610.40993",
    "image": "",
+   "arxiv_id": "2610.40993",
    "first_seen": "2026-11-10T10:18:14Z",
    "field": "Physics and Astronomy",
    "week": "2026-W44"
@@ -90242,8 +90389,8 @@
     "ai-hardware"
    ],
    "companies": [],
-   "arxiv_id": "2610.39222",
    "image": "https://arxiv.org/html/2610.39222/2610.39222v2/feasible.png",
+   "arxiv_id": "2610.39222",
    "first_seen": "2026-11-10T10:18:14Z",
    "week": "2026-W44"
   },
@@ -90406,10 +90553,10 @@
     "vlsi"
    ],
    "companies": [],
-   "arxiv_id": "2610.39515",
-   "s2_url": "https://www.semanticscholar.org/paper/a9ea31405c343bdce443758f39ad4eccf48cc940",
    "image": "https://arxiv.org/html/2610.39515/2610.39515v1/Fig2.superellipse_prelim.png",
+   "arxiv_id": "2610.39515",
    "first_seen": "2026-11-10T10:18:14Z",
+   "s2_url": "https://www.semanticscholar.org/paper/a9ea31405c343bdce443758f39ad4eccf48cc940",
    "week": "2026-W44"
   },
   {
@@ -90558,8 +90705,8 @@
     "process"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/e32861d1db1c718252b1552615ff8b4af4d473e8",
    "first_seen": "2026-11-14T11:05:09Z",
+   "s2_url": "https://www.semanticscholar.org/paper/e32861d1db1c718252b1552615ff8b4af4d473e8",
    "week": "2026-W44"
   },
   {
@@ -90709,8 +90856,8 @@
     "dielectrics"
    ],
    "companies": [],
-   "first_seen": "2026-11-14T11:05:09Z",
    "s2_url": "https://www.semanticscholar.org/paper/8278138510722c7149beea96cf26e014b6fda0fa",
+   "first_seen": "2026-11-14T11:05:09Z",
    "week": "2026-W44"
   },
   {
@@ -90741,9 +90888,9 @@
     "nand"
    ],
    "companies": [],
-   "arxiv_id": "2610.38262",
    "s2_url": "https://www.semanticscholar.org/paper/53f87b76ba89d8ba1117b3603ca61ba0484b0c3d",
    "image": "https://arxiv.org/html/2610.38262/2610.38262v1/intro.png",
+   "arxiv_id": "2610.38262",
    "first_seen": "2026-11-10T10:18:14Z",
    "week": "2026-W44"
   },
@@ -91186,8 +91333,8 @@
     "power-devices"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/c605f389f8884b6770ca4506a2230774bf89fadf",
    "first_seen": "2026-11-14T11:05:09Z",
+   "s2_url": "https://www.semanticscholar.org/paper/c605f389f8884b6770ca4506a2230774bf89fadf",
    "week": "2026-W44"
   },
   {
@@ -91374,9 +91521,9 @@
     "sram"
    ],
    "companies": [],
-   "arxiv_id": "2610.37033",
    "s2_url": "https://www.semanticscholar.org/paper/a5740d38a141cce56dade5e3920f5426d64e43f4",
    "image": "",
+   "arxiv_id": "2610.37033",
    "first_seen": "2026-11-10T10:18:14Z",
    "week": "2026-W44"
   },
@@ -91749,10 +91896,10 @@
    "companies": [
     "TSMC"
    ],
-   "arxiv_id": "2610.37601",
-   "s2_url": "https://www.semanticscholar.org/paper/159206c79fd6bd08786edd944f5ae290f81f1ed1",
    "image": "https://arxiv.org/html/2610.37601/2610.37601v1/Arch.png",
+   "arxiv_id": "2610.37601",
    "first_seen": "2026-11-10T10:18:14Z",
+   "s2_url": "https://www.semanticscholar.org/paper/159206c79fd6bd08786edd944f5ae290f81f1ed1",
    "week": "2026-W44"
   },
   {
@@ -91785,8 +91932,8 @@
     "power-devices"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/209a3f7c3163d58990f344d94c98ca3005ffa4a8",
    "first_seen": "2026-11-14T11:05:09Z",
+   "s2_url": "https://www.semanticscholar.org/paper/209a3f7c3163d58990f344d94c98ca3005ffa4a8",
    "week": "2026-W44"
   },
   {
@@ -91865,7 +92012,7 @@
    "venue": "arXiv",
    "source": "Semantic Scholar",
    "published": "2026-10-27T00:00:00Z",
-   "cited_by": 0,
+   "cited_by": 1,
    "s2_url": "https://www.semanticscholar.org/paper/d1e5a9298c85adf5bd179952a5a07df9357611c8",
    "s2_fields": [
     "Computer Science",
@@ -91877,8 +92024,8 @@
     "modeling"
    ],
    "companies": [],
-   "arxiv_id": "2610.37121",
    "image": "",
+   "arxiv_id": "2610.37121",
    "first_seen": "2026-11-10T10:18:14Z",
    "week": "2026-W44"
   },
@@ -92302,8 +92449,8 @@
     "process"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/2335e8178fa4e0ad5301d66b1907a9ffe799b3f5",
    "first_seen": "2026-11-14T11:05:09Z",
+   "s2_url": "https://www.semanticscholar.org/paper/2335e8178fa4e0ad5301d66b1907a9ffe799b3f5",
    "week": "2026-W44"
   },
   {
@@ -92391,11 +92538,10 @@
    "cited_by": 0,
    "s2_url": "https://www.semanticscholar.org/paper/5c3bf880775df8aba4cf75698e70162dd8f00820",
    "s2_fields": [],
-   "search_topic": "packaging",
-   "hub": "device",
+   "search_topic": "ai-hardware",
+   "hub": "ai",
    "topics": [
-    "interconnects",
-    "reliability"
+    "ai-general"
    ],
    "companies": [],
    "first_seen": "2026-11-14T11:05:09Z",
@@ -92825,8 +92971,8 @@
     "power-devices"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/4e2f1283f08e6ac37e1c10ec40b4720e7f998433",
    "first_seen": "2026-11-14T11:05:09Z",
+   "s2_url": "https://www.semanticscholar.org/paper/4e2f1283f08e6ac37e1c10ec40b4720e7f998433",
    "week": "2026-W44"
   },
   {
@@ -92967,8 +93113,8 @@
     "interconnects"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/6beca6327ed626ebf76f6d7beba754502521195c",
    "first_seen": "2026-11-14T11:05:09Z",
+   "s2_url": "https://www.semanticscholar.org/paper/6beca6327ed626ebf76f6d7beba754502521195c",
    "week": "2026-W44"
   },
   {
@@ -93054,8 +93200,8 @@
     "ai-hardware"
    ],
    "companies": [],
-   "arxiv_id": "2611.00104",
    "image": "https://arxiv.org/html/2611.00104/2611.00104v1/figs/waveform.png",
+   "arxiv_id": "2611.00104",
    "first_seen": "2026-11-14T11:05:09Z",
    "week": "2026-W44"
   },
@@ -93979,8 +94125,8 @@
     "reliability"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/0cefca213a1a58077ec843ce2ff31ad7aa7f8f55",
    "first_seen": "2026-11-14T11:05:09Z",
+   "s2_url": "https://www.semanticscholar.org/paper/0cefca213a1a58077ec843ce2ff31ad7aa7f8f55",
    "week": "2026-W44"
   },
   {
@@ -94034,8 +94180,8 @@
     "ai-hardware"
    ],
    "companies": [],
-   "arxiv_id": "2610.34738",
    "image": "",
+   "arxiv_id": "2610.34738",
    "first_seen": "2026-11-14T11:05:09Z",
    "week": "2026-W44"
   },
@@ -94485,8 +94631,8 @@
     "dram"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/5ae1b216be23a5a5c1a68088a4bcb17db1aaab21",
    "first_seen": "2026-11-14T11:05:09Z",
+   "s2_url": "https://www.semanticscholar.org/paper/5ae1b216be23a5a5c1a68088a4bcb17db1aaab21",
    "week": "2026-W43"
   },
   {
@@ -94514,7 +94660,7 @@
    "s2_fields": [
     "Engineering"
    ],
-   "search_topic": "sram",
+   "search_topic": "process",
    "hub": "device",
    "topics": [
     "sram",
@@ -95301,7 +95447,7 @@
    "s2_fields": [
     "Engineering"
    ],
-   "search_topic": "dram",
+   "search_topic": "process",
    "hub": "device",
    "topics": [
     "dram",
@@ -95336,7 +95482,7 @@
    "s2_fields": [
     "Engineering"
    ],
-   "search_topic": "dram",
+   "search_topic": "process",
    "hub": "device",
    "topics": [
     "dram",
@@ -95368,7 +95514,7 @@
    "s2_fields": [
     "Engineering"
    ],
-   "search_topic": "dram",
+   "search_topic": "process",
    "hub": "device",
    "topics": [
     "dram",
@@ -95780,7 +95926,7 @@
    "s2_fields": [
     "Engineering"
    ],
-   "search_topic": "dram",
+   "search_topic": "process",
    "hub": "device",
    "topics": [
     "process"
@@ -96794,7 +96940,7 @@
    "s2_fields": [
     "Engineering"
    ],
-   "search_topic": "dram",
+   "search_topic": "process",
    "hub": "device",
    "topics": [
     "process"
@@ -96858,8 +97004,8 @@
     "power-devices"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/bac943b7cf6a148f73668365d37de3a2e28396a8",
    "first_seen": "2026-11-14T11:05:09Z",
+   "s2_url": "https://www.semanticscholar.org/paper/bac943b7cf6a148f73668365d37de3a2e28396a8",
    "week": "2026-W43"
   },
   {
@@ -96917,7 +97063,7 @@
    "s2_fields": [
     "Engineering"
    ],
-   "search_topic": "dram",
+   "search_topic": "process",
    "hub": "device",
    "topics": [
     "process"
@@ -97320,9 +97466,9 @@
     "vlsi"
    ],
    "companies": [],
-   "arxiv_id": "2610.31024",
    "s2_url": "https://www.semanticscholar.org/paper/95b3820b294e8d1ba4ffcabf7bcaf6e20e5e96d4",
    "image": "https://arxiv.org/html/2610.31024/2610.31024v1/flow.png",
+   "arxiv_id": "2610.31024",
    "first_seen": "2026-11-14T11:05:09Z",
    "week": "2026-W43"
   },
@@ -98845,39 +98991,6 @@
    "week": "2026-W43"
   },
   {
-   "id": "arxiv:2610.27910",
-   "arxiv_id": "2610.27910",
-   "title": "Local learning with imperfect analog synapses",
-   "abstract": "Analog in-memory computing delivers efficient neural network inference at the edge, but systems deployed in non-stationary environments may need to adapt in situ to locally acquired data. Backpropagation faces two structural obstacles here. Its global error transport lets stochastic write errors compound across layers, and its backward pass demands bidirectional, high-precision peripheral circuitry absent from inference-oriented crossbar arrays. We introduce Channel-wise Spatial Gradient learning (CwSG), a strictly local, forward-only rule that trains each convolutional layer by rewarding spatial variation in its feature maps. In simulations replaying the measured trajectories of 1,189 phase-change memory and 1,268 filamentary memristor devices, CwSG learns with single, unverified, sub-1 V pulses. It matches backpropagation on phase-change memory with 59-fold fewer pulses and outperforms it by 53 percentage points on highly variable filamentary memristors, with 8-bit forward converters and without transposed crossbar reads or network-wide activation storage. Analog training thus becomes a problem of credit assignment, in which algorithmic design rather than hardware compensation alone overcomes severe programming noise.",
-   "authors": [
-    "Théo Dupuis",
-    "Adrien Renaudineau",
-    "Guillaume Bourgeois",
-    "Joel Minguet Lopez",
-    "Gabriele Navarro",
-    "Jean-Michel Portal",
-    "Elisa Vianello",
-    "Jacques-Olivier Klein"
-   ],
-   "url": "https://arxiv.org/abs/2610.27910",
-   "pdf": "https://arxiv.org/pdf/2610.27910v1",
-   "doi": null,
-   "venue": "arXiv cs.ET",
-   "source": "arXiv",
-   "published": "2026-10-20T09:23:26Z",
-   "search_topic": "emerging-memory",
-   "hub": "device",
-   "topics": [
-    "emerging-memory",
-    "vlsi"
-   ],
-   "companies": [],
-   "image": "",
-   "first_seen": "2026-11-14T11:05:09Z",
-   "s2_url": "https://www.semanticscholar.org/paper/879f4de3e64e54ac467f7a379008a623d43fcf37",
-   "week": "2026-W43"
-  },
-  {
    "id": "doi:10.1016/j.finel.2026.104659",
    "title": "Wafer-to-Wafer bonding: Part: I - The coupled physics problem and the 2D finite element implementation",
    "abstract": "Wafer-to-wafer (WxW) bonding is a key enabler for three-dimensional integration, including hybrid bonding for fine-pitch Cu–Cu interconnects. During bonding, wafer deformation and the air entrapped between the wafers interact through a strongly coupled, time-dependent fluid–structure interaction (FSI) that can produce non-intuitive bonding dynamics and process sensitivities. This paper develops a mathematically consistent reduced-order model for WxW bonding by deriving a Kirchhoff–Love plate equation for wafer bending from three-dimensional linear elasticity and coupling it to a Reynolds lubrication equation for the inter-wafer air film. The resulting nonlinear plate–Reynolds system is discretized and solved monolithically in the high-performance FEniCSx framework using a C 0 interior-penalty formulation for the fourth-order plate operator, standard continuous Galerkin discretization for the pressure field, implicit time integration, and a Newton solver with automatic differentiation. Simulations reproduce experimentally reported wafer displacement histories for multiple initial gaps and verify force equilibrium at the bond front, where the Reynolds pressure acts as an effective contact reaction. Parametric studies reveal nonlinear, and in some cases non-monotonic, sensitivities of bonding-front kinetics to the initial gap, air viscosity, and interfacial energy, providing actionable trends for process optimization.",
@@ -99018,8 +99131,8 @@
     "process"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/223a9562ccabaefb60054c7815dba26ccc135036",
    "first_seen": "2026-11-14T11:05:09Z",
+   "s2_url": "https://www.semanticscholar.org/paper/223a9562ccabaefb60054c7815dba26ccc135036",
    "week": "2026-W43"
   },
   {
@@ -99114,6 +99227,43 @@
     "materials"
    ],
    "companies": [],
+   "first_seen": "2026-11-14T11:05:09Z",
+   "week": "2026-W43"
+  },
+  {
+   "id": "arxiv:2610.27910",
+   "title": "Local learning with imperfect analog synapses",
+   "abstract": "Analog in-memory computing delivers efficient neural network inference at the edge, but systems deployed in non-stationary environments may need to adapt in situ to locally acquired data. Backpropagation faces two structural obstacles here. Its global error transport lets stochastic write errors compound across layers, and its backward pass demands bidirectional, high-precision peripheral circuitry absent from inference-oriented crossbar arrays. We introduce Channel-wise Spatial Gradient learning (CwSG), a strictly local, forward-only rule that trains each convolutional layer by rewarding spatial variation in its feature maps. In simulations replaying the measured trajectories of 1,189 phase-change memory and 1,268 filamentary memristor devices, CwSG learns with single, unverified, sub-1 V pulses. It matches backpropagation on phase-change memory with 59-fold fewer pulses and outperforms it by 53 percentage points on highly variable filamentary memristors, with 8-bit forward converters and without transposed crossbar reads or network-wide activation storage. Analog training thus becomes a problem of credit assignment, in which algorithmic design rather than hardware compensation alone overcomes severe programming noise.",
+   "authors": [
+    "T. Dupuis",
+    "A. Renaudineau",
+    "G. Bourgeois",
+    "J. Minguet Lopez",
+    "Gabriele Navarro",
+    "J. Portal",
+    "E. Vianello",
+    "Jacques-Olivier Klein"
+   ],
+   "url": "https://arxiv.org/abs/2610.27910",
+   "pdf": "https://arxiv.org/pdf/2610.27910v1",
+   "doi": null,
+   "venue": "arXiv",
+   "source": "Semantic Scholar",
+   "published": "2026-10-20T00:00:00Z",
+   "cited_by": 1,
+   "s2_url": "https://www.semanticscholar.org/paper/879f4de3e64e54ac467f7a379008a623d43fcf37",
+   "s2_fields": [
+    "Computer Science"
+   ],
+   "search_topic": "emerging-memory",
+   "hub": "device",
+   "topics": [
+    "emerging-memory",
+    "vlsi"
+   ],
+   "companies": [],
+   "image": "",
+   "arxiv_id": "2610.27910",
    "first_seen": "2026-11-14T11:05:09Z",
    "week": "2026-W43"
   },
@@ -99346,40 +99496,6 @@
    "week": "2026-W43"
   },
   {
-   "id": "doi:10.48550/arxiv.2610.26530",
-   "arxiv_id": "2610.26530",
-   "title": "UnO-NeSy: Optimizing Neuro-Symbolic Computing with Unified FeFET Based In-Memory System",
-   "abstract": "Neuro-symbolic artificial intelligence (NeSy AI) combines neural perception with symbolic reasoning, enabling logical reasoning. Hyperdimensional computing (HDC) is promising for NeSy AI, owing to its high parallelism and strong robustness to noise. However, the dense neural operations and memory-intensive symbolic inference in NeSy impose a severe \"memory wall\" bottleneck. Existing NeSy accelerators either focus solely on symbolic kernels or rely on conventional digital architectures, lacking a unified and energy-efficient hardware substrate. Moreover, exploring optimal hardware design configurations often requires costly trial-and-error. In this work, we propose UnO-NeSy, a unified CiM framework for optimizing NeSy computing. UnO-NeSy consists of UnO-CiM, an ultra-low-power NeSy architecture based on a homogeneous 2FeFET--2R compute-in-memory (CiM) array that supports both neural computation and HDC reasoning, and UnO-Sim, a cross-workload, end-to-end CiM simulator that models device non-idealities, neural quantization effects, and HDC execution behavior for accurate system-level evaluation. Built on UnO-Sim, we further develop an automated optimizer to identify workload-specific operating points under coupled energy, accuracy, and hardware constraints. By optimizing the operating configuration of the baseline 2FeFET--2R design, UnO-NeSy achieves $61.8\\%$ higher energy efficiency and $38.2\\%$ lower full-system inference energy. Across seven RAVEN configurations, UnO-NeSy achieves $96.2\\%$ average reasoning accuracy under hardware non-idealities, demonstrating a practical and scalable path toward ultra-low-power NeSy hardware.",
-   "authors": [
-    "Yifei Zhou",
-    "Zhiying Zhu",
-    "Yuxiao Jiang",
-    "Yihan Mao",
-    "Jiaqi Zhang",
-    "Yuxiao Yang",
-    "Zhiguo Shi",
-    "Zheyu Yan"
-   ],
-   "url": "https://arxiv.org/abs/2610.26530",
-   "pdf": "https://arxiv.org/pdf/2610.26530v1",
-   "doi": "10.48550/arxiv.2610.26530",
-   "venue": "arXiv cs.ET",
-   "source": "arXiv",
-   "published": "2026-10-19T14:56:41Z",
-   "search_topic": "emerging-memory",
-   "hub": "device",
-   "topics": [
-    "emerging-memory",
-    "vlsi"
-   ],
-   "companies": [],
-   "image": "https://arxiv.org/html/2610.26530/2610.26530v1/overview.png",
-   "first_seen": "2026-11-14T11:05:09Z",
-   "field": "Engineering",
-   "s2_url": "https://www.semanticscholar.org/paper/39c3b48d490f147b0df4690d2860820382e7bd69",
-   "week": "2026-W43"
-  },
-  {
    "id": "arxiv:2610.26131",
    "arxiv_id": "2610.26131",
    "title": "A Hybrid GPU and Processing-Near-Memory Architecture with Shared DRAM for Efficient Prefill-Decode Disaggregation",
@@ -99405,36 +99521,6 @@
    "companies": [],
    "image": "https://arxiv.org/html/2610.26131/2610.26131v1/Figure/intro3.png",
    "first_seen": "2026-11-14T11:05:09Z",
-   "week": "2026-W43"
-  },
-  {
-   "id": "arxiv:2610.26118",
-   "arxiv_id": "2610.26118",
-   "title": "Superposed analog memory for vector storage in neural networks",
-   "abstract": "The growing memory demands of artificial neural networks pose a major challenge for energy-efficient computing, particularly for models that rely on large collections of high-dimensional weight and embedding vectors. Conventional memory architectures store these vectors individually, requiring many memory cells per vector and limiting achievable storage density. Here we demonstrate an analog memory architecture that encodes multiple vectors in a distributed superposition within a single memory array. Individual vectors are recovered through in-memory matrix-vector multiplication, allowing the degree of superposition to be tuned to balance storage density against recall fidelity. This approach introduces a new scaling dimension for analog memory, in which effective storage density can be increased without a corresponding increase in the number of physical memory cells. The distributed representation also provides resilience to device-level noise. We implement the architecture on a prototype phase-change memory chip and experimentally evaluate it using embedding tables from deep learning recommendation models and large language models. The results demonstrate inference accuracy comparable to full-precision software baselines, establishing analog superposition as a promising route towards dense, energy-efficient memory for artificial intelligence.",
-   "authors": [
-    "Athanasios Vasilopoulos",
-    "Patrick Diener",
-    "Michael Hersche",
-    "Abbas Rahimi",
-    "Abu Sebastian"
-   ],
-   "url": "https://arxiv.org/abs/2610.26118",
-   "pdf": "https://arxiv.org/pdf/2610.26118v1",
-   "doi": "10.48550/arxiv.2610.26118",
-   "venue": "arXiv cs.ET",
-   "source": "arXiv",
-   "published": "2026-10-19T10:11:15Z",
-   "search_topic": "emerging-memory",
-   "hub": "device",
-   "topics": [
-    "vlsi"
-   ],
-   "companies": [],
-   "image": "https://arxiv.org/html/2610.26118/2610.26118v1/figure4.png",
-   "first_seen": "2026-11-14T11:05:09Z",
-   "field": "Engineering",
-   "s2_url": "https://www.semanticscholar.org/paper/9f21a5276365cec7e5e3d8461db3a2138a5a0db0",
    "week": "2026-W43"
   },
   {
@@ -99490,6 +99576,44 @@
    ],
    "companies": [],
    "first_seen": "2026-11-18T21:02:25Z",
+   "week": "2026-W43"
+  },
+  {
+   "id": "doi:10.48550/arxiv.2610.26530",
+   "title": "UnO-NeSy: Optimizing Neuro-Symbolic Computing with Unified FeFET Based In-Memory System",
+   "abstract": "Neuro-symbolic artificial intelligence (NeSy AI) combines neural perception with symbolic reasoning, enabling logical reasoning. Hyperdimensional computing (HDC) is promising for NeSy AI, owing to its high parallelism and strong robustness to noise. However, the dense neural operations and memory-intensive symbolic inference in NeSy impose a severe\"memory wall\"bottleneck. Existing NeSy accelerators either focus solely on symbolic kernels or rely on conventional digital architectures, lacking a unified and energy-efficient hardware substrate. Moreover, exploring optimal hardware design configurations often requires costly trial-and-error. In this work, we propose UnO-NeSy, a unified CiM framework for optimizing NeSy computing. UnO-NeSy consists of UnO-CiM, an ultra-low-power NeSy architecture based on a homogeneous 2FeFET--2R compute-in-memory (CiM) array that supports both neural computation and HDC reasoning, and UnO-Sim, a cross-workload, end-to-end CiM simulator that models device non-idealities, neural quantization effects, and HDC execution behavior for accurate system-level evaluation. Built on UnO-Sim, we further develop an automated optimizer to identify workload-specific operating points under coupled energy, accuracy, and hardware constraints. By optimizing the operating configuration of the baseline 2FeFET--2R design, UnO-NeSy achieves $61.8\\%$ higher energy efficiency and $38.2\\%$ lower full-system inference energy. Across seven RAVEN configurations, UnO-NeSy achieves $96.2\\%$ average reasoning accuracy under hardware non-idealities, demonstrating a practical and scalable path toward ultra-low-power NeSy hardware.",
+   "authors": [
+    "Yi-Fei Zhou",
+    "Zhi-Ying Zhu",
+    "Yu-Xiao Jiang",
+    "Yi-Han Mao",
+    "Jia-Qi Zhang",
+    "Yu-Xiao Yang",
+    "Zhi-Guo Shi",
+    "Zhe-Yu Yan"
+   ],
+   "url": "https://arxiv.org/abs/2610.26530",
+   "pdf": "https://arxiv.org/pdf/2610.26530v1",
+   "doi": "10.48550/arxiv.2610.26530",
+   "venue": "arXiv",
+   "source": "Semantic Scholar",
+   "published": "2026-10-19T00:00:00Z",
+   "cited_by": 0,
+   "s2_url": "https://www.semanticscholar.org/paper/39c3b48d490f147b0df4690d2860820382e7bd69",
+   "s2_fields": [
+    "Computer Science"
+   ],
+   "search_topic": "emerging-memory",
+   "hub": "device",
+   "topics": [
+    "emerging-memory",
+    "vlsi"
+   ],
+   "companies": [],
+   "image": "https://arxiv.org/html/2610.26530/2610.26530v1/overview.png",
+   "arxiv_id": "2610.26530",
+   "first_seen": "2026-11-14T11:05:09Z",
+   "field": "Engineering",
    "week": "2026-W43"
   },
   {
@@ -99550,8 +99674,8 @@
     "power-devices"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/a5644d5c5f9aba55a7c8b17773c0a5892fc6785e",
    "first_seen": "2026-11-14T11:05:09Z",
+   "s2_url": "https://www.semanticscholar.org/paper/a5644d5c5f9aba55a7c8b17773c0a5892fc6785e",
    "week": "2026-W43"
   },
   {
@@ -99641,6 +99765,40 @@
    "arxiv_id": "2610.27345",
    "image": "https://arxiv.org/html/2610.27345/2610.27345v1/Figures/server.png",
    "first_seen": "2026-11-14T11:05:09Z",
+   "week": "2026-W43"
+  },
+  {
+   "id": "arxiv:2610.26118",
+   "title": "Superposed analog memory for vector storage in neural networks",
+   "abstract": "The growing memory demands of artificial neural networks pose a major challenge for energy-efficient computing, particularly for models that rely on large collections of high-dimensional weight and embedding vectors. Conventional memory architectures store these vectors individually, requiring many memory cells per vector and limiting achievable storage density. Here we demonstrate an analog memory architecture that encodes multiple vectors in a distributed superposition within a single memory array. Individual vectors are recovered through in-memory matrix-vector multiplication, allowing the degree of superposition to be tuned to balance storage density against recall fidelity. This approach introduces a new scaling dimension for analog memory, in which effective storage density can be increased without a corresponding increase in the number of physical memory cells. The distributed representation also provides resilience to device-level noise. We implement the architecture on a prototype phase-change memory chip and experimentally evaluate it using embedding tables from deep learning recommendation models and large language models. The results demonstrate inference accuracy comparable to full-precision software baselines, establishing analog superposition as a promising route towards dense, energy-efficient memory for artificial intelligence.",
+   "authors": [
+    "A. Vasilopoulos",
+    "Patrick Diener",
+    "M. Hersche",
+    "Abbas Rahimi",
+    "Abu Sebastian"
+   ],
+   "url": "https://arxiv.org/abs/2610.26118",
+   "pdf": "https://arxiv.org/pdf/2610.26118v1",
+   "doi": "10.48550/arxiv.2610.26118",
+   "venue": "arXiv",
+   "source": "Semantic Scholar",
+   "published": "2026-10-19T00:00:00Z",
+   "cited_by": 0,
+   "s2_url": "https://www.semanticscholar.org/paper/9f21a5276365cec7e5e3d8461db3a2138a5a0db0",
+   "s2_fields": [
+    "Computer Science"
+   ],
+   "search_topic": "emerging-memory",
+   "hub": "device",
+   "topics": [
+    "vlsi"
+   ],
+   "companies": [],
+   "image": "https://arxiv.org/html/2610.26118/2610.26118v1/figure4.png",
+   "arxiv_id": "2610.26118",
+   "first_seen": "2026-11-14T11:05:09Z",
+   "field": "Engineering",
    "week": "2026-W43"
   },
   {
@@ -99752,10 +99910,10 @@
     "packaging"
    ],
    "companies": [],
-   "arxiv_id": "2610.26647",
-   "s2_url": "https://www.semanticscholar.org/paper/bf4c9e11ba5c6e04a0a5c7d360c306041f4884e5",
    "image": "",
+   "arxiv_id": "2610.26647",
    "first_seen": "2026-11-14T11:05:09Z",
+   "s2_url": "https://www.semanticscholar.org/paper/bf4c9e11ba5c6e04a0a5c7d360c306041f4884e5",
    "week": "2026-W43"
   },
   {
@@ -100113,10 +100271,10 @@
     "dram"
    ],
    "companies": [],
-   "arxiv_id": "2610.27371",
-   "s2_url": "https://www.semanticscholar.org/paper/fb14695938ea66e2cfbbba6d8672044b0eb85be6",
    "image": "https://arxiv.org/html/2610.27371/2610.27371v2/Figures/2dvs3d.png",
+   "arxiv_id": "2610.27371",
    "first_seen": "2026-11-14T11:05:09Z",
+   "s2_url": "https://www.semanticscholar.org/paper/fb14695938ea66e2cfbbba6d8672044b0eb85be6",
    "week": "2026-W43"
   },
   {
@@ -100251,8 +100409,8 @@
     "reliability"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/a97bd1aa66ea156b72488228d77940413e46d417",
    "first_seen": "2026-11-14T11:05:09Z",
+   "s2_url": "https://www.semanticscholar.org/paper/a97bd1aa66ea156b72488228d77940413e46d417",
    "week": "2026-W43"
   },
   {
@@ -100433,10 +100591,10 @@
     "dram"
    ],
    "companies": [],
-   "arxiv_id": "2610.26991",
-   "s2_url": "https://www.semanticscholar.org/paper/da506a97d451c02eaf05658f82f9817e6b165be8",
    "image": "https://arxiv.org/html/2610.26991/2610.26991v1/moe_structure.png",
+   "arxiv_id": "2610.26991",
    "first_seen": "2026-11-14T11:05:09Z",
+   "s2_url": "https://www.semanticscholar.org/paper/da506a97d451c02eaf05658f82f9817e6b165be8",
    "week": "2026-W43"
   },
   {
@@ -100871,10 +101029,10 @@
     "dram"
    ],
    "companies": [],
-   "arxiv_id": "2610.23767",
-   "s2_url": "https://www.semanticscholar.org/paper/b4d66bbc3316e604ea67ffdae5d2d387e796ea21",
    "image": "https://arxiv.org/html/2610.23767/2610.23767v1/fig4_overview_tiledram.png",
+   "arxiv_id": "2610.23767",
    "first_seen": "2026-11-14T11:05:09Z",
+   "s2_url": "https://www.semanticscholar.org/paper/b4d66bbc3316e604ea67ffdae5d2d387e796ea21",
    "week": "2026-W42"
   },
   {
@@ -101156,9 +101314,9 @@
     "hbf"
    ],
    "companies": [],
-   "arxiv_id": "2610.23503",
    "s2_url": "https://www.semanticscholar.org/paper/821fb25f05d7e7c9f52227050e0f8737207d4b51",
    "image": "",
+   "arxiv_id": "2610.23503",
    "first_seen": "2026-11-14T11:05:09Z",
    "week": "2026-W42"
   },
@@ -101190,9 +101348,9 @@
     "logic-devices"
    ],
    "companies": [],
-   "arxiv_id": "2610.24136",
    "s2_url": "https://www.semanticscholar.org/paper/38a9e298e8fa97845d1040a7af7cc00c07f97e03",
    "image": "https://arxiv.org/html/2610.24136/2610.24136v1/Fig1.png",
+   "arxiv_id": "2610.24136",
    "first_seen": "2026-11-14T11:05:09Z",
    "week": "2026-W42"
   },
@@ -101219,9 +101377,9 @@
     "process"
    ],
    "companies": [],
-   "arxiv_id": "2610.22911",
    "s2_url": "https://www.semanticscholar.org/paper/13186100d503f5d03655deb2154d7fb0b107a624",
    "image": "https://arxiv.org/html/2610.22911/2610.22911v1/Grabs.png",
+   "arxiv_id": "2610.22911",
    "first_seen": "2026-11-14T11:05:09Z",
    "week": "2026-W42"
   },
@@ -102304,36 +102462,6 @@
    "week": "2026-W42"
   },
   {
-   "id": "arxiv:2610.19697",
-   "arxiv_id": "2610.19697",
-   "title": "CAFE: Conducting-Cell-Aware Adaptive Differential Encoding for Robust DNN Inference in FeFET-Based Compute-in-Memory",
-   "abstract": "Ferroelectric field-effect transistor (FeFET)-based compute-in-memory (CIM) promises energy-efficient deep neural network (DNN) inference, but device variation can severely degrade bit-sliced CIM accuracy. Prior works either rely on hardware modifications or treat such variation as generic noise, overlooking a key FeFET asymmetry: negligible off-state leakage makes errors dominated by conducting on-state cells. This asymmetry is amplified by two's-complement sign extension, which maps small negative values to high-significance bit slices and magnifies their errors during shift-and-add reconstruction. In this paper, we propose CAFE, a conducting-cell-aware adaptive differential encoding framework built upon this FeFET-specific asymmetry. CAFE introduces C$^2$AM, a bit-significance-weighted conducting-cell activity metric that predicts output deviation and inference accuracy degradation under FeFET device variation. Guided by C$^2$AM, CAFE applies differential weight and activation encoding to eliminate sign-extension-induced conducting-cell amplification. To balance robustness and cost, CAFE performs type-wise encoding enumeration, layer-wise NSGA-II search, and post-GA pruning to allocate robust encodings where the robustness-cost trade-off is favorable. Across representative vision and language workloads, CAFE reduces C$^2$AM by up to $28.6\\times$; in the main deployment study, it improves accuracy over two's-complement CIM by more than 87 percentage points and approaches full-differential robustness at $1.86$-$2.78\\times$ normalized cost, compared with $3.06\\times$ for uniform full-differential encoding.",
-   "authors": [
-    "Wenshuai Yao",
-    "Wenyong Zhou",
-    "Hanyong Shao",
-    "Zhiyuan Ning",
-    "Ru Huang",
-    "Kechao Tang"
-   ],
-   "url": "https://arxiv.org/abs/2610.19697",
-   "pdf": "https://arxiv.org/pdf/2610.19697v1",
-   "doi": null,
-   "venue": "arXiv cs.AR",
-   "source": "arXiv",
-   "published": "2026-10-14T07:20:14Z",
-   "search_topic": "emerging-memory",
-   "hub": "device",
-   "topics": [
-    "emerging-memory"
-   ],
-   "companies": [],
-   "image": "https://arxiv.org/html/2610.19697/2610.19697v1/overview.png",
-   "first_seen": "2026-11-14T11:05:09Z",
-   "s2_url": "https://www.semanticscholar.org/paper/ab0aec3dfe1b9a1751d57c1bd575f9efe2fc407a",
-   "week": "2026-W42"
-  },
-  {
    "id": "doi:10.1002/adfm.79025",
    "title": "Understanding and Mitigating Interlayer Thermal Crosstalk in 3D Vertical Phase‐Change Memory",
    "abstract": "Three‐dimensional vertical phase‐change memory (3D vertical PCM) provides a device‐level route toward vertically integrated phase‐change storage, yet vertical stacking converts cell‐level thermal confinement into a stack‐level reliability constraint. Here, interlayer thermal crosstalk is investigated in a dual‐layer Hf‐doped Ge─Sb─Te 3D vertical PCM device by constructing an operation‐ and state‐dependent disturbance matrix. The monitoring cell is initialized in either the crystalline low‐resistance state or the amorphous high‐resistance state, while READ‐, SET‐, and RESET‐level pulse trains are applied to the adjacent programming cell. READ and SET produce limited disturbance, whereas RESET dominates interlayer thermal perturbation. The amorphous high‐resistance state exhibits the highest susceptibility, showing a pronounced resistance decrease under adjacent RESET excitation. Qualitative electrothermal simulations attribute this selectivity to localized RESET heating and transient vertical heat spreading across stacked layers. Paired‐pulse programming temporally redistributes the RESET thermal budget by decoupling rapid selected‐layer heating from delayed interlayer heat spreading. This strategy preserves the thermal response required for selected‐cell programming while suppressing heat transfer to the monitoring layer. Electrical measurements confirm that paired‐pulse programming improves post‐disturbance resistance retention from 85%, demonstrating thermal‐budget engineering as an effective strategy for enhancing the reliability of vertically integrated 3D vertical PCM devices.",
@@ -102483,8 +102611,8 @@
     "power-devices"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/3941649493eb0b69a5cf4e72f1b60eeb2a79254b",
    "first_seen": "2026-11-14T11:05:09Z",
+   "s2_url": "https://www.semanticscholar.org/paper/3941649493eb0b69a5cf4e72f1b60eeb2a79254b",
    "week": "2026-W42"
   },
   {
@@ -102636,8 +102764,8 @@
     "modeling"
    ],
    "companies": [],
-   "arxiv_id": "2610.19793",
    "image": "https://arxiv.org/html/2610.19793/2610.19793v3/Fig1.png",
+   "arxiv_id": "2610.19793",
    "first_seen": "2026-11-26T08:52:25Z",
    "field": "Physics and Astronomy",
    "week": "2026-W42"
@@ -103087,6 +103215,40 @@
    "week": "2026-W42"
   },
   {
+   "id": "arxiv:2610.19697",
+   "title": "CAFE: Conducting-Cell-Aware Adaptive Differential Encoding for Robust DNN Inference in FeFET-Based Compute-in-Memory",
+   "abstract": "Ferroelectric field-effect transistor (FeFET)-based compute-in-memory (CIM) promises energy-efficient deep neural network (DNN) inference, but device variation can severely degrade bit-sliced CIM accuracy. Prior works either rely on hardware modifications or treat such variation as generic noise, overlooking a key FeFET asymmetry: negligible off-state leakage makes errors dominated by conducting on-state cells. This asymmetry is amplified by two's-complement sign extension, which maps small negative values to high-significance bit slices and magnifies their errors during shift-and-add reconstruction. In this paper, we propose CAFE, a conducting-cell-aware adaptive differential encoding framework built upon this FeFET-specific asymmetry. CAFE introduces C$^2$AM, a bit-significance-weighted conducting-cell activity metric that predicts output deviation and inference accuracy degradation under FeFET device variation. Guided by C$^2$AM, CAFE applies differential weight and activation encoding to eliminate sign-extension-induced conducting-cell amplification. To balance robustness and cost, CAFE performs type-wise encoding enumeration, layer-wise NSGA-II search, and post-GA pruning to allocate robust encodings where the robustness-cost trade-off is favorable. Across representative vision and language workloads, CAFE reduces C$^2$AM by up to $28.6\\times$; in the main deployment study, it improves accuracy over two's-complement CIM by more than 87 percentage points and approaches full-differential robustness at $1.86$-$2.78\\times$ normalized cost, compared with $3.06\\times$ for uniform full-differential encoding.",
+   "authors": [
+    "Wen-Shuai Yao",
+    "Wen-Yong Zhou",
+    "Han-Yong Shao",
+    "Zhi-Yuan Ning",
+    "Ru Huang",
+    "Ke-Chao Tang"
+   ],
+   "url": "https://arxiv.org/abs/2610.19697",
+   "pdf": "https://arxiv.org/pdf/2610.19697v1",
+   "doi": null,
+   "venue": "arXiv",
+   "source": "Semantic Scholar",
+   "published": "2026-10-14T00:00:00Z",
+   "cited_by": 0,
+   "s2_url": "https://www.semanticscholar.org/paper/ab0aec3dfe1b9a1751d57c1bd575f9efe2fc407a",
+   "s2_fields": [
+    "Computer Science"
+   ],
+   "search_topic": "emerging-memory",
+   "hub": "device",
+   "topics": [
+    "emerging-memory"
+   ],
+   "companies": [],
+   "image": "https://arxiv.org/html/2610.19697/2610.19697v1/overview.png",
+   "arxiv_id": "2610.19697",
+   "first_seen": "2026-11-14T11:05:09Z",
+   "week": "2026-W42"
+  },
+  {
    "id": "doi:10.1038/s41928-026-01730-0",
    "title": "Building indium oxide transistors in three dimensions",
    "abstract": "",
@@ -103171,9 +103333,9 @@
     "modeling"
    ],
    "companies": [],
-   "arxiv_id": "2610.20154",
    "s2_url": "https://www.semanticscholar.org/paper/a25b7b9aa497d336e06eebd04a371eefc1cd1f62",
    "image": "",
+   "arxiv_id": "2610.20154",
    "first_seen": "2026-11-14T11:05:09Z",
    "week": "2026-W42"
   },
@@ -103258,8 +103420,8 @@
     "vlsi"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/6536587b8bf97768e3d1d612d316fa1de0d1d6a6",
    "first_seen": "2026-11-14T11:05:09Z",
+   "s2_url": "https://www.semanticscholar.org/paper/6536587b8bf97768e3d1d612d316fa1de0d1d6a6",
    "week": "2026-W42"
   },
   {
@@ -103370,8 +103532,8 @@
     "packaging"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/3f5717803d3fbdf826c41ce173384235ce1175ca",
    "first_seen": "2026-11-14T11:05:09Z",
+   "s2_url": "https://www.semanticscholar.org/paper/3f5717803d3fbdf826c41ce173384235ce1175ca",
    "week": "2026-W42"
   },
   {
@@ -104093,9 +104255,9 @@
     "materials"
    ],
    "companies": [],
-   "arxiv_id": "2610.16255",
    "s2_url": "https://www.semanticscholar.org/paper/05c9150dff21a7be2ca6e9ed8d89b6589eef1e4a",
    "image": "https://arxiv.org/html/2610.16255/2610.16255v1/offline_confusion_matrices.png",
+   "arxiv_id": "2610.16255",
    "first_seen": "2026-11-14T11:05:09Z",
    "week": "2026-W42"
   },
@@ -104547,9 +104709,9 @@
     "materials"
    ],
    "companies": [],
-   "arxiv_id": "2610.16438",
    "s2_url": "https://www.semanticscholar.org/paper/37b279a083e75d67aefada8815cff5ec541d025f",
    "image": "",
+   "arxiv_id": "2610.16438",
    "first_seen": "2026-11-14T11:05:09Z",
    "week": "2026-W42"
   },
@@ -104603,7 +104765,7 @@
    "cited_by": 0,
    "s2_url": "https://www.semanticscholar.org/paper/4a42b617a4f66ec194b1ec5cd452fdd029171b02",
    "s2_fields": [],
-   "search_topic": "materials",
+   "search_topic": "emerging-memory",
    "hub": "device",
    "topics": [
     "materials",
@@ -104892,8 +105054,8 @@
     "sram"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/b2760a5fdcef0dcfbe63b15c7c773ac1e2502dd1",
    "first_seen": "2026-11-14T11:05:09Z",
+   "s2_url": "https://www.semanticscholar.org/paper/b2760a5fdcef0dcfbe63b15c7c773ac1e2502dd1",
    "week": "2026-W41"
   },
   {
@@ -105189,10 +105351,10 @@
    "companies": [
     "Nvidia"
    ],
-   "arxiv_id": "2610.14244",
-   "s2_url": "https://www.semanticscholar.org/paper/845e8d1afac60e258b43cf4b14037c6734444718",
    "image": "https://arxiv.org/html/2610.14244/2610.14244v1/dram_bender_picture.png",
+   "arxiv_id": "2610.14244",
    "first_seen": "2026-11-14T11:05:09Z",
+   "s2_url": "https://www.semanticscholar.org/paper/845e8d1afac60e258b43cf4b14037c6734444718",
    "week": "2026-W41"
   },
   {
@@ -105760,7 +105922,7 @@
    "cited_by": 0,
    "s2_url": "https://www.semanticscholar.org/paper/f179d08fe4e9fbe628655f8d3378c9150f945e39",
    "s2_fields": [],
-   "search_topic": "logic-devices",
+   "search_topic": "emerging-memory",
    "hub": "device",
    "topics": [
     "logic-devices",
@@ -106160,39 +106322,6 @@
    "week": "2026-W41"
   },
   {
-   "id": "arxiv:2610.11191",
-   "arxiv_id": "2610.11191",
-   "title": "Cooperative STT and SOT switching in perpendicular magnetic tunnel junctions: Role of the pulse-end magnetization state",
-   "abstract": "Spin--orbit torque MRAM (SOT-MRAM) is a leading candidate for next-generation nonvolatile memory, offering high speed, endurance, and architectural compatibility. However, in conventional SOT switching, the magnetization remains near the in-plane region at pulse termination, making the final state highly sensitive to post-pulse relaxation dynamics and prone to back-switching. To overcome this, we propose a field-free scheme in which the transverse SOT drives large-angle precessional excitation while the perpendicular spin-transfer torque (STT) biases the trajectory toward the reversed $-z$ state. Micromagnetic simulations reveal a nonlinear switching boundary in the $J_{\\mathrm{STT}}$--$J_{\\mathrm{SOT}}$ parameter space, originating from the distinct dynamical roles of the two torques: SOT primarily governs the excitation and crossing of the dynamical separatrix, whereas STT controls the terminal trajectory and final-state selection. An analytical macrospin model, based on the stability analysis of the current-induced equilibrium, reproduces the critical-boundary trends as functions of current density, Gilbert damping $α$, and uniaxial anisotropy $K_\\mathrm{u}$, and distinguishes dynamic anti-damping and static instability branches. Systematic analyses of pulse duration, damping, anisotropy, and the STT--SOT balance further demonstrate that reliable ultrafast switching requires not only sufficient excitation to cross the separatrix before pulse termination, but also precise control of the pulse-end magnetization state to minimize post-pulse relaxation. These results establish that the pulse-end state, rather than the instantaneous torque amplitude, is the decisive factor governing switching speed and reliability in coupled STT--SOT systems.",
-   "authors": [
-    "Zeyi Zhu",
-    "Ding Ma",
-    "Kai Zhang",
-    "Mingwei Wu",
-    "Yi Huang",
-    "Jiarui Niu",
-    "Shuai Zhang",
-    "Mengdi Yin"
-   ],
-   "url": "https://arxiv.org/abs/2610.11191",
-   "pdf": "https://arxiv.org/pdf/2610.11191v1",
-   "doi": null,
-   "venue": "arXiv cond-mat.mes-hall",
-   "source": "arXiv",
-   "published": "2026-10-08T03:49:34Z",
-   "search_topic": "emerging-memory",
-   "hub": "device",
-   "topics": [
-    "emerging-memory",
-    "reliability"
-   ],
-   "companies": [],
-   "image": "",
-   "first_seen": "2026-11-14T11:05:09Z",
-   "s2_url": "https://www.semanticscholar.org/paper/1d77173ad8d0ffe147cdd6476ae8ec2c3e2b4af8",
-   "week": "2026-W41"
-  },
-  {
    "id": "doi:10.1117/12.3112036",
    "title": "Vertical organic electrochemical transistors: recent developments and applications",
    "abstract": "Since their advent in 1984, Organic Electrochemical Transistors (OECT) have emerged as a versatile platform for biosensing, logic circuitry, and neuromorphic computing, thanks to their unique combination of low-voltage operation, high transconductance, biocompatibility and ion-to-electron transduction capabilities. In the 2010s, a design change characterized by the vertical stacking of the source and drain electrodes resulted in the vertical OECT (vOECT). This new architecture allowed a reduction of device footprint while increasing its transconductance (gm) and operational speed, thus improving performance and enabling further miniaturization. Here, I present a case where the vertical architecture promotes enhanced performance for p-type accumulation mode OECTs, resulting in one of best ratios of gm by footprint area. Next, design of vOECT complementary inverters is discussed, achieving large gains (≈200 V/V), switching times of 1ms and stability around 18000 cycles. Finally, non-volatile memories based on vOECTs are presented as promising candidates for neuromorphic computing building blocks. In these devices, the memory level transition is associated with the physical deposition or removal of a fiber-like channel within cavities between the source and drain electrodes via electropolymerization.",
@@ -106476,8 +106605,8 @@
     "dram"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/d90d412d1bbcc4d93391f2d8660f642033f8aaf4",
    "first_seen": "2026-11-14T11:05:09Z",
+   "s2_url": "https://www.semanticscholar.org/paper/d90d412d1bbcc4d93391f2d8660f642033f8aaf4",
    "week": "2026-W41"
   },
   {
@@ -106633,7 +106762,44 @@
     "vlsi"
    ],
    "companies": [],
+   "first_seen": "2026-11-14T11:05:09Z",
    "s2_url": "https://www.semanticscholar.org/paper/a487f153bc16058a41d1a2d0590153fa328e1086",
+   "week": "2026-W41"
+  },
+  {
+   "id": "arxiv:2610.11191",
+   "title": "Cooperative STT and SOT switching in perpendicular magnetic tunnel junctions: Role of the pulse-end magnetization state",
+   "abstract": "Spin--orbit torque MRAM (SOT-MRAM) is a leading candidate for next-generation nonvolatile memory, offering high speed, endurance, and architectural compatibility. However, in conventional SOT switching, the magnetization remains near the in-plane region at pulse termination, making the final state highly sensitive to post-pulse relaxation dynamics and prone to back-switching. To overcome this, we propose a field-free scheme in which the transverse SOT drives large-angle precessional excitation while the perpendicular spin-transfer torque (STT) biases the trajectory toward the reversed $-z$ state. Micromagnetic simulations reveal a nonlinear switching boundary in the $J_{\\mathrm{STT}}$--$J_{\\mathrm{SOT}}$ parameter space, originating from the distinct dynamical roles of the two torques: SOT primarily governs the excitation and crossing of the dynamical separatrix, whereas STT controls the terminal trajectory and final-state selection. An analytical macrospin model, based on the stability analysis of the current-induced equilibrium, reproduces the critical-boundary trends as functions of current density, Gilbert damping $\\alpha$, and uniaxial anisotropy $K_\\mathrm{u}$, and distinguishes dynamic anti-damping and static instability branches. Systematic analyses of pulse duration, damping, anisotropy, and the STT--SOT balance further demonstrate that reliable ultrafast switching requires not only sufficient excitation to cross the separatrix before pulse termination, but also precise control of the pulse-end magnetization state to minimize post-pulse relaxation. These results establish that the pulse-end state, rather than the instantaneous torque amplitude, is the decisive factor governing switching speed and reliability in coupled STT--SOT systems.",
+   "authors": [
+    "Ze-Yi Zhu",
+    "Di Ma",
+    "Kai Zhang",
+    "Ming-Wei Wu",
+    "Yi Huang",
+    "Jia-Rui Niu",
+    "Shuai Zhang",
+    "M. Yin"
+   ],
+   "url": "https://arxiv.org/abs/2610.11191",
+   "pdf": "https://arxiv.org/pdf/2610.11191v1",
+   "doi": null,
+   "venue": "arXiv",
+   "source": "Semantic Scholar",
+   "published": "2026-10-08T00:00:00Z",
+   "cited_by": 0,
+   "s2_url": "https://www.semanticscholar.org/paper/1d77173ad8d0ffe147cdd6476ae8ec2c3e2b4af8",
+   "s2_fields": [
+    "Physics"
+   ],
+   "search_topic": "emerging-memory",
+   "hub": "device",
+   "topics": [
+    "emerging-memory",
+    "reliability"
+   ],
+   "companies": [],
+   "image": "",
+   "arxiv_id": "2610.11191",
    "first_seen": "2026-11-14T11:05:09Z",
    "week": "2026-W41"
   },
@@ -106850,34 +107016,6 @@
    "week": "2026-W41"
   },
   {
-   "id": "doi:10.1016/j.future.2026.108685",
-   "arxiv_id": "2610.09999",
-   "title": "ReSAFT: An Efficient Stuck-at Fault-Tolerant Scheme for ReRAM-based Process-in-Memory Accelerators",
-   "abstract": "Analog ReRAM-based process-in-memory (PIM) accelerators provide high parallelism and energy efficiency for deep convolutional neural networks (CNNs) inference. However, their susceptibility to permanent faults, such as stuck-at high (SaH) and stuck-at low (SaL) resistance states, poses a major challenge by permanently corrupting the CNN weights mapped to conductance values of ReRAM cells and degrading inference accuracy, which leads to system unreliability in safety-critical applications. In this paper, we propose a fault-tolerant scheme for analog ReRAM-based PIM accelerators to tackle stuck-at faults (SAFs) with minimal redundancy overhead to recover classification accuracy degradation. The proposed scheme contains a redundancy-based hardware solution alongside fault-aware mapping method for ensuring reliable analog computation in ReRAM crossbar. We analyze the impact of varying number of redundant rows and columns on accuracy and design metrics. Subsequently, a multi-objective optimization (MOO) problem is formulated and solved to efficiently determine the number of redundant rows and columns, considering trade-offs among various design metrics. Furthermore, a fault-aware weight mapping is proposed for dual-crossbar structures to further compensate for the accuracy degradation caused by SAFs. Simulation results show that, for the SimpleNet model using the MNIST dataset, the inference accuracy is recovered by approximately 22.39%, on average, across four configurations of optimal solutions, each offering a trade-off between reliability and area, energy consumption, and latency overheads. The mean-time-tofailure (MTTF) improves by about 61x on average compared to the baseline. These selected configurations also reduce energy and area overheads by 32%, on average, in comparison to row-only and column-only configurations.",
-   "authors": [
-    "Aniseh Dorostkar",
-    "Hamed Farbeh",
-    "Hamid R. Zarandi"
-   ],
-   "url": "https://arxiv.org/abs/2610.09999",
-   "pdf": "https://arxiv.org/pdf/2610.09999v1",
-   "doi": "10.1016/j.future.2026.108685",
-   "venue": "arXiv cs.AR",
-   "source": "arXiv",
-   "published": "2026-10-07T12:56:03Z",
-   "search_topic": "emerging-memory",
-   "hub": "device",
-   "topics": [
-    "emerging-memory",
-    "vlsi"
-   ],
-   "companies": [],
-   "image": "https://arxiv.org/html/2610.09999/2610.09999v1/Fig7-a-MTTF_mat.png",
-   "first_seen": "2026-11-14T11:05:09Z",
-   "s2_url": "https://www.semanticscholar.org/paper/32fed06e17d1e4473242d2a466d073fe5c276ac6",
-   "week": "2026-W41"
-  },
-  {
    "id": "arxiv:2610.09388",
    "arxiv_id": "2610.09388",
    "title": "Bottom-Up Prediction of Amorphous Poly(1,3-dioxolane) using Ab Initio Reactive Machine-Learning Force Fields",
@@ -107088,6 +107226,38 @@
    ],
    "companies": [],
    "first_seen": "2026-11-18T21:02:25Z",
+   "week": "2026-W41"
+  },
+  {
+   "id": "doi:10.1016/j.future.2026.108685",
+   "title": "ReSAFT: An efficient stuck-at fault-tolerant scheme for ReRAM-based process-in-memory accelerators",
+   "abstract": "Analog ReRAM-based process-in-memory (PIM) accelerators provide high parallelism and energy efficiency for deep convolutional neural networks (CNNs) inference. However, their susceptibility to permanent faults, such as stuck-at high (SaH) and stuck-at low (SaL) resistance states, poses a major challenge by permanently corrupting the CNN weights mapped to conductance values of ReRAM cells and degrading inference accuracy, which leads to system unreliability in safety-critical applications. In this paper, we propose a fault-tolerant scheme for analog ReRAM-based PIM accelerators to tackle stuck-at faults (SAFs) with minimal redundancy overhead to recover classification accuracy degradation. The proposed scheme contains a redundancy-based hardware solution alongside fault-aware mapping method for ensuring reliable analog computation in ReRAM crossbar. We analyze the impact of varying number of redundant rows and columns on accuracy and design metrics. Subsequently, a multi-objective optimization (MOO) problem is formulated and solved to efficiently determine the number of redundant rows and columns, considering trade-offs among various design metrics. Furthermore, a fault-aware weight mapping is proposed for dual-crossbar structures to further compensate for the accuracy degradation caused by SAFs. Simulation results show that, for the SimpleNet model using the MNIST dataset, the inference accuracy is recovered by approximately 22.39%, on average, across four configurations of optimal solutions, each offering a trade-off between reliability and area, energy consumption, and latency overheads. The mean-time-tofailure (MTTF) improves by about 61x on average compared to the baseline. These selected configurations also reduce energy and area overheads by 32%, on average, in comparison to row-only and column-only configurations.",
+   "authors": [
+    "Aniseh Dorostkar",
+    "Hamed Farbeh",
+    "H. Zarandi"
+   ],
+   "url": "https://doi.org/10.1016/j.future.2026.108685",
+   "pdf": "https://arxiv.org/pdf/2610.09999",
+   "doi": "10.1016/j.future.2026.108685",
+   "venue": "Future generations computer systems",
+   "source": "Semantic Scholar",
+   "published": "2026-10-07T00:00:00Z",
+   "cited_by": 3,
+   "s2_url": "https://www.semanticscholar.org/paper/32fed06e17d1e4473242d2a466d073fe5c276ac6",
+   "s2_fields": [
+    "Computer Science"
+   ],
+   "search_topic": "emerging-memory",
+   "hub": "device",
+   "topics": [
+    "emerging-memory",
+    "vlsi"
+   ],
+   "companies": [],
+   "image": "https://arxiv.org/html/2610.09999/2610.09999v1/Fig7-a-MTTF_mat.png",
+   "arxiv_id": "2610.09999",
+   "first_seen": "2026-11-14T11:05:09Z",
    "week": "2026-W41"
   },
   {
@@ -107815,8 +107985,8 @@
     "modeling"
    ],
    "companies": [],
-   "arxiv_id": "2610.08762",
    "image": "",
+   "arxiv_id": "2610.08762",
    "first_seen": "2026-11-14T11:05:09Z",
    "week": "2026-W41"
   },
@@ -108037,9 +108207,9 @@
     "hbf"
    ],
    "companies": [],
-   "arxiv_id": "2610.08378",
    "s2_url": "https://www.semanticscholar.org/paper/62dc863f1ee3ed5315715d2dc23c0d6232423c95",
    "image": "",
+   "arxiv_id": "2610.08378",
    "first_seen": "2026-11-14T11:05:09Z",
    "week": "2026-W41"
   },
@@ -108196,10 +108366,10 @@
     "dram"
    ],
    "companies": [],
-   "arxiv_id": "2610.09156",
-   "s2_url": "https://www.semanticscholar.org/paper/c674f5a1ce34393a0ebd3ea36c236379a387522b",
    "image": "",
+   "arxiv_id": "2610.09156",
    "first_seen": "2026-11-14T11:05:09Z",
+   "s2_url": "https://www.semanticscholar.org/paper/c674f5a1ce34393a0ebd3ea36c236379a387522b",
    "week": "2026-W41"
   },
   {
@@ -108533,10 +108703,10 @@
     "dram"
    ],
    "companies": [],
-   "arxiv_id": "2610.06475",
-   "s2_url": "https://www.semanticscholar.org/paper/8e45cecea5549c38387da20ebedbe86ea3ee0438",
    "image": "",
+   "arxiv_id": "2610.06475",
    "first_seen": "2026-11-14T11:05:09Z",
+   "s2_url": "https://www.semanticscholar.org/paper/8e45cecea5549c38387da20ebedbe86ea3ee0438",
    "week": "2026-W41"
   },
   {
@@ -108811,9 +108981,9 @@
     "vlsi"
    ],
    "companies": [],
-   "arxiv_id": "2610.06720",
    "s2_url": "https://www.semanticscholar.org/paper/98dae114cfd029b506a790d677f52b527260ac06",
    "image": "https://arxiv.org/html/2610.06720/2610.06720v1/fig_rats.png",
+   "arxiv_id": "2610.06720",
    "first_seen": "2026-11-14T11:05:09Z",
    "week": "2026-W41"
   },
@@ -109048,8 +109218,8 @@
     "reliability"
    ],
    "companies": [],
-   "arxiv_id": "2610.07429",
    "image": "https://arxiv.org/html/2610.07429/2610.07429v1/MEMS_fig1_revised_v7.png",
+   "arxiv_id": "2610.07429",
    "first_seen": "2026-11-14T11:05:09Z",
    "week": "2026-W41"
   },
@@ -109139,9 +109309,9 @@
     "modeling"
    ],
    "companies": [],
-   "arxiv_id": "2610.07203",
    "s2_url": "https://www.semanticscholar.org/paper/5da07b3046c422cd7a6a829ab4c4cc3cbd2c6151",
    "image": "https://arxiv.org/html/2610.07203/2610.07203v1/fig1.png",
+   "arxiv_id": "2610.07203",
    "first_seen": "2026-11-14T11:05:09Z",
    "week": "2026-W41"
   },
@@ -109172,8 +109342,8 @@
     "modeling"
    ],
    "companies": [],
-   "arxiv_id": "2610.07408",
    "image": "https://arxiv.org/html/2610.07408/2610.07408v1/Big_picture_v3.png",
+   "arxiv_id": "2610.07408",
    "first_seen": "2026-11-14T11:05:09Z",
    "week": "2026-W41"
   },
@@ -109232,8 +109402,8 @@
     "modeling"
    ],
    "companies": [],
-   "arxiv_id": "2610.06131",
    "image": "https://arxiv.org/html/2610.06131/2610.06131v1/LiF_spectrum_lcao_gray_withexp.png",
+   "arxiv_id": "2610.06131",
    "first_seen": "2026-11-14T11:05:09Z",
    "week": "2026-W41"
   },
@@ -109343,37 +109513,6 @@
    "image": "https://arxiv.org/html/2610.05318/2610.05318v1/figures/odi_qwen_top8_stability.png",
    "first_seen": "2026-11-14T11:05:09Z",
    "field": "Engineering",
-   "week": "2026-W40"
-  },
-  {
-   "id": "arxiv:2610.05016",
-   "arxiv_id": "2610.05016",
-   "title": "A FeFET Voltage-to-Time Converter with Offset Trim by Programmed Multilevel State in 28-nm CMOS",
-   "abstract": "The offset and gain of voltage-to-time converters (VTCs) in time-domain circuits vary with process, supply, and temperature. This work presents a VTC whose nonvolatile input-referred offset trim is the programmed multilevel state of the ferroelectric field-effect transistor (FeFET) that converts the input. Fabricated in 28-nm CMOS, the 6.07-$μ$m$^2$ VTC consists of a current-starved inverter with the FeFET and a parallel NMOS leaker in its tail, a capacitor bank, and a following inverter. The programmed state shifts the transfer curve onto the input range, leaving the gain to the capacitor bank and the leaker bias. Measured at 10~MS/s, centered states weaken the second harmonic from $-$12.5~dB in the low-threshold state to $-$32.2~dB and lower the static integral nonlinearity (INL) at 5~bit from 2.42 to 0.92~LSB. Post-layout simulations indicate that the proposed VTC can operate at 500~MS/s, drawing 2.0~$μ$W from a 0.9-V supply, with nearly unchanged distortion and gain up to 700~MS/s. Across simulated process corners and $\\pm$10\\,\\% supply variation, the input-referred offset is calibrated to within 10~mV and the gain to within 4\\,\\% of nominal by adjusting the programmed state and leaker bias.",
-   "authors": [
-    "Jeries Mattar",
-    "Hanaa Eqeiq",
-    "Stefan Dünkel",
-    "Halid Mulaosmanovic",
-    "Gunda Beernink",
-    "Sven Beyer",
-    "Nicolás Wainstein"
-   ],
-   "url": "https://arxiv.org/abs/2610.05016",
-   "pdf": "https://arxiv.org/pdf/2610.05016v1",
-   "doi": null,
-   "venue": "arXiv cs.ET",
-   "source": "arXiv",
-   "published": "2026-10-04T07:19:19Z",
-   "search_topic": "emerging-memory",
-   "hub": "device",
-   "topics": [
-    "emerging-memory"
-   ],
-   "companies": [],
-   "image": "https://arxiv.org/html/2610.05016/2610.05016v1/fefet_model.png",
-   "first_seen": "2026-11-14T11:05:09Z",
-   "s2_url": "https://www.semanticscholar.org/paper/b0638594fbb0202db05143ce155900e58e00e8f6",
    "week": "2026-W40"
   },
   {
@@ -109607,8 +109746,8 @@
     "nand"
    ],
    "companies": [],
-   "arxiv_id": "2610.05554",
    "image": "",
+   "arxiv_id": "2610.05554",
    "first_seen": "2026-11-14T11:05:09Z",
    "week": "2026-W40"
   },
@@ -110426,8 +110565,8 @@
     "dielectrics"
    ],
    "companies": [],
-   "arxiv_id": "2610.05133",
    "image": "",
+   "arxiv_id": "2610.05133",
    "first_seen": "2026-11-14T11:05:09Z",
    "week": "2026-W40"
   },
@@ -110679,6 +110818,41 @@
     "industry"
    ],
    "companies": [],
+   "first_seen": "2026-11-14T11:05:09Z",
+   "week": "2026-W40"
+  },
+  {
+   "id": "arxiv:2610.05016",
+   "title": "A FeFET Voltage-to-Time Converter with Offset Trim by Programmed Multilevel State in 28-nm CMOS",
+   "abstract": "The offset and gain of voltage-to-time converters (VTCs) in time-domain circuits vary with process, supply, and temperature. This work presents a VTC whose nonvolatile input-referred offset trim is the programmed multilevel state of the ferroelectric field-effect transistor (FeFET) that converts the input. Fabricated in 28-nm CMOS, the 6.07-$\\mu$m$^2$ VTC consists of a current-starved inverter with the FeFET and a parallel NMOS leaker in its tail, a capacitor bank, and a following inverter. The programmed state shifts the transfer curve onto the input range, leaving the gain to the capacitor bank and the leaker bias. Measured at 10~MS/s, centered states weaken the second harmonic from $-$12.5~dB in the low-threshold state to $-$32.2~dB and lower the static integral nonlinearity (INL) at 5~bit from 2.42 to 0.92~LSB. Post-layout simulations indicate that the proposed VTC can operate at 500~MS/s, drawing 2.0~$\\mu$W from a 0.9-V supply, with nearly unchanged distortion and gain up to 700~MS/s. Across simulated process corners and $\\pm$10\\,\\% supply variation, the input-referred offset is calibrated to within 10~mV and the gain to within 4\\,\\% of nominal by adjusting the programmed state and leaker bias.",
+   "authors": [
+    "Jeries Mattar",
+    "Hanaa Eqeiq",
+    "S. Dünkel",
+    "H. Mulaosmanovic",
+    "G. Beernink",
+    "S. Beyer",
+    "Nicolás Wainstein"
+   ],
+   "url": "https://arxiv.org/abs/2610.05016",
+   "pdf": "https://arxiv.org/pdf/2610.05016v1",
+   "doi": null,
+   "venue": "arXiv",
+   "source": "Semantic Scholar",
+   "published": "2026-10-04T00:00:00Z",
+   "cited_by": 0,
+   "s2_url": "https://www.semanticscholar.org/paper/b0638594fbb0202db05143ce155900e58e00e8f6",
+   "s2_fields": [
+    "Computer Science"
+   ],
+   "search_topic": "emerging-memory",
+   "hub": "device",
+   "topics": [
+    "emerging-memory"
+   ],
+   "companies": [],
+   "image": "https://arxiv.org/html/2610.05016/2610.05016v1/fefet_model.png",
+   "arxiv_id": "2610.05016",
    "first_seen": "2026-11-14T11:05:09Z",
    "week": "2026-W40"
   },
