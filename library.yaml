@@ -8,6 +8,8 @@
 #   provider: NPTEL | MIT OpenCourseWare | nanoHUB (Purdue) | Coursera (free to audit) |
 #             edX (free to audit) | YouTube (university lecture recordings)
 #   topics:   Nano Node topic ids, so the topic bar can narrow the list
+#   playlist: (YouTube lectures) the full course playlist the lecture belongs to; the url opens
+#             the lecture inside that playlist (watch?v=VIDEO&list=PLAYLIST) so the rest is one click away
 
 subjects:
   devices:
@@ -61,12 +63,12 @@ courses:
   # Memory devices
   - {title: "Memory Device Technology for AI/ML Computing", by: "Prof. Shubhadeep Bhattacharjee", institute: "IIT Hyderabad", provider: NPTEL, group: devices, subject: "Memory devices", level: Advanced, url: "https://nptel.ac.in/courses/108106868", topics: [emerging-memory, dram, nand, ai-hardware]}
   - {title: "Spintronics: Physics and Technology", by: "Dr. A. Perumal", institute: "IIT Guwahati", provider: NPTEL, group: devices, subject: "Memory devices", level: Advanced, url: "https://nptel.ac.in/courses/115103039", topics: [emerging-memory, materials]}
-  - {title: "Memory Systems, Lecture 1c: Main Memory and DRAM Basics (TU Wien 2019)", by: "Prof. Onur Mutlu", institute: "ETH Zürich", provider: YouTube, group: devices, subject: "Memory devices", level: Intermediate, url: "https://www.youtube.com/watch?v=zwJrUn2jqHs", topics: [dram]}
-  - {title: "Memory Systems, Part 1: Memory Importance and Trends", by: "Prof. Onur Mutlu", institute: "ETH Zürich", provider: YouTube, group: devices, subject: "Memory devices", level: Intermediate, url: "https://www.youtube.com/watch?v=1RE5bkK4A-g", topics: [dram, nand]}
-  - {title: "Memory Systems, Part 3: Computation in Memory", by: "Prof. Onur Mutlu", institute: "ETH Zürich", provider: YouTube, group: devices, subject: "Memory devices", level: Advanced, url: "https://www.youtube.com/watch?v=YLWWxIvxe2Y", topics: [dram, ai-hardware]}
-  - {title: "Memory Systems, Lecture 4a: Processing-in-Memory II (TU Wien 2019)", by: "Prof. Onur Mutlu", institute: "ETH Zürich", provider: YouTube, group: devices, subject: "Memory devices", level: Advanced, url: "https://www.youtube.com/watch?v=9lDRMJR_7mw", topics: [dram, ai-hardware]}
-  - {title: "ACACES 2024: Memory Systems and Memory-Centric Computing, Lecture 3", by: "Prof. Onur Mutlu", institute: "ETH Zürich", provider: YouTube, group: devices, subject: "Memory devices", level: Advanced, url: "https://www.youtube.com/watch?v=AKnEk-pVoTE", topics: [dram, nand, ai-hardware]}
-  - {title: "Memory-Centric Computing (IEEE CICC educational session)", by: "Prof. Onur Mutlu", institute: "ETH Zürich", provider: YouTube, group: devices, subject: "Memory devices", level: Advanced, url: "https://www.youtube.com/watch?v=L4ejW87QIfo", topics: [dram, ai-hardware]}
+  - {title: "Memory Systems, Lecture 1c: Main Memory and DRAM Basics (TU Wien 2019)", by: "Prof. Onur Mutlu", institute: "ETH Zürich", provider: YouTube, group: devices, subject: "Memory devices", level: Intermediate, url: "https://www.youtube.com/watch?v=zwJrUn2jqHs&list=PL5Q2soXY2Zi_gntM55VoMlKlw7YrXOhbl", playlist: "TU Wien 2019: Memory Systems and Memory-Centric Computing (12 lectures)", topics: [dram]}
+  - {title: "Memory Systems, Part 1: Memory Importance and Trends", by: "Prof. Onur Mutlu", institute: "ETH Zürich", provider: YouTube, group: devices, subject: "Memory devices", level: Intermediate, url: "https://www.youtube.com/watch?v=1RE5bkK4A-g&list=PL5Q2soXY2Zi_aTU-FOVVc6SdYm2IF-ysX", playlist: "Perugia NiPS Summer School 2019 (6 lectures)", topics: [dram, nand]}
+  - {title: "Memory Systems, Part 3: Computation in Memory", by: "Prof. Onur Mutlu", institute: "ETH Zürich", provider: YouTube, group: devices, subject: "Memory devices", level: Advanced, url: "https://www.youtube.com/watch?v=YLWWxIvxe2Y&list=PL5Q2soXY2Zi9sfGdwxNbPuedLBNLMCskk", playlist: "Champéry Winter School 2020: Memory Systems (4 lectures)", topics: [dram, ai-hardware]}
+  - {title: "Memory Systems, Lecture 4a: Processing-in-Memory II (TU Wien 2019)", by: "Prof. Onur Mutlu", institute: "ETH Zürich", provider: YouTube, group: devices, subject: "Memory devices", level: Advanced, url: "https://www.youtube.com/watch?v=9lDRMJR_7mw&list=PL5Q2soXY2Zi_gntM55VoMlKlw7YrXOhbl", playlist: "TU Wien 2019: Memory Systems and Memory-Centric Computing (12 lectures)", topics: [dram, ai-hardware]}
+  - {title: "ACACES 2024: Memory Systems and Memory-Centric Computing, Lecture 3", by: "Prof. Onur Mutlu", institute: "ETH Zürich", provider: YouTube, group: devices, subject: "Memory devices", level: Advanced, url: "https://www.youtube.com/watch?v=6DIl44wTH1A&list=PL5Q2soXY2Zi93WemLfWN2Bpk6EFCgetUB", playlist: "HiPEAC ACACES 2024 Summer School (5 lectures)", topics: [dram, nand, ai-hardware]}
+  - {title: "Memory-Centric Computing (IEEE CICC educational session)", by: "Prof. Onur Mutlu", institute: "ETH Zürich", provider: YouTube, group: devices, subject: "Memory devices", level: Advanced, url: "https://www.youtube.com/watch?v=L4ejW87QIfo&list=PL5Q2soXY2Zi8D_5MGV6EnXEJHnV2YFBJl", playlist: "Onur Mutlu: Public Lectures playlist (80 talks)", topics: [dram, ai-hardware]}
 
   # Materials & solid-state physics
   - {title: "Physics of Materials", by: "Dr. Prathap Haridoss", institute: "IIT Madras", provider: NPTEL, group: devices, subject: "Materials & solid-state physics", level: Beginner, url: "https://nptel.ac.in/courses/113106040", topics: [materials]}

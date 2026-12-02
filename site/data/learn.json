@@ -1981,7 +1981,8 @@
     "group": "devices",
     "subject": "Memory devices",
     "level": "Intermediate",
-    "url": "https://www.youtube.com/watch?v=zwJrUn2jqHs",
+    "url": "https://www.youtube.com/watch?v=zwJrUn2jqHs&list=PL5Q2soXY2Zi_gntM55VoMlKlw7YrXOhbl",
+    "playlist": "TU Wien 2019: Memory Systems and Memory-Centric Computing (12 lectures)",
     "topics": [
      "dram"
     ]
@@ -1994,7 +1995,8 @@
     "group": "devices",
     "subject": "Memory devices",
     "level": "Intermediate",
-    "url": "https://www.youtube.com/watch?v=1RE5bkK4A-g",
+    "url": "https://www.youtube.com/watch?v=1RE5bkK4A-g&list=PL5Q2soXY2Zi_aTU-FOVVc6SdYm2IF-ysX",
+    "playlist": "Perugia NiPS Summer School 2019 (6 lectures)",
     "topics": [
      "dram",
      "nand"
@@ -2008,7 +2010,8 @@
     "group": "devices",
     "subject": "Memory devices",
     "level": "Advanced",
-    "url": "https://www.youtube.com/watch?v=YLWWxIvxe2Y",
+    "url": "https://www.youtube.com/watch?v=YLWWxIvxe2Y&list=PL5Q2soXY2Zi9sfGdwxNbPuedLBNLMCskk",
+    "playlist": "Champéry Winter School 2020: Memory Systems (4 lectures)",
     "topics": [
      "dram",
      "ai-hardware"
@@ -2022,7 +2025,8 @@
     "group": "devices",
     "subject": "Memory devices",
     "level": "Advanced",
-    "url": "https://www.youtube.com/watch?v=9lDRMJR_7mw",
+    "url": "https://www.youtube.com/watch?v=9lDRMJR_7mw&list=PL5Q2soXY2Zi_gntM55VoMlKlw7YrXOhbl",
+    "playlist": "TU Wien 2019: Memory Systems and Memory-Centric Computing (12 lectures)",
     "topics": [
      "dram",
      "ai-hardware"
@@ -2036,7 +2040,8 @@
     "group": "devices",
     "subject": "Memory devices",
     "level": "Advanced",
-    "url": "https://www.youtube.com/watch?v=AKnEk-pVoTE",
+    "url": "https://www.youtube.com/watch?v=6DIl44wTH1A&list=PL5Q2soXY2Zi93WemLfWN2Bpk6EFCgetUB",
+    "playlist": "HiPEAC ACACES 2024 Summer School (5 lectures)",
     "topics": [
      "dram",
      "nand",
@@ -2051,7 +2056,8 @@
     "group": "devices",
     "subject": "Memory devices",
     "level": "Advanced",
-    "url": "https://www.youtube.com/watch?v=L4ejW87QIfo",
+    "url": "https://www.youtube.com/watch?v=L4ejW87QIfo&list=PL5Q2soXY2Zi8D_5MGV6EnXEJHnV2YFBJl",
+    "playlist": "Onur Mutlu: Public Lectures playlist (80 talks)",
     "topics": [
      "dram",
      "ai-hardware"
