@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T15:29:36Z",
+ "updated": "2026-12-03T21:17:39Z",
  "items": [
   {
    "id": "253b281144e6",
@@ -37,12 +37,12 @@
   {
    "id": "8203cc4de9e5",
    "title": "Kulicke and Soffa, Seagate, Western Digital, Sandisk, and ACM Research shares are soaring, what you need to know",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQbUJnY0RJN1hHVlJSakt6X0VJSEQ4cGZkU2F0N1B1QzZ1X3NtMXZhS0hySmdrRml2R2R4QTFiOG9YVkhxZURNdUJnLWl5c2tnaEJNNG5GdENxZW5jY01VZ2U2XzF6UnUtM01qVWtlS2JiX3ZmRkhVclJWX1hlRTNDRXRvZ3RKTlZ1d0pKT3g1VDdDV1BjMlAwV3A2T0d1em1CZmhzbUVycUhIcURsaHdDYjQ4aHA5YXlQY2pZbVYyVnJhb0czUFYwRUJzZ2xnQmF4WlZNdm1Qb2NRamRHSjc4elEtU0JHTXgxZDI0RDJhbXJ1NEttcjN1Uk1CTUE?oc=5",
-   "source": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOTExIUTVYV01LYmR2djdNT2tTc3N2ajBZZE9DVF9pZUhxZll0eTZwUUtzbmlfNjcyazFVNlY4c1dRMVpySnlleFRIYjVHMXlLbEt3STlEdUo3aVlybXRBX0o5cUdpbXNqdjZ1OFNTS2lFVENEVjVHRGpRc3plWUMzb0pXQS1Gd0xtQUlRbEk2WEw1UzVGZEpKVW81SE5hMElqZ2hBbmJSQnhiTHBDYkl0b01ua2x4VVlqQ2xRWlNrd1NoVEVvVDlIVXQ0NG5CUnRob28tcjNwN0ppcFJlOFMtVzdwOWRUQjJSYU85WVNNc2JFT1R6TURWaDRlcG85UHAySXhwd0Z2a2g5Tmd1ek1jRlU3bDY1TF9kcE9JUA?oc=5",
+   "source": "The Globe and Mail",
    "kind": "interview",
    "thumbnail": null,
    "description": "",
-   "published": "2026-11-30T14:20:43Z",
+   "published": "2026-11-30T15:27:04Z",
    "topics": [
     "nand"
    ]
@@ -213,7 +213,7 @@
    "id": "59dc277fb0ea",
    "title": "Etron's Lu Chao-chun Calls for Taiwan Sovereign AI Fund, Says Taiwan Semiconductor Revenue to Hit NT$9.5 Trillion This Year",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WV0ZSY29WcnR4bzJ3WFJOZ291cVZuYVVjM016QTJRMVhIU3YtTTh3X3FBVDRXUDV5NDBzMjRRZ24wbW1pQXQzaDJCejVfbU5hdDUtRXZZTW82NVRyUEp5WFI4MnJwTTZjaXBXMkcxb3NKNWIyYlE?oc=5",
-   "source": "BigGo Finance",
+   "source": "finance.biggo.com",
    "kind": "interview",
    "thumbnail": null,
    "description": "",
@@ -300,6 +300,20 @@
    "description": "",
    "published": "2026-11-24T13:40:25Z",
    "topics": []
+  },
+  {
+   "id": "db4bd132b208",
+   "title": "Semiconductor Market to Reach USD 1,277.45 Billion by 2035 as AI Accelerators, High-Bandwidth Memory and Leading-Edge Foundry Capacity Drive the Next Chip Cycl",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUWpIeWJFWGZVSk0wWTNfWGR6RUNkVlk0bVljOGR3VWtWajBzSFdGOE16aWtTZWpLVWFRY2FaSUg0R0VQRERzbldPczd3SU91SVdkWWtzSlZVcXppbzFidGMyb1l2cHVTNlZaYnJ0aU8yQXVQbU5iNmhnMW13dHNBejhzWVV0VU1FUzJHdC1EeENYSmlhU0MxSQ?oc=5",
+   "source": "Yahoo Finance",
+   "kind": "interview",
+   "thumbnail": null,
+   "description": "",
+   "published": "2026-11-24T08:00:00Z",
+   "topics": [
+    "dram",
+    "process"
+   ]
   },
   {
    "id": "611a925b2d14",
