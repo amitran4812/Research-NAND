@@ -510,7 +510,8 @@
     return '<a class="card hover news-card course lib-card fade-in" href="' + safeUrl(c.url) + '" target="_blank" rel="noopener noreferrer">' + media(null, t, c.title, c.provider) +
       '<div class="body"><div class="meta"><span class="badge oa">Free</span><span class="badge lvl lvl-' + esc(String(c.level).toLowerCase()) + '">' + esc(c.level) + "</span></div>" +
       "<h3>" + esc(c.title) + '</h3><p class="small muted" style="margin:0">' + esc(c.by) + (c.institute ? " · <b>" + esc(c.institute) + "</b>" : "") + "</p>" +
-      '<div class="foot"><span class="tag">' + esc(c.subject) + '</span><span class="read">Watch free ↗</span></div></div></a>';
+      (c.playlist ? '<p class="small muted lib-playlist" style="margin:.35rem 0 0">▶ Full playlist: ' + esc(c.playlist) + "</p>" : "") +
+      '<div class="foot"><span class="tag">' + esc(c.subject) + '</span><span class="read">' + (c.playlist ? "Watch playlist ↗" : "Watch free ↗") + "</span></div></div></a>";
   }
   function libraryBlock(lib) {
     var all = lib.courses || [], subjects = lib.subjects || {};
