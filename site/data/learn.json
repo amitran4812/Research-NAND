@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T08:19:44Z",
+ "updated": "2026-12-05T21:01:07Z",
  "items": [
   {
    "id": "6415455ac35f",
@@ -123,19 +123,6 @@
    "topics": []
   },
   {
-   "id": "8203cc4de9e5",
-   "title": "Kulicke and Soffa, Seagate, Western Digital, Sandisk, and ACM Research shares are soaring, what you need to know",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQbUJnY0RJN1hHVlJSakt6X0VJSEQ4cGZkU2F0N1B1QzZ1X3NtMXZhS0hySmdrRml2R2R4QTFiOG9YVkhxZURNdUJnLWl5c2tnaEJNNG5GdENxZW5jY01VZ2U2XzF6UnUtM01qVWtlS2JiX3ZmRkhVclJWX1hlRTNDRXRvZ3RKTlZ1d0pKT3g1VDdDV1BjMlAwV3A2T0d1em1CZmhzbUVycUhIcURsaHdDYjQ4aHA5YXlQY2pZbVYyVnJhb0czUFYwRUJzZ2xnQmF4WlZNdm1Qb2NRamRHSjc4elEtU0JHTXgxZDI0RDJhbXJ1NEttcjN1Uk1CTUE?oc=5",
-   "source": "TradingView",
-   "kind": "interview",
-   "thumbnail": null,
-   "description": "",
-   "published": "2026-11-30T14:20:43Z",
-   "topics": [
-    "nand"
-   ]
-  },
-  {
    "id": "957852a4fae6",
    "title": "Cybersecurity Monday: The COVID Moment Is Here",
    "url": "https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment",
@@ -169,6 +156,19 @@
    "description": "",
    "published": "2026-11-30T10:56:00Z",
    "topics": []
+  },
+  {
+   "id": "8203cc4de9e5",
+   "title": "Kulicke and Soffa, Seagate, Western Digital, Sandisk, and ACM Research shares are soaring, what you need to know",
+   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQczQtZE02eEx5VmRzU0dfX2djX3dRNkloRGl0SFBsSDlaWlFPUGhjTUV3R2xzNjQ1dUV3bFBmcW5uNVRmTTdyRU40VkI3M3NtdHVsajJxNjhnUGdWVDN6c3FqbnV4dDFtcHNXZm5YTEZsckNHUTA3bWM1blpiazB1S0lCMk5oV3BHUFhicm50WEFfOGJQMXVTVGxLOVM1YS1NMUdYeF9QTmZXZ184di05Y0dGMDI0dHNOeEZhcGItZFNhbkFUWVBaVTMwMFFuOUtpbThPSkJDcTc4N1RYOGhMVG52Sm8tRndOTmdTMHQwdF9sN2NjOHd4Rlk2eGZqV0ZpX0lNUENvSk5HUy0tTFcxNkNlbjM0VUg4d1VudjloZw?oc=5",
+   "source": "The Globe and Mail",
+   "kind": "interview",
+   "thumbnail": null,
+   "description": "",
+   "published": "2026-11-30T08:00:00Z",
+   "topics": [
+    "nand"
+   ]
   },
   {
    "id": "ab1af67afca1",
