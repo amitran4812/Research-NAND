@@ -1,157 +1,157 @@
 {
- "updated": "2026-12-04T01:30:22Z",
+ "updated": "2026-12-05T08:19:41Z",
  "quotes": [
   {
    "symbol": "MU",
    "name": "Micron",
-   "price": 761.1,
-   "change_pct": 4.04,
+   "price": 727.08,
+   "change_pct": -4.47,
    "currency": "USD",
-   "as_of": "2026-12-04T01:30:20Z"
+   "as_of": "2026-12-05T08:19:40Z"
   },
   {
    "symbol": "005930.KS",
    "name": "Samsung",
-   "price": 210500.0,
-   "change_pct": 4.73,
+   "price": 188800.0,
+   "change_pct": -6.07,
    "currency": "KRW",
-   "as_of": "2026-12-04T01:30:20Z"
+   "as_of": "2026-12-05T08:19:40Z"
   },
   {
    "symbol": "000660.KS",
    "name": "SK hynix",
-   "price": 1430000.0,
-   "change_pct": 6.96,
+   "price": 1253000.0,
+   "change_pct": -6.28,
    "currency": "KRW",
-   "as_of": "2026-12-04T01:30:21Z"
+   "as_of": "2026-12-05T08:19:40Z"
   },
   {
    "symbol": "285A.T",
    "name": "Kioxia",
-   "price": 11265.0,
-   "change_pct": 8.63,
+   "price": 9743.0,
+   "change_pct": -6.05,
    "currency": "JPY",
-   "as_of": "2026-12-04T01:30:21Z"
+   "as_of": "2026-12-05T08:19:40Z"
   },
   {
    "symbol": "SNDK",
    "name": "Sandisk",
-   "price": 101.12,
-   "change_pct": 12.27,
+   "price": 102.46,
+   "change_pct": 1.33,
    "currency": "USD",
-   "as_of": "2026-12-04T01:30:21Z"
+   "as_of": "2026-12-05T08:19:40Z"
   },
   {
    "symbol": "WDC",
    "name": "Western Digital",
-   "price": 329.78,
-   "change_pct": -2.21,
+   "price": 315.64,
+   "change_pct": -4.29,
    "currency": "USD",
-   "as_of": "2026-12-04T01:30:21Z"
+   "as_of": "2026-12-05T08:19:40Z"
   },
   {
    "symbol": "STX",
    "name": "Seagate",
-   "price": 581.69,
-   "change_pct": -2.01,
+   "price": 543.12,
+   "change_pct": -6.63,
    "currency": "USD",
-   "as_of": "2026-12-04T01:30:21Z"
+   "as_of": "2026-12-05T08:19:40Z"
   },
   {
    "symbol": "TSM",
    "name": "TSMC",
-   "price": 376.05,
-   "change_pct": -0.6,
+   "price": 358.41,
+   "change_pct": -4.69,
    "currency": "USD",
-   "as_of": "2026-12-04T01:30:21Z"
+   "as_of": "2026-12-05T08:19:40Z"
   },
   {
    "symbol": "INTC",
    "name": "Intel",
-   "price": 63.06,
-   "change_pct": 0.83,
+   "price": 58.51,
+   "change_pct": -7.22,
    "currency": "USD",
-   "as_of": "2026-12-04T01:30:21Z"
+   "as_of": "2026-12-05T08:19:40Z"
   },
   {
    "symbol": "NVDA",
    "name": "Nvidia",
-   "price": 150.57,
-   "change_pct": -3.89,
+   "price": 138.81,
+   "change_pct": -7.81,
    "currency": "USD",
-   "as_of": "2026-12-04T01:30:21Z"
+   "as_of": "2026-12-05T08:19:40Z"
   },
   {
    "symbol": "AMD",
    "name": "AMD",
-   "price": 490.43,
-   "change_pct": 5.76,
+   "price": 451.14,
+   "change_pct": -8.01,
    "currency": "USD",
-   "as_of": "2026-12-04T01:30:21Z"
+   "as_of": "2026-12-05T08:19:40Z"
   },
   {
    "symbol": "ASML",
    "name": "ASML",
-   "price": 1368.22,
-   "change_pct": 2.68,
+   "price": 1323.35,
+   "change_pct": -3.28,
    "currency": "USD",
-   "as_of": "2026-12-04T01:30:21Z"
+   "as_of": "2026-12-05T08:19:40Z"
   },
   {
    "symbol": "AMAT",
    "name": "Applied Materials",
-   "price": 344.08,
-   "change_pct": -0.43,
+   "price": 321.6,
+   "change_pct": -6.53,
    "currency": "USD",
-   "as_of": "2026-12-04T01:30:21Z"
+   "as_of": "2026-12-05T08:19:41Z"
   },
   {
    "symbol": "LRCX",
    "name": "Lam Research",
-   "price": 210.94,
-   "change_pct": 1.83,
+   "price": 196.5,
+   "change_pct": -6.85,
    "currency": "USD",
-   "as_of": "2026-12-04T01:30:21Z"
+   "as_of": "2026-12-05T08:19:41Z"
   },
   {
    "symbol": "KLAC",
    "name": "KLA",
-   "price": 154.29,
-   "change_pct": 1.07,
+   "price": 145.65,
+   "change_pct": -5.6,
    "currency": "USD",
-   "as_of": "2026-12-04T01:30:21Z"
+   "as_of": "2026-12-05T08:19:41Z"
   },
   {
    "symbol": "8035.T",
    "name": "Tokyo Electron",
-   "price": 9130.0,
-   "change_pct": -0.44,
+   "price": 8536.0,
+   "change_pct": -6.91,
    "currency": "JPY",
-   "as_of": "2026-12-04T01:30:22Z"
+   "as_of": "2026-12-05T08:19:41Z"
   },
   {
    "symbol": "SNPS",
    "name": "Synopsys",
-   "price": 425.95,
-   "change_pct": -2.29,
+   "price": 406.45,
+   "change_pct": -4.58,
    "currency": "USD",
-   "as_of": "2026-12-04T01:30:22Z"
+   "as_of": "2026-12-05T08:19:41Z"
   },
   {
    "symbol": "CDNS",
    "name": "Cadence",
-   "price": 306.2,
-   "change_pct": -1.9,
+   "price": 292.62,
+   "change_pct": -4.44,
    "currency": "USD",
-   "as_of": "2026-12-04T01:30:22Z"
+   "as_of": "2026-12-05T08:19:41Z"
   },
   {
    "symbol": "^SOX",
    "name": "PHLX Semi Index",
-   "price": 10002.29,
-   "change_pct": 3.9,
+   "price": 9362.48,
+   "change_pct": -6.4,
    "currency": "USD",
-   "as_of": "2026-12-04T01:30:22Z"
+   "as_of": "2026-12-05T08:19:41Z"
   }
  ]
 }
