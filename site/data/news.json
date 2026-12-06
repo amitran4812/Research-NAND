@@ -1,6 +1,885 @@
 {
- "updated": "2026-12-05T20:49:05Z",
+ "updated": "2026-12-06T07:53:48Z",
  "items": [
+  {
+   "id": "e358193f481f",
+   "title": "SK hynix Posts Quantum Leap in Global Exports on High-Performance HBM",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE55aklSRHBOYTFTUnBWV3NMMVNaSTZ0R09fckNubmxuY3NVcG5xVkI0OTZlbDgxMDJIbjQtX1BiM2piSllFcGh0TjE0akNOMDZydGFVR2lGbnpDUWIt?oc=5",
+   "source": "매일경제",
+   "source_url": "https://www.mk.co.kr",
+   "published": "2026-12-06T07:14:51Z",
+   "description": "",
+   "hub": "device",
+   "origin": "google",
+   "image": null,
+   "topics": [
+    "dram"
+   ],
+   "companies": [
+    "SK hynix"
+   ],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "general",
+   "region": "international"
+  },
+  {
+   "id": "e88acfa3a89f",
+   "title": "Thailand launches AiPASS 3.0 with Nvidia, offering 50,000 free AI developer API keys",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNVNybUFOc1htekszMGM1d2xHQXQ0aExPSC0zMU9iYU9WcFBESWRTSTRCckNNSFBMYi1UOXlfNDV3WGdKNldmUlo0OHRhN1ZFc0VqektRa2E1X0lNRk1yTGJSeWpIQmR3c2RDdFFfLURlbDdQTWFlRl9wdVAxVFR5aGRzUjdObnBzb1R4SnlGSlgxM09vc185SjZzV2xBT2RFRjFLUXh6NDdBTlpaZnMzWVI1RDRCU3JoUm9hcUxFd3lEdlNhc3Y4SzFNX196VDVuVDA1OEZnUjdXZw?oc=5",
+   "source": "Thailand Business News",
+   "source_url": "https://www.thailand-business-news.com",
+   "published": "2026-12-06T07:14:38Z",
+   "description": "",
+   "hub": "ai",
+   "origin": "google",
+   "image": null,
+   "topics": [
+    "ai-general"
+   ],
+   "companies": [
+    "Nvidia"
+   ],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "tech",
+   "region": "international"
+  },
+  {
+   "id": "cdccc604fc6c",
+   "title": "Qualcomm to announce a dedicated AI chip for phones and tablets in March",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTXQ1ZXJzbTBpbFFjb0FMYzloN3NHbEgtMFlVQUlzODUtWWFVcWxzWmU0Q2hoSm04enltZGVqd1RaelJ0dWlER3R0RkhLZk5oTVlIR3NNckJzQmhoT0NLVVVSU2RNSmY0M1RqN0QtVW1YamhKSGI0Rm94ZzdxVGpkODYzQm5ManVrYXRjazJ4MWhYRnFxdXRtdVRnTjZTU0NRLWVrWVpvTmZodw?oc=5",
+   "source": "KalingaTV",
+   "source_url": "https://kalingatv.com",
+   "published": "2026-12-06T07:02:11Z",
+   "description": "",
+   "hub": "ai",
+   "origin": "google",
+   "image": null,
+   "topics": [
+    "ai-general",
+    "ai-hardware"
+   ],
+   "companies": [],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "also": [
+    {
+     "source": "PhoneWorld",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUzJQbWRWM013eklDYmczSkdkOGtLZzVmN0JzakhMNExuTUp1RDZWRTBHWGZja0FISW9Yc0lBUXFpM0VmZUFIczMzaVlPYWs0U29wMWlwSVNkeFZNbEZ1MEhVZWJJTjZvNFNCcG9kVkRGQ01tQkg0WjJMSXNNQTlvZ2o3YzFHTG1UbGc1MkZGTU1VSzB4X29BV21HRno4dnZ2MHJnRnJYdw?oc=5"
+    }
+   ],
+   "section": "general",
+   "region": "international"
+  },
+  {
+   "id": "70e51551899d",
+   "title": "SK Hynix scraps $45 bn US NAND plant amid Washington’s export curbs: Reuters",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5MWEIwa2U3bTVFMkN3emtETGVSNFRkVjN3c00tZDlQbndFbWl6dFJ2RjJvNUd0YkVVNElyTVpBYUUyUEpSTm1ZTnJ2QlBvdFJmZV9RYW1ENm1KbTU4YWdTWllxMnQ0M0ljVWdzOFpCeGtEOGhuWjhF?oc=5",
+   "source": "KED Global",
+   "source_url": "https://www.kedglobal.com",
+   "published": "2026-12-06T06:38:24Z",
+   "description": "",
+   "hub": "device",
+   "origin": "google",
+   "image": null,
+   "topics": [
+    "nand"
+   ],
+   "companies": [
+    "SK hynix"
+   ],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "general",
+   "region": "international"
+  },
+  {
+   "id": "089210b96fa2",
+   "title": "China could gain ground as DRAM makers redesign memory cells",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd3BlMDg4Vm9wTzM5RUtGak1ZZFUzdXpiYUJWbzFjOFFDYmpLYU1nRDQzQU85OFFJV1RFT1BLTTlSWm45cVp0blVEbnZhMHktenVndEJQQk96WWdFM1JMSnpCUF9WaGtKZE85bXNOYjN5OWJtcVhaa3gzaG5QUFRrY2lOS2VxTnM2d1ZkUko0MlF3TlV0Tmg5S3FqZTRfcHlneEtHZWg5TXY3ZGN5OXdGb1JsMA?oc=5",
+   "source": "Korea JoongAng Daily",
+   "source_url": "https://www.koreajoongangdaily.com",
+   "published": "2026-12-06T06:32:28Z",
+   "description": "",
+   "hub": "device",
+   "origin": "google",
+   "image": null,
+   "topics": [
+    "dram"
+   ],
+   "companies": [],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "general",
+   "region": "international"
+  },
+  {
+   "id": "9c94f06cdd66",
+   "title": "Top 1% Investors' Picks: SK hynix Leads Semiconductor Buying in Volatile Market",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBacU9SdFhQTHRrbXZERHI3aUxUdGpkRktRbW1DblhWc3l4bjhYSVJ5QmkzNFF2LWlmS0NXMDJ2anhkUFRYcG5YeHBrazFmcFdOeklJMklVeVU?oc=5",
+   "source": "파이낸셜뉴스",
+   "source_url": "https://en.fnnews.com",
+   "published": "2026-12-06T06:24:19Z",
+   "description": "",
+   "hub": "device",
+   "origin": "google",
+   "image": null,
+   "topics": [],
+   "companies": [
+    "SK hynix"
+   ],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "market",
+   "region": "international"
+  },
+  {
+   "id": "b16f816a1314",
+   "title": "Fujifilm Completes New Semiconductor Materials Plant In Hsinchu Taiwan",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQURoZ0NlVVJwQW96M3pweHBHSm84UWZVZ3FrZWthRHh1dTJzMUZfaGZXSG5ZYm43VDhzLTVvZkhzYmxNdFZqODFSVE9RU1JzRDhDakloSkZ2cDExcWN2SXlLMF9Ib1RSOHNZTTdKUlNqREFqc3o2U2F1UnZOcjBiRXRONXNDOHVsUHpkQUVEOVRXT3g1MDI3ZXVSTk42cnhmQXZoZ0Y4U18?oc=5",
+   "source": "The Daily Scrum News",
+   "source_url": "https://www.thedailyscrumnews.com",
+   "published": "2026-12-06T06:09:04Z",
+   "description": "",
+   "hub": "device",
+   "origin": "google",
+   "image": null,
+   "topics": [],
+   "companies": [],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "tech",
+   "region": "international"
+  },
+  {
+   "id": "5389b0e46549",
+   "title": "Micron Effectively Exits Mobile NAND, Bets the Farm on AI Data Center SSDs",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwLXFyeDRraWtBdmVtNFR2RTZaeG1HUHJpcHlHWU91SDN4WmZ1Z1NoTEhRS2RMVnREVW9LWVp1T1dPU05QSk9jZ1JSWHBpSmVBeUVEV2pQSmRmQ2RxT3J3OTczb1Nkc2tURnVJdHJUaVBBMTc4bWc?oc=5",
+   "source": "BigGo Finance",
+   "source_url": "https://finance.biggo.com",
+   "published": "2026-12-06T06:05:00Z",
+   "description": "",
+   "hub": "device",
+   "origin": "google",
+   "image": null,
+   "topics": [
+    "nand"
+   ],
+   "companies": [
+    "Micron"
+   ],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "general",
+   "region": "international"
+  },
+  {
+   "id": "68efd0c60e9f",
+   "title": "Samsung, SK caught in US chip tariff crossfire",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbWpseWxyNnpyX3NxMFZsc3hkMFp5VTNQSHdwd19SbHVVdXlicXFBVldmSDdUZEhDWm1rXzhRRElzeDl4d2VOSTNFc19BNW1vSWpzRGhtRjhucGEtTTM2SERYUV9pLTN2VlNpRHRJSUZrWnFXUnR3YWFYeFRSMUJoQVZWZG85Vk5nRGstcjV5bjA2eHpsWWhYLTV6eU1xQXRnQS1rN0ZTbWUtd9IBqgFBVV95cUxNbWpseWxyNnpyX3NxMFZsc3hkMFp5VTNQSHdwd19SbHVVdXlicXFBVldmSDdUZEhDWm1rXzhRRElzeDl4d2VOSTNFc19BNW1vSWpzRGhtRjhucGEtTTM2SERYUV9pLTN2VlNpRHRJSUZrWnFXUnR3YWFYeFRSMUJoQVZWZG85Vk5nRGstcjV5bjA2eHpsWWhYLTV6eU1xQXRnQS1rN0ZTbWUtdw?oc=5",
+   "source": "The Korea Times",
+   "source_url": "https://www.koreatimes.co.kr",
+   "published": "2026-12-06T05:59:03Z",
+   "description": "",
+   "hub": "device",
+   "origin": "google",
+   "image": null,
+   "topics": [
+    "industry"
+   ],
+   "companies": [
+    "Samsung"
+   ],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "market",
+   "region": "international"
+  },
+  {
+   "id": "51c81a0be464",
+   "title": "Sony won't be able to keep the PlayStation 6 price at $600 without its own DRAM production.",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPclVPczd6YzNNSEgzRFNLRi1zNEJUY0Vhc0pZWnNhRERDUTY1UC1BUmtpVmQxYnl5SFo3RVlzUkVSaVVIRDdEblRPcjNSWGNxYXhjVkVSQlNJU1ZFd3laTUNneW1SR3RWelY5dGJfQnpSb1pCWDN5THBudTFKXzlkdFcwcFRLTXBOdWU3bUpOc19fUWp0WkpGRUNCa0xGVkJWNTVBdXh0Q0FRZFNfNlZLNjBuamVpZ3oxemgwd2JGajRkT2pmQjdmUnJCeC0?oc=5",
+   "source": "GameGPU",
+   "source_url": "https://en.gamegpu.com",
+   "published": "2026-12-06T05:52:37Z",
+   "description": "",
+   "hub": "device",
+   "origin": "google",
+   "image": null,
+   "topics": [
+    "dram"
+   ],
+   "companies": [],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "market",
+   "region": "international"
+  },
+  {
+   "id": "d69657098ea3",
+   "title": "[Exclusive] Naver to End Enterprise AI Service NCLUE After Two Years as Restructuring Accelerates",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1OHAzSzlnZlo1TE5EaWNON1JVRVM5dENTOVBpQ3lGa1l6SW91cU5HelBqa1RVTWo3dUZWV25MbXd6Z1BVWkVJbVp3QW1qaTF5clE4QmFVZzI?oc=5",
+   "source": "파이낸셜뉴스",
+   "source_url": "https://en.fnnews.com",
+   "published": "2026-12-06T05:46:55Z",
+   "description": "",
+   "hub": "ai",
+   "origin": "google",
+   "image": null,
+   "topics": [
+    "ai-general"
+   ],
+   "companies": [],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "general",
+   "region": "international"
+  },
+  {
+   "id": "86af50850b2c",
+   "title": "SK hynix upgrades Japan operations to advance custom AI memory",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1LV2c3dTd5amR5WER4c3RrdEk3NWhmWENhcTh4YlJ1XzZGOHBKeHZaek5EYU02TnlRZTJIaFRkSVJnVzAzT2loN01aMktkazFwckF5QlBxNA?oc=5",
+   "source": "The Korea Herald",
+   "source_url": "https://www.koreaherald.com",
+   "published": "2026-12-06T05:34:57Z",
+   "description": "",
+   "hub": "device",
+   "origin": "google",
+   "image": null,
+   "topics": [],
+   "companies": [
+    "SK hynix"
+   ],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "market",
+   "region": "international"
+  },
+  {
+   "id": "fd8f8836245d",
+   "title": "[IT Times Weekly] AI Agents Handle Payments and Bookings as Physical Deployment Accelerates",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2U21TMlJaVkRRbHdGaVhKWXBueTE3ZDRySkNRMy1FTWRHaDFvNjZadl9hYWNKYTg1MjBpRVJ2dEdGblhFNk5jcHF2Q2VMaVU0YzF5SHVRdXVmdWwxWlRaM1JpN0dxajRU?oc=5",
+   "source": "IT타임스",
+   "source_url": "https://www.ittimes.com",
+   "published": "2026-12-06T05:11:35Z",
+   "description": "",
+   "hub": "ai",
+   "origin": "google",
+   "image": null,
+   "topics": [
+    "ai-general"
+   ],
+   "companies": [],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "general",
+   "region": "international"
+  },
+  {
+   "id": "daeefa31e490",
+   "title": "Appen Shares Face AI Spending Concerns Across Global Markets",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1uYjM0SG9PRm9uRXVYVWl3Wnp3V2MzanZMVUlBUmhmdFF1Z1M4cEc5S2NRV1U1eGw0cFl6RVVvaFQxVGF1MXBuU2JIdGZWck4tck1ISlYzME1oVG5MYmRuMldJeHc3T01uVGpBeVZQaEtlWk0w?oc=5",
+   "source": "www.suaralandak.co.id",
+   "source_url": "https://www.suaralandak.co.id",
+   "published": "2026-12-06T05:03:51Z",
+   "description": "",
+   "hub": "ai",
+   "origin": "google",
+   "image": null,
+   "topics": [
+    "ai-general"
+   ],
+   "companies": [],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "market",
+   "region": "international"
+  },
+  {
+   "id": "8d2983f9ef68",
+   "title": "“100 Million Won Invested in the Morning, 87.5 Million Won by Afternoon”... ChatGPT’s Shock That Crushed Samsung Electronics Co., Ltd. and SK hynix [Money Signal]",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBXSVZVOGpTc3AtZk53R0kwYzlyY1d0QTdWd0E4QllOSVFyOWwydXBUWUJlOXRqa0JNMEtWYU5kd2RWQjY2Z1c0LTZMbm1xc085ZHBSWHJQYV8?oc=5",
+   "source": "파이낸셜뉴스",
+   "source_url": "https://en.fnnews.com",
+   "published": "2026-12-06T05:00:40Z",
+   "description": "",
+   "hub": "device",
+   "origin": "google",
+   "image": null,
+   "topics": [],
+   "companies": [
+    "Samsung",
+    "SK hynix"
+   ],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "market",
+   "region": "international"
+  },
+  {
+   "id": "5bc5bc092ef0",
+   "title": "He left home at 15 for IIT Delhi. Today, his AI startup has raised Rs 615 crore",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxORllDb1d1YnFSQTBzLWZJcVhmVmFLQmQ4QUxialNMb0dUMEM1MzRTM2h3X3prU2VabFA2ZXJtX2dHeVJiZ1FlNW41V0NiQVlPMFF0SW95NXNtdHU2Z3l6R0dEV3RhekRwZWpiZXZuU3pMZmptVEhGanNuTmJNYXF5UW1vVkcyMHZRSWtnNHJzNF84ZW55LU96V0ZfdFJET3dWQkhfUm1QLXpWLVpXRjY4N2k1Z2pRRWNrU0hrOW51ejlRV1NJV2xRRjc4TjkzM0JVdDBhYUVITlhEOEF4dkdtem02M2tNREswcnRFMVNiZzdOTXFELVHSAfsBQVVfeXFMTVB6RVFON0hQQkdxcDFXVDg0NWFsUUlTcmRraHhpQlNaRVoxRXJvNzRrVWtsbnN5T3B1QlJMb2tiQnBmeXhEZW5aWVFiVU9aMVZZeXAtdE5FdHNiaTgzb0JUYkotZzE2ZUZSV20xamZJMjNKZXRpU08yWVFHSjZRUGF2Y2M5RnZqbkQwV0ZBYktoTzM5TmM5RjlXMThRbGdqclljX1JZQWJKd2sxR1k1dk1kYUROWU0zXzZoUkdtejZ1ZDluME4zR2dOd1NUNmFXX0pZclhJQkl3M3pxaldnRlFLQXg5VzFVeC02TDEzeUFwdE1sWm01TWRiQjQ?oc=5",
+   "source": "India Today",
+   "source_url": "https://www.indiatoday.in",
+   "published": "2026-12-06T04:50:59Z",
+   "description": "",
+   "hub": "ai",
+   "origin": "google",
+   "image": null,
+   "topics": [
+    "ai-general"
+   ],
+   "companies": [],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "also": [
+    {
+     "source": "https://ascendants.in/",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZjZ6cHIweXJKU1docjFGSmlUeTR4OVc5VmpINlQtWTdTN0t6Y3Qta2pmWHo4SmE5RndxSVViZUprMVRtei11LXV5TkdRNUxlNF82WWxwSkJBSG1MTld5dE9vZmlUZXNma05sSFRaVmhYX3VYTWQxMU5KdmxzUVluaHRuRHdQVU5LclpZcDl1QQ?oc=5"
+    }
+   ],
+   "section": "market",
+   "region": "india"
+  },
+  {
+   "id": "2ba36579e0c8",
+   "title": "Trump’s 300% tariff threat piles pressure on Samsung, SK hynix",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBqcjJXdzVDOHE0M2NpUzFYdG8xNlFNbnBHYnU0RXNpSGkyRnZNU1JXaE9MT1hmbm9VVm1UMzQ5Y0tscUM5Ul9BOWRIUThVNnd0QzFRVTNqVQ?oc=5",
+   "source": "The Korea Herald",
+   "source_url": "https://www.koreaherald.com",
+   "published": "2026-12-06T04:45:44Z",
+   "description": "",
+   "hub": "device",
+   "origin": "google",
+   "image": null,
+   "topics": [
+    "industry"
+   ],
+   "companies": [
+    "Samsung",
+    "SK hynix"
+   ],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "market",
+   "region": "international"
+  },
+  {
+   "id": "26dfc291f7cd",
+   "title": "SK hynix shifts its strategy, becoming more deeply involved in the AI ​​chip development chain.",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQenFYUDVyMjM5cnJsM3B1cGJIQ3RobzcySS1YNUJvNHpQMEhxT0hYZjBGVnBqV1FPdS1UREl3M0xHWG1SdGlRclMtWnBnWS1zU1RmLWV0M2dndHMzYTVBdmgtbDE0VTBja3d3RmxodE9RdTc4dnBOQWozR3kzMk9rRVVYS3d4RnFTeTEtb0RfekVGejJhUmFrakpsMjJWMnppSXdKYnJNSQ?oc=5",
+   "source": "Vietnam.vn",
+   "source_url": "https://www.vietnam.vn",
+   "published": "2026-12-06T03:07:17Z",
+   "description": "",
+   "hub": "device",
+   "origin": "google",
+   "image": null,
+   "topics": [],
+   "companies": [
+    "SK hynix"
+   ],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "tech",
+   "region": "international"
+  },
+  {
+   "id": "6e5763041375",
+   "title": "Assam Cabinet clears Rs 1,818 crore flood relief package, semiconductor policy",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNDJWWk1VN21mWnRhcXpXSlZ3WTFhTzVDcU5Jc2d3UllnSGU4bUxVMkxKbTN0ZExFYXRmQ0NXNlJkc3VMTkNfS0hoNEtfNEw4YktSRGJ6ejF1QUJVSnliWFdoV0hJNDUtcnZ1dlc2aDdPMkowbU1uMG1zWXlyMHFJMDZBNW14OGpzQjMxSURFMDkxcm1KdFpESG5UUUlzbHRSc1ZWV3VUN1RySy1xYzk1dHczTll0YmY5SmN2RXFGUE0xMDI3MmFuWDYwMzJqSm1xM2hJbi1FS2bSAd4BQVVfeXFMTVd1a2U4bllVdHBDY1ZKSWFZMVJJbGNyZXk3TG55dDR2eXlZbDJValprbEREVkxrUVlfUlM1TzR4VXlSd2FxYVVSQngwZmZDQzdkWGdBajA3a0l3emFtN01uemFPd1NyOVpGYWY5ZHRuQWhESUlmUjdDRzZYMjROTlJhY1Y5WkdyY2ppZ1o5dW93ZTdxOW5lRV9CY3RfT2E3ZE0yelJEYkdtTkp1Y1hLYnJiLWhMLXljOHN3dEZvb3FzZ3VTZGxteVJWazB1eExGTEpQSjFEcnhCUnBpNGhR?oc=5",
+   "source": "The Economic Times",
+   "source_url": "https://m.economictimes.com",
+   "published": "2026-12-06T02:58:45Z",
+   "description": "",
+   "hub": "device",
+   "origin": "google",
+   "image": null,
+   "topics": [],
+   "companies": [],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "general",
+   "region": "india"
+  },
+  {
+   "id": "4214ededd29d",
+   "title": "Vietnam Absorbs 14% of South Korea's Semiconductor Exports, Emerges as ASEAN Supply Chain Hub",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pZGZoTnpOYjI2MVh1RUNKSnNxV0pkTVZkQUdSelVXVThVMnJLV1Y5Mk1MR0FqbnBIVFIzanRHVjlodXVJWndpRUt3aDhxUHhqaUtlRUJMQThfTGhzUnh5VURCeFd3b1pwMzI2aFJVRXQtVTJBLWc?oc=5",
+   "source": "BigGo Finance",
+   "source_url": "https://finance.biggo.com",
+   "published": "2026-12-06T02:55:00Z",
+   "description": "",
+   "hub": "device",
+   "origin": "google",
+   "image": null,
+   "topics": [],
+   "companies": [],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "market",
+   "region": "international"
+  },
+  {
+   "id": "7dbb61544558",
+   "title": "AI-Driven Memory Chip Prices Push Computers, Tablets Up 20%+ in South Korea; Durable Goods Inflation Hits 17-Year High",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tVWRfVktxT2NmaFI5U04waXdJTmlycy0xYzFQRlNQTV9ORUdBaUdoZnJCLTd3YTViWDM3Ynh6dHdrQ1NTNEFFNUNmSUxMT05PTUYwUVFwX0ZLWjluVmlKYWpMazRwQjZ1TlFveTBtOUtGb2pUZFE?oc=5",
+   "source": "BigGo Finance",
+   "source_url": "https://finance.biggo.com",
+   "published": "2026-12-06T02:55:00Z",
+   "description": "",
+   "hub": "device",
+   "origin": "google",
+   "image": null,
+   "topics": [],
+   "companies": [],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "market",
+   "region": "international"
+  },
+  {
+   "id": "5b6b9f4b39cc",
+   "title": "KRX Buybacks Weekly (Dec 4th): SK Hynix, SamsungE&A, POSCO, HPSP",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWDg4ajZCdUw5V0JaNEZvRXNHV2I1RmhSdTRNQndocThvaGJTdC1ZSF82ajV3OF91bnJNS1ItTml2OXdwY25YV283YUlCRE02cEtkVlE5b1ZyUFVnV0QtSTVibElhcWo5MUJXNE96alhQRGd1Tkt3dTdjLUdIclNwLWwyVUd0bEl4SkNjRXJDTzJMaTZvWF9lSFQtQjNINUp5MjlEc2JLNFJGa0JvMHBoS2I1QVhlTFJhZGxMczN0Q240bTA?oc=5",
+   "source": "Smartkarma",
+   "source_url": "https://www.smartkarma.com",
+   "published": "2026-12-06T02:50:03Z",
+   "description": "",
+   "hub": "device",
+   "origin": "google",
+   "image": null,
+   "topics": [],
+   "companies": [
+    "SK hynix"
+   ],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "general",
+   "region": "international"
+  },
+  {
+   "id": "f696361aeada",
+   "title": "China weighs export curbs on YMTC's NAND bonding tech, putting Samsung and SK hynix deals at risk",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBYOXQyR29PNEFMSVRRRzI0bmljcVhSQXpIWV9UazVQTmZFaWU3STI4RUV1a081aUhhY2Vfc2s3WFdkaTl1M0Vub3lIaGxHS0FPbjBjSl8ySHo0TE45bEhrS2s2NkRmYmxDMVdXbUlGSDRJaXBsUmNVdUt0dw?oc=5",
+   "source": "Crypto Briefing",
+   "source_url": "https://cryptobriefing.com",
+   "published": "2026-12-06T02:48:35Z",
+   "description": "",
+   "hub": "device",
+   "origin": "google",
+   "image": null,
+   "topics": [
+    "nand"
+   ],
+   "companies": [
+    "Samsung",
+    "SK hynix",
+    "YMTC"
+   ],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "market",
+   "region": "international"
+  },
+  {
+   "id": "41931da10a7e",
+   "title": "Vietnam takes over 14% of South Korea’s chip exports",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE81Um1zWmM3M1EwMElDdGFHMlJZRmNncGkxSDBhbGk1WGFMTTVMRVM2aC1LcU1TVk1kc3RLdzdSQmtDS3ROU1RIUVlmNVNtSmZOb0F3SExicw?oc=5",
+   "source": "The Korea Herald",
+   "source_url": "https://www.koreaherald.com",
+   "published": "2026-12-06T02:37:43Z",
+   "description": "",
+   "hub": "device",
+   "origin": "google",
+   "image": null,
+   "topics": [],
+   "companies": [],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "general",
+   "region": "international"
+  },
+  {
+   "id": "5cabae42cf62",
+   "title": "Samsung and SK shift to AI memory as Chinese rivals expand in legacy DRAM",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbFhlenhoS1hVLWs1NE1hM09rTGtDVDVmSXc0ZDZiVjkwTnAwTFFlYlZwTEpfVUNUdHNRenpKVS1hckdpTTE3WWFmdzBzNHlmY3I1OTg5SzBTSzVjTHpoZkRIcnlsTVhyZjc2bGhkRjc4elY0WldpRFlSQVo4ME5OZGpwSDZOOWNNTmlwOTh30gGOAUFVX3lxTFBsWGV6eGhLWFUtazU0TWEzT2tMa0NUNWZJdzRkNmJWOTBOcDBMUWViVnBMSl9VQ1R0c1F6ekpVLWFyR2lNMTdZYWZ3MHM0eWZjcjU5ODlLMFNLNWNMemhmREhyeWxNWHJmNzZsaGRGNzh6VjRaV2lEWVJBWjgwTk5kanBINk45Y01OaXA5OHc?oc=5",
+   "source": "Chosunbiz",
+   "source_url": "https://biz.chosun.com",
+   "published": "2026-12-06T02:28:00Z",
+   "description": "",
+   "hub": "device",
+   "origin": "google",
+   "image": null,
+   "topics": [
+    "dram"
+   ],
+   "companies": [
+    "Samsung"
+   ],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "market",
+   "region": "international"
+  },
+  {
+   "id": "f0841e115b4a",
+   "title": "KRX Foreign Holding Weekly (Dec 4th): SK Hynix, Samsung Electronics, SamsungElecMech",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOLVNqc1loMXBJbmdraHlxUDdYemtZcXl1clJTLUJUVlpXUDFONi1BbGdnM1lURzJ0R0xMeWdTeHFWd0pJM0ZxWnZCQlhVVDh2UFBHV2lpLVBYbW5jVUdyc3BQaVZZaWdaVW9ha3IzWjVEY2o5c0RidjA4Szc2SzJPSlZlQVUxdjFjVzNPeFdzWWhjN0hpV1c5V191M0dfNEpBTzdaVEhmR2o2clEtRC1BdFNLaExZTVVnRGFLM3NwbzNHYnVUcTQwUFN0ZnZpR2lNUWJBRzYzR05JRlN2NndF?oc=5",
+   "source": "Smartkarma",
+   "source_url": "https://www.smartkarma.com",
+   "published": "2026-12-06T02:20:02Z",
+   "description": "",
+   "hub": "device",
+   "origin": "google",
+   "image": null,
+   "topics": [],
+   "companies": [
+    "Samsung",
+    "SK hynix"
+   ],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "general",
+   "region": "international"
+  },
+  {
+   "id": "8c7c4e83f18f",
+   "title": "REALITY CHECK | OpenAI, Anthropic Reveal AI Models Found Weaknesses in Internet Encryption",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUjZNTUhHTjJaMlpobDJpaDJpdnZ4RzZ6a2w1c1VrREEzX1hHN0E3VkVYdWpQVTRNbEJRTDF0eEFmcmFoSWt4ZHdOR2gwQWs0UGcwQTlaMW9CUHJOMFZJOWtaNE1xTmJiVF9LdmF5M01PeW5sSHZNZS1FTEpEU013WE9VRG0?oc=5",
+   "source": "BitKE",
+   "source_url": "https://bitcoinke.io",
+   "published": "2026-12-06T02:00:25Z",
+   "description": "",
+   "hub": "ai",
+   "origin": "google",
+   "image": null,
+   "topics": [
+    "ai-general"
+   ],
+   "companies": [],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "tech",
+   "region": "international"
+  },
+  {
+   "id": "9141b4003bac",
+   "title": "South Korea Chip Exports to Vietnam Hit $24.6B",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObklOcFBzWjVYbmpTRXBSZ09MMml2eTdBQUVWLWJneTFmci1IN09TWWE3bWhRbWpFbDlxRm1QOV9xNVZaaE1KRlZjYWlOcnptSnJJTjljNmE1ckpOQWMzc3BXTDRLdkxlOENoQkgyNlUtaEdJNktxeUNEakV3Tmlsb1d5N011VXVZdEZEeQ?oc=5",
+   "source": "Wisevoter",
+   "source_url": "https://wisevoter.com",
+   "published": "2026-12-06T01:54:00Z",
+   "description": "",
+   "hub": "device",
+   "origin": "google",
+   "image": null,
+   "topics": [],
+   "companies": [],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "general",
+   "region": "international"
+  },
+  {
+   "id": "c1062abb428f",
+   "title": "Samsung, SK Hynix and Micron split on the future of DRAM design",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UV21vM1V6X2VUMHUtNTA4ZnBFbVdId3YyOUFRUzNvTzVZUHBQS0ZFd2ZiZ2p6dUhqa08wcTNLSUloOGIyc01Gb1hVVkZPRW5DNlBzRTZpa0R3bXZuT0pPUks4T1dfc1VrbU1ucFdNM1BVN3FRRHc?oc=5",
+   "source": "Crypto Briefing",
+   "source_url": "https://cryptobriefing.com",
+   "published": "2026-12-06T01:41:13Z",
+   "description": "",
+   "hub": "device",
+   "origin": "google",
+   "image": null,
+   "topics": [
+    "dram"
+   ],
+   "companies": [
+    "Micron",
+    "SK hynix",
+    "Samsung"
+   ],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "also": [
+    {
+     "source": "www.tokenpost.com",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPd1d0cmNXOVM3My02RGFUeHBIbWI4eDNWTV8zZXE4VnFPdXNkT2Fva1RhUWE2VHY2ZDZlNnJ2TFluU2plUXY3aldJMG42dC1vdkZ3ZnV5MzN5MVU?oc=5"
+    }
+   ],
+   "section": "general",
+   "region": "international"
+  },
+  {
+   "id": "e697da636e87",
+   "title": "Goldman Sachs: Moore's Law Hits a Wall, Semiconductor Battleground Shifts to Packaging and Power Delivery After 2028",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VN3pKSmRDYXN2cHp1NEdQTkFUa05QOV9aNXpYcVZQSFc2X3VfbElNWVBxSTQwcGQzWDh0bXF3bC1TTFdVNEpnNU14a2lPTFc1Ulc1YTBZNmNXU0Rtc0FIYTkxanFPRXVZVk1vN2F5eEFwZmZvVVE?oc=5",
+   "source": "BigGo Finance",
+   "source_url": "https://finance.biggo.com",
+   "published": "2026-12-06T01:35:00Z",
+   "description": "",
+   "hub": "device",
+   "origin": "google",
+   "image": null,
+   "topics": [],
+   "companies": [],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "market",
+   "region": "international"
+  },
+  {
+   "id": "1e02b72895b4",
+   "title": "Vietnam emerges as key hub for Korea's semiconductor supply chain",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE13Y0NBOXpXS2tMdGRWaG5jUDlySVVHVV9BOHF5bTVPRDRDalBfU3Exa29qMVlZSjBSQ0RrMU9RbG9PMUZhN1FwWFQ3dTREcFFxd1Z5NnRfM2Vua3FOX2I3cDgyNmk5UVBhZDZ2dl91TFp2UnVIbkdrbVFB0gGOAUFVX3lxTFBMN0hMRE9wR3N0LTZ3V0ZCSWZ4ekxhN2dBTmlJMGRHbDQtTVlPWFdsMF9wNGpUVUFTY2Z4TUVTTkpxYTdhdnY3dGdUWUxNWTNFejVBWk1mX2ljSE92M0lQbkp1eVJGT2h0SWxsaXkySjc5SkZFRkJLWUFRdE9SeHpVUm5xcmNMb1d0cWNWNGc?oc=5",
+   "source": "Chosunbiz",
+   "source_url": "https://biz.chosun.com",
+   "published": "2026-12-06T01:22:00Z",
+   "description": "",
+   "hub": "device",
+   "origin": "google",
+   "image": null,
+   "topics": [],
+   "companies": [],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "market",
+   "region": "international"
+  },
+  {
+   "id": "bfa975d03616",
+   "title": "Nvidia Scrutiny Puts Lam Research Stock And Other AI Hardware Names In Focus",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOMUFjeUJ1Tkd3ODFlZXBna2ZoR1RJa241LTVPTU9nV1VHWnl0bDExamtqMUlIb3ZyNkxMUGxPOHlPcjA0a3lhN0xXMURkdEZseURXV0s3ck80VXBMWTFSVXZoZFNYaFY3YTh3a014NWNhUzdMbkRSUDB3UGp3TG1ScnBnTTl5OXIxZ3ZPWWx1WXVXeU1MLXJobUNxbUVJNkxZS2FqdUc4TEdTVl9tbEUzcURFQy1FMUxVVjEyYWdzWVEweUp2aV92VExKYU5RM2RiYTg0enN0NUxEampKYWxMenhjdFNTNjNaT1hoT2ZHeW9OVThST3FBLVM4RdIBgAJBVV95cUxOZ3VoaVJLNlFHNWE0ai1CaFVISFpQdDhVWU9YN2RDSXAzNXBwVHhtel8xTDhPbmxGLTMtN1dJWUtFXzBYUi1KblFIYXlCWE9kMWNQcW8wMTJmOWpGNG12bFBpZzRDbVRNYmdTS0pKa0dhZVpiaE9UMUd1bzJOREtRYlBORTM0MTVGYnNRa1hKX2huamNPS0QwR0RyVGdaM2ZLTDJDWHlUWkhXNklFUGRrSzFONEVTZHhSOUMzWlNQZXFKVlB2NjZfTklSQkRpdkY2S0tBRTdQOVdtTjF3ZVM2Y2FfTF81Y3RKVk52SVB6RG5fekpJZnlhNE02NjQ5MG9l?oc=5",
+   "source": "Simply Wall St",
+   "source_url": "https://simplywall.st",
+   "published": "2026-12-06T01:10:52Z",
+   "description": "",
+   "hub": "device",
+   "origin": "google",
+   "image": null,
+   "topics": [
+    "process"
+   ],
+   "companies": [
+    "Lam Research",
+    "Nvidia"
+   ],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "market",
+   "region": "international"
+  },
+  {
+   "id": "95d35b5fb80f",
+   "title": "NVIDIA Reportedly Halts All Server Shipments for Export Compliance Re-Checks",
+   "url": "https://www.techpowerup.com/355523/nvidia-reportedly-halts-all-server-shipments-for-export-compliance-re-checks",
+   "source": "TechPowerUp",
+   "source_url": null,
+   "published": "2026-12-06T00:55:59Z",
+   "description": "NVIDIA has reportedly told its server suppliers and manufacturing partners to halt all server shipments immediately. The report comes from Nikkei Asia , citing documents and emails, and apparently the instructions came late last month, shortly after Jensen Huang was reinstated as CEO. With that in effect, getting an NVIDIA server delivered has reportedly turned into a months-long wait. The goal for this pause is to comply with the latest U.S. export controls, and even the orders that were approved before the new rules must now go through NVIDIA's Global Trade Compliance (GTC) review again.…",
+   "hub": "device",
+   "origin": "feed",
+   "image": "https://www.techpowerup.com/img/GzGQocrToRHSbpmx.jpg",
+   "topics": [
+    "industry"
+   ],
+   "companies": [
+    "Nvidia"
+   ],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "market",
+   "region": "international"
+  },
+  {
+   "id": "053db83886a5",
+   "title": "Qualcomm's Firewheel AI coprocessor hits phone thermal limits in 86 seconds",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPY21BZVVsV0ZRX2wtVWhsWUJ1eXk2WW1KT2tYTFVyeV9Yd205RldHenBvVFQ5VFIwNEk0TUJDR1hOVjkzREZXTW9WcGRWV0VqcmtJNlpuZllUalF1bzNrSTBtVHRxT25mZ0xYYnZlNkZQc18zV2hRRkRlSFk3UEJBMUs2SUZCNXF2R25jd2hBWDlPZGhDM0R5ZlBpS1BkSFd1ZFNxeldNMA?oc=5",
+   "source": "news.lavx.hu",
+   "source_url": "https://news.lavx.hu",
+   "published": "2026-12-06T00:43:23Z",
+   "description": "",
+   "hub": "device",
+   "origin": "google",
+   "image": null,
+   "topics": [],
+   "companies": [],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "general",
+   "region": "international"
+  },
+  {
+   "id": "66629674c08a",
+   "title": "SK Hynix unit Solidigm dropped $45 billion New York chip plant",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhZ3JyYWJlMEFRQTMyTG56OWlCZmR2X1c5eTBfTjItTzhHeGF3YnlVUU1zREZLTXBWTHZoSUdVNVVkdVU4elZjVDI1R1BEdTZwNjMxellWdUZlcDkxRk1ZQjJCRVhuRFFpUTZSNHRMeldmbFRzZ3c?oc=5",
+   "source": "qz.com",
+   "source_url": "https://qz.com",
+   "published": "2026-12-06T00:42:56Z",
+   "description": "",
+   "hub": "device",
+   "origin": "google",
+   "image": null,
+   "topics": [
+    "nand",
+    "industry"
+   ],
+   "companies": [
+    "SK hynix",
+    "Solidigm"
+   ],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "market",
+   "region": "international"
+  },
+  {
+   "id": "dd437677c948",
+   "title": "South Korea's SK Hynix Leveraged ETFs Surge 64% in a Week, Cornering Semiconductor Rally Returns",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1Qml6dkgtazU5dFRlQzduRnc1alpXYlNNQnFLbXlRY3YwTjd3RnFidHNwelZZLTgzeDJFZ2ROR3JLVW93bzh2Q2UyWjdMUEpwUHNaTm9waDZBUloybnJlSUlUVllKUVpFNnk1RTloSEltZzBVemc?oc=5",
+   "source": "BigGo Finance",
+   "source_url": "https://finance.biggo.com",
+   "published": "2026-12-06T00:35:00Z",
+   "description": "",
+   "hub": "device",
+   "origin": "google",
+   "image": null,
+   "topics": [],
+   "companies": [
+    "SK hynix"
+   ],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "market",
+   "region": "international"
+  },
+  {
+   "id": "7536712fcac8",
+   "title": "Ubisoft Generative AI Push: How Optional Is ‘Optional'?",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWGFsOGFOdFFyOERLSldjU0FwckNVS21mUWwxSWw5TUU1dnlrSkNSY2VueDlNMm1USDJ1XzcwRmlrRUROLTFxeExUMHRzMUJZQjRRdUg1RTFoaDlNbGVtNUxReGgwSVhBTGhsd1A2SVd2NUFkNkdfTDBDZEpZdjhoaUJzbTU0QWp2emluak5nQ1U4S2JHQTJ0SFdpTmFfNVozaE1fY0Z4SjZYYW9yckYtNFF2LXBKU3lXX1Z3N0xyN29FRXV6?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "source_url": "https://www.newsbreak.com",
+   "published": "2026-12-06T00:05:27Z",
+   "description": "",
+   "hub": "ai",
+   "origin": "google",
+   "image": null,
+   "topics": [
+    "ai-general"
+   ],
+   "companies": [],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "general",
+   "region": "international"
+  },
+  {
+   "id": "b27b0f53de79",
+   "title": "Report: NAND Costs Are Pushing the Switch 2 Toward Game-Key Cards",
+   "url": "https://www.techpowerup.com/355520/report-nand-costs-are-pushing-the-switch-2-toward-game-key-cards",
+   "source": "TechPowerUp",
+   "source_url": null,
+   "published": "2026-12-05T23:08:19Z",
+   "description": "The ongoing global memory crisis seems to be affecting every aspect of gaming. A new report by Game File , citing industry sources, breaks down the economics of Nintendo's game cards and how NAND prices affect them. Apparently, a full 64 GB Switch 2 game card reportedly costs publishers between $17 and $20 per copy, while a Game-Key Card runs about $10. For context, a PlayStation or Xbox disc takes roughly $9 to make. These numbers come to light as Nintendo confirmed that Kirby and the World Beyond will ship physically only as an $80 Game-Key Card, which is $10 more than the digital version.…",
+   "hub": "device",
+   "origin": "feed",
+   "image": "https://www.techpowerup.com/img/UAlROJCNOUP1LVKb.jpg",
+   "topics": [
+    "nand"
+   ],
+   "companies": [],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "market",
+   "region": "international"
+  },
+  {
+   "id": "aa61c7e89cf6",
+   "title": "AI Memory Crunch Creates a Niche: China's CXMT Chases Micron in Mobile DRAM",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IV3RVRkdjYjVLNFVvSjNIWGFLY3RfTDhXT0lhNEdtMWgtRTUzbkFmYkwzd2t5b1BZdlMxZHJmdVRYTFptYnN1d0tZWkVrS0Q1dVluM1FXS0JiUUpwbGt5VURTa3lsNU1lbTM4NWR5VnozcC1Zc3c?oc=5",
+   "source": "BigGo Finance",
+   "source_url": "https://finance.biggo.com",
+   "published": "2026-12-05T22:25:00Z",
+   "description": "",
+   "hub": "device",
+   "origin": "google",
+   "image": null,
+   "topics": [
+    "dram"
+   ],
+   "companies": [
+    "Micron",
+    "CXMT"
+   ],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "general",
+   "region": "international"
+  },
+  {
+   "id": "0ea019f333af",
+   "title": "TSMC expects to manufacture 1nm chips earlier than first thought",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOFdwVGw2Y254b3hReVdhVTJzVnZVaFlmVFF4QVBsc1pEZXpFUFQxN3locWQ3Y2I0czIwU19FUGFPYW9VcXhxRkdnOHh5ZzhySDVKbVphbHFTajhTRENWTHVjekNCb3FJWjREdTI3SjQ0LTJjNy1WM0x0QnRGRWlSbWFTQVlXZw?oc=5",
+   "source": "PhoneArena",
+   "source_url": "https://www.phonearena.com",
+   "published": "2026-12-05T21:49:02Z",
+   "description": "",
+   "hub": "device",
+   "origin": "google",
+   "image": null,
+   "topics": [],
+   "companies": [
+    "TSMC"
+   ],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "market",
+   "region": "international"
+  },
+  {
+   "id": "1df33a98ebe8",
+   "title": "AI, national security, and the Nvidia effect",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSzRjNGdDVjJzdC00SFRqOGdVbnlQQzNKRHBDUmExZEhWcGJodEpkemJNOERTcXFON1pWOXpYcTlUMmNwS1VQUWlaYlprUzZ5eTY2dUh6c284Z1ZCOVZKcmFvNmxLWVVDMlc0aWF4OWc4djRVV3VGUmxuSC1kSnhpTFIzVm9WSUs0dmJ6Zk40VHRtZlZrODFyRUZB0gGaAUFVX3lxTFBLNGM0Z0NWMnN0LTRIVGo4Z1VueVBDM0pEcENSYTFkSFZwYmh0SmR6Yk04RFNxcU43WlY5elhxOVQyY3BLVVBRaVpiWmtTNnl5NjZ1SHpzbzhnVkI5VkpyYW82bEtZVUMyVzRpYXg5Zzh2NFVXdUZSbG5ILWRKeGlMUjNWb1ZJSzR2YnpmTjRUdG1mVms4MXJFRkE?oc=5",
+   "source": "The Sunday Guardian",
+   "source_url": "https://sundayguardianlive.com",
+   "published": "2026-12-05T21:16:20Z",
+   "description": "",
+   "hub": "ai",
+   "origin": "google",
+   "image": null,
+   "topics": [
+    "ai-general"
+   ],
+   "companies": [
+    "Nvidia"
+   ],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "general",
+   "region": "international"
+  },
+  {
+   "id": "5ffcbbd893c5",
+   "title": "Best Buy accused of taking 4TB Samsung SSD during laptop warranty repair",
+   "url": "https://www.tomshardware.com/pc-components/ssds/best-buy-accused-of-taking-4tb-samsung-ssd-during-laptop-warranty-repair-customer-files-police-report-over-missing-hardware",
+   "source": "Tom's Hardware",
+   "source_url": null,
+   "published": "2026-12-05T21:00:00Z",
+   "description": "The laptop owner claims the Best Buy repair center replaced their 4TB Samsung SSD with an OEM 1TB drive, when it was submitted for repairs.",
+   "hub": "device",
+   "origin": "feed",
+   "image": "https://cdn.mos.cms.futurecdn.net/eDpt9u4mS54mv5Nheygiw5-1920-80.jpg",
+   "topics": [
+    "nand"
+   ],
+   "companies": [
+    "Samsung"
+   ],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "general",
+   "region": "international"
+  },
+  {
+   "id": "4495a2faf0ce",
+   "title": "2x ETFs Holding Samsung Electronics and SK Hynix Flood Overseas Markets... Could Stock Volatility Rise Further?",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ZVWtaVkZwR1NSSFp5dkhLVWVsdTNaMklOZkRpVC0yclN4eE5JOE5qZWtHZTY0YTVqX3hEWkpXbi1uODFDV29nOUJEcmtTRHc?oc=5",
+   "source": "매일경제",
+   "source_url": "https://www.mk.co.kr",
+   "published": "2026-12-05T20:55:51Z",
+   "description": "",
+   "hub": "device",
+   "origin": "google",
+   "image": null,
+   "topics": [],
+   "companies": [
+    "Samsung",
+    "SK hynix"
+   ],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "market",
+   "region": "international"
+  },
+  {
+   "id": "d0d267e7178a",
+   "title": "Prada vs. Dior: A lesson on the use of generative AI in advertisement",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOU2ZTSGZ0OEhEMk9oaGRtZDlLa0FQMUJqNU9ZMFAtdlFmSEVVeTEtc0l3YzV4bXNpR0otLUpYLUZHRnNRMUhFZU9JQ0lVdkFhQjJLX2lnVFp4eVk4WGFQbmtnU1RmdThrYXNteUl0OE0yby1xcHhJLVNmU1g0TzhwMFk0dEkydEhsQ244ZGtMd0tmS2w5SmhDVGVwaw?oc=5",
+   "source": "The Berkeley Beacon",
+   "source_url": "https://berkeleybeacon.com",
+   "published": "2026-12-05T20:52:38Z",
+   "description": "",
+   "hub": "ai",
+   "origin": "google",
+   "image": null,
+   "topics": [
+    "ai-general"
+   ],
+   "companies": [],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "general",
+   "region": "international"
+  },
   {
    "id": "d6fb408390af",
    "title": "What to Look for When Hiring an Artificial Intelligence Development Company",
@@ -83,7 +962,7 @@
   {
    "id": "8ec57672b7df",
    "title": "SK Hynix (KOSE:A000660) Stock Looks Reasonable As Its 10x Run Continues",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWVlDUmhXdzRRakVKaXEtNDk3QkZxVWlSNXFyUERQSHNxaHZlMDE0X01YQkRwTjJWUjMzRVAwajI1YjlvSlRIR2VNRmtjRGdWQzMwZG5zZVk5VTVTRVJ4TEZZeVdOaGlobC00bUEwYUtncVVua0RNZExQbEVJYjVKWXFLM3lycnlzcmtjejk0Vlh2N0JEZ2JzdW9aUFpKVjZ0NDZqR3hQVnRQZGdMNVBDT2JCZHhvblU2c3pZc0dkVEo5SWlTakFCajBOQXpoQVR6VkRqY3NFdUfSAd4BQVVfeXFMTlU4eDhybEN0cE9kTUp6dlA4aGtrRUZYOVJCNWVUSUQ5bXRRekNiTjhnM09kRTRHWUJBNEpfak0xMzY2UGdCbU5YcWc4d29CZ19hWjBYUlJSR3dReDZodHRiZjhiRm9JRXZjUG5IUmVzQUJiTk5ha01IVURxLXBya1pMUTBlYmVFS1ZsQXQ1cHJEa3p5b19UQ3ZVZnE5WE9CTFJrZUp0V3NMRG1Va2VwRGxnb0NtbmZkOF9GZGRIVlpfNUgxMllDWWxVMkR4ak9TdmtHa3I0eE90am5pQ3pn?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVTh4OHJsQ3RwT2RNSnp2UDhoa2tFRlg5UkI1ZVRJRDltdFF6Q2JOOGczT2RFNEdZQkE0Sl9qTTEzNjZQZ0JtTlhxZzh3b0JnX2FaMFhSUlJHd1F4Nmh0dGJmOGJGb0lFdmNQbkhSZXNBQmJOTmFrTUhVRHEtcHJrWkxRMGViZUVLVmxBdDVwckRrenlvX1RDdlVmcTlYT0JMUmtlSnRXc0xEbVVrZXBEbGdvQ21uZmQ4X0ZkZEhWWl81SDEyWUNZbFUyRHhqT1N2a0drcjR4T3RqbmlDemfSAd4BQVVfeXFMTlU4eDhybEN0cE9kTUp6dlA4aGtrRUZYOVJCNWVUSUQ5bXRRekNiTjhnM09kRTRHWUJBNEpfak0xMzY2UGdCbU5YcWc4d29CZ19hWjBYUlJSR3dReDZodHRiZjhiRm9JRXZjUG5IUmVzQUJiTk5ha01IVURxLXBya1pMUTBlYmVFS1ZsQXQ1cHJEa3p5b19UQ3ZVZnE5WE9CTFJrZUp0V3NMRG1Va2VwRGxnb0NtbmZkOF9GZGRIVlpfNUgxMllDWWxVMkR4ak9TdmtHa3I0eE90am5pQ3pn?oc=5",
    "source": "Simply Wall St",
    "source_url": "https://simplywall.st",
    "published": "2026-12-05T19:10:17Z",
@@ -136,6 +1015,25 @@
    "first_seen": "2026-12-05T20:48:54Z",
    "section": "tech",
    "region": "india"
+  },
+  {
+   "id": "ea39bdb64e0d",
+   "title": "DRAM ETF Heads For Longest Weekly Losing Streak Since Inception, Roundhill CEO Says ‘Investor Sentiment Has Turned’",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOY0RfazdLU3NUMW9rd1NUSXJDbm1HaUVOa2NSSHRtdXktUXItRTlLLWhSblVScWhPd0tnZWlqcE93eHd6YWE1NWVjb0t0UGVlbnZQSnFPS1JWYWUxcndQU3JydTZlT05QTlRoUmdQVndXUVBia1ljczZCREVreEp3d1pva3VsWDBpQjUxQ3BrQ3p0UWJzNmNJRkJ0bklidXJocDAzajhjUU5xaUJ3WDF3Qy1pbE9rLVRNZk5ZUktWVFlnQjBkYzJDZnZvY1NwODdNTGhpSDRHS1RBTU5l?oc=5",
+   "source": "Stocktwits",
+   "source_url": "https://stocktwits.com",
+   "published": "2026-12-05T18:15:15Z",
+   "description": "",
+   "hub": "device",
+   "origin": "google",
+   "image": null,
+   "topics": [
+    "dram"
+   ],
+   "companies": [],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "market",
+   "region": "international"
   },
   {
    "id": "83863f60254b",
@@ -233,6 +1131,23 @@
    "region": "india"
   },
   {
+   "id": "714125adca25",
+   "title": "A chip off the old block? Trump shields Huang as Congress probes sexcapades and security",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNYndVMHMtaGN4dWlJZmRTYjgzUHB1T3RrUlk2SkhPMmRlckdDWnctam9FRHN4ODlocTRfYkw1Smg2Tk04ZUVGUWxkZ0NETHFzQjFlb3doM1VVU0E3REtwUk5qSVVremhEaE9xeGFhTTR4bW8wR2FyLXUydWVCRDBzNHFUQmQtSWFZMjIyTGQ3TDJUQWVyWlU5N2FxVFBhcTR3RE1mczNoN213LVV3aC1lb2ZIeFVENTVTTnV4RW5Ydzc2R20wZ09fVnBaLU9yZmwtLTVtMmcyZklkaFRqVWZwSzdHdTlUUE5SNjNxRjEzMNIB9AFBVV95cUxON1FSbm4zSjd1VjJJRVlWUnNLSkxQUE9WRTJxS0lRVnhESWtjVVhMRXVBYk5ZOGtUUW9fbllFTTZXanFRamNtM0ZMUE5GUnNmT0tuSUFzcmw2TjZhRHlzRkhDUU82TUhGOGFhVEJnd05HcHF4d0pPaFhrVWZ2T2J2VVNOdjhWOWlYNlpEYm56ck1hNmNqLVp2NTVUSzlBcGJvcWdBOU1EZzJDaHRUcFFwUUVPeWc5OS1zaG5aVTRjblUyR1dNTVVZa01QX1g3bHRSMFZkaVRnZHhRVkpKUGlmd1JZNjFoM3RqemlVMHJ4OUhhOVNs?oc=5",
+   "source": "The Times of India",
+   "source_url": "https://timesofindia.indiatimes.com",
+   "published": "2026-12-05T16:04:00Z",
+   "description": "",
+   "hub": "device",
+   "origin": "google",
+   "image": null,
+   "topics": [],
+   "companies": [],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "general",
+   "region": "international"
+  },
+  {
    "id": "2d6b09d14852",
    "title": "Is maths the canary in the AI coal mine?",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wQ1BQSWtDM3R5X3YtZnJhc3dYZUpVRWNqV2hRRXhoelBZMUxvSndkbXp4RnI2MEtLbEFaQU0tZnFyUDdRTThXbWJLbEU4RDZIUXVpQnNZZ2dfaFdndkc4VE0tT1JHcWtITV92WWlXMFlIQ1FSMFE?oc=5",
@@ -284,7 +1199,32 @@
    "topics": [],
    "companies": [],
    "first_seen": "2026-12-05T20:48:54Z",
+   "also": [
+    {
+     "source": "Kalkine Media",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVTFObEdDeTdNWmE2RlMzdmRzNjFfcjdlWlJuZVBZZWw0MTRLdmw1d09jRVZwRDNyT3NiemNPU2FQRUVKSGFPbkRMVm5FS2JaZDkxZGZ6QVVVdDZvMUNCTnVoYy1OWG5taGlrN0ZFX2o0eFdRZkVBelVqQWRuY1VETERSczVFT1R0VENwelFhZHRwQ2dMSVg1TTlOazJ6cXdpODMwaVNXU05VejR2MWVXLU85THNhQ0ZZbE4yZ3c1eGVCVlBGYWVlaDB6amhDUmdVRkRlZVMxYUVMeGpRTzFvWS1XQmlrb2M4VDJZ?oc=5"
+    }
+   ],
    "section": "general",
+   "region": "international"
+  },
+  {
+   "id": "66c273e4dfd8",
+   "title": "Micron Shares Fall 30% From June High: Is the AI Memory Supercycle Over?",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT0xUdTNPV2dOZlBpZmFWNFoyOWh5VVZMbVJJamJrbzB3cnZjZFpfZlN1MHhtS0habDBnMXJPaHVlR2Fyc0VsQjlZYjI2eFA5dy1MQ2xtRGtDSlVsX3NyOWI1dFpkdG1GR3pDUlEzbFhuaWR5TXI2UmpLSlN1V3FTVncxb3gyNDIzdkZwUGEzYS1oY1BXOVA4LXhMSmxvcXp3NndzTHZXQy13WnI1STduQnBfcGcya3M0?oc=5",
+   "source": "TradingKey",
+   "source_url": "https://www.tradingkey.com",
+   "published": "2026-12-05T13:53:25Z",
+   "description": "",
+   "hub": "device",
+   "origin": "google",
+   "image": null,
+   "topics": [],
+   "companies": [
+    "Micron"
+   ],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "market",
    "region": "international"
   },
   {
@@ -348,9 +1288,9 @@
   {
    "id": "6ae38254df99",
    "title": "[Special Feature on AI Technology] OXMV Hallucination & Error Taxonomy",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA3b0xZa2JkdDdhTTctcmdWMmJmYmJBSUt1UzdhQngzVkQ5QmVCakNTOHB6VmllcEhyaDlzZDZwQkJUbnFrRWQtYWc3VVB1ZjZ0aVkxNlpzNU12VXhWWHlOczk5T25VVDdDb2VPdkltQQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GbFpOVWQ5REtlMEI1WkczdS1fRk9EeHZoelpWWmdqbEpSSEpncVNZdVlDU05lWkc3R3FMeWpuQ3E0clpqSjBBa0NuanJGUEVmaHc2OFQ2Yk9lWmszWVpQZWkzWGZpSlNoQk5BOGNCY0g?oc=5",
    "source": "Korea IT Times",
-   "source_url": "http://www.koreaittimes.com",
+   "source_url": "https://www.koreaittimes.com",
    "published": "2026-12-05T13:00:14Z",
    "description": "",
    "hub": "ai",
@@ -445,10 +1385,10 @@
   },
   {
    "id": "49a0c96cf099",
-   "title": "Power equipment, data centres and semiconductor firms among India's top AI beneficiaries: Top expert",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOc1E2UUNFcXlLNWtsN1ZoUVFnNzJ1VEJfYU8tUVlwcUNHbktPS19HSnNpQnlkaUljbnlFWFhYZm8wTEdVMHhjd1BYYno5UGc5LXNzRkk0cDk2SF9Qbl9TOUZ0TmZfLXFqdlhqRlA5S1EtTzgzckhUNmczc3VlS2VtQ3VyLTE5QXdwcWxoY0lFblJ4dm1kOFk3RlVnVG1iMVc0QWJ4SjNaQ3VGN0g4Mkl1eFRPRVFhdlVDNWdYTV9EN2RvYUxkTkpLUmU0LUloZlhHNUtWaUpJWGo2ekp4eWfSAeMBQVVfeXFMT3hpQWFqN29KRWhfZzhTa0JVUm12VW15V0F1NVhyRnViYzl1RTlmVmg0clBLUzdoOHJXVjAtRWtrQlVLU2tzNkYzNURyV1EyVXc3WjdmUTZSYlZuc1NwU2ZncXpHVTh2Rm1uV29va1VrdlZpR09kZFFwRXlyaklORFJnUXZKWEFDV0MwUzRiMFFqMTREbWlZaXNpWGF4T05rTmZmRHZlZ1VnRVdYUVd6VWhGR0MzRm15aGV0bDZwQmFwdmJZdmEybXhjdG0tWWxxM3E5dW9WNEhyS2dneEwxMnpLZ0E?oc=5",
-   "source": "BizzBuzz",
-   "source_url": "https://www.bizzbuzz.news",
+   "title": "Power equipment, data centres and semiconductor firms among India’s top AI beneficiaries: Top expert",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSTctTFo0VHRsVlNHanZJb0l2ckRPUDJZbTZOSi01TEVXcUMzOG5UM2RmWUlrNlhxN1luVkxENkxUVm9iY3NqMXhYeWdZTTh6UFlpNHFnY1dSdnM1Mjg0Z1pqM2lIMjU3VGJwd2pKWFZ3RzNGYXg5aUFabDFDb3p5b2R1RkdwNDg4MVVCODUyWlZFMmIzT1lIeFJmVDVJaDFndjRHekhsem9ydVFtcXdXa3J2ZTFYT3M5R2xrUHdyZXRsdEEtUGcwZ1N4XzlxRFZ2bkHSAdIBQVVfeXFMTUk3LUxaNFR0bFZTR2p2SW9JdnJET1AyWW02TkotNUxFV3FDMzhuVDNkZllJazZYcTdZblZMRDZMVFZvYmNzajF4WHlnWU04elBZaTRxZ2NXUnZzNTI4NGdaajNpSDI1N1RicHdqSlhWd0czRmF4OWlBWmwxQ296eW9kdUZHcDQ4ODFVQjg1MlpWRTJiM09ZSHhSZlQ1SWgxZ3Y0R3pIbHpvcnVRbXF3V2tydmUxWE9zOUdsa1B3cmV0bHRBLVBnMGdTeF85cURWdm5B?oc=5",
+   "source": "Social News XYZ",
+   "source_url": "https://www.socialnews.xyz",
    "published": "2026-12-05T12:08:13Z",
    "description": "",
    "hub": "device",
@@ -706,6 +1646,12 @@
    ],
    "companies": [],
    "first_seen": "2026-12-05T20:48:54Z",
+   "also": [
+    {
+     "source": "Business Outreach Magazine",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNUdYbXNjNm9HWThfRzUwLUNIdEJYT2tiZWMwdmp6ZXBOUmdJWjktSVkyNFYybG1Hd0pNRTNFcnp1SGd1dzhHV2duRHVHdXduaFJ6cE9GelJfOEhJS3pJYW9wdDlGQWExdjdRUkVwSTRzOG9hbVprMTh3U3JKSUNPX1hMaGRkSm8?oc=5"
+    }
+   ],
    "section": "market",
    "region": "international"
   },
@@ -762,6 +1708,25 @@
    ],
    "companies": [],
    "first_seen": "2026-12-05T20:48:54Z",
+   "section": "market",
+   "region": "international"
+  },
+  {
+   "id": "b5efe28dd78c",
+   "title": "AI will cause human extinction ‘in the next few years’ without regulation, warns Anthropic investor",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVUpSenl4LWtNbHluaFlidGFsdjI5TmkwSHRYM3J4bHl1cnRfenVZRlVCYlpaYnRqR0xNMExPSTdLRHBJR2NaclZZbXVaczFkdlV6WG5NcHpnUGUtdUotWmR6NnpoMXVGZWNOWmlqd0hjNTI0YzlGNGFTOTFsQ0hDNWs0WnlwUHZVTHVTMUR5MzNaZ05uRkNjcjZfcmpMMF9vX2VOVHA4amtlVVBPR2JxQkJDOUlPN1k?oc=5",
+   "source": "Newswav",
+   "source_url": "https://newswav.com",
+   "published": "2026-12-05T09:56:35Z",
+   "description": "",
+   "hub": "ai",
+   "origin": "google",
+   "image": null,
+   "topics": [
+    "ai-general"
+   ],
+   "companies": [],
+   "first_seen": "2026-12-06T07:53:36Z",
    "section": "market",
    "region": "international"
   },
@@ -825,6 +1790,26 @@
    "region": "international"
   },
   {
+   "id": "c95145a4ee9b",
+   "title": "Binance launches $10 million program to help crypto prepare for AI-driven encryption threats",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNLTdwcDJiNUNpYTk4VTMyLURob2pDS1BhT0RlUkFiRENvNFNpQU5mN2RXQTUtbk9vN2x1YVJWZ1dqTEd5NkhPUW9LUzNCMVpfanZJQlNjd3FlbmhOMGhVc2F2dmhuUDVlVUdWd3pIRndDNkFRR2FEeTJ4WEdHT1FJOW9DV09MWUVhYzFGQ1hVbGZ5Qy1XVXo2RVBFbnZYOTFMMm44T3hFOHBTdWhJeEZPTWpOcUxmc2o4Q3FIS1RWdWdYaTE4WUNfUA?oc=5",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com",
+   "published": "2026-12-05T09:35:43Z",
+   "description": "",
+   "hub": "ai",
+   "origin": "google",
+   "image": null,
+   "topics": [
+    "ai-for-devices",
+    "ai-general"
+   ],
+   "companies": [],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "market",
+   "region": "international"
+  },
+  {
    "id": "891397007977",
    "title": "Taiwan DRAM makers expand global market share | Taiwan News | Dec. 5, 2026 17:22",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA4eTRXNk1RU3dCdi11Zmp3MkxIbUFoWGdWQ0ZjUl8tUm5BcnpTaHZId2dXeGQzcnBnM0xUTXBUMHZpVW03YjRmT2hWMDdHN1RsNjlMN28xaVA?oc=5",
@@ -842,7 +1827,8 @@
    "companies": [],
    "first_seen": "2026-12-05T20:48:54Z",
    "section": "market",
-   "region": "international"
+   "region": "international",
+   "also": []
   },
   {
    "id": "036b7a0bcc17",
@@ -887,6 +1873,25 @@
    "region": "international"
   },
   {
+   "id": "abe9b6abb47b",
+   "title": "OpenAI Claims AI Model Disproved Four Dimensional Poincare Conjecture",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE95SG9KdmdqQXZ6NS1SRlE3WlVPaUdPZ2NDQ3ZxTDdkNjJJbVdULWJJRmlTdG9vMHlpN1hsNjVzVUNLek9lVTZvaHRKN3l0bkNudDd5SHd0eG54WE9mNHkyeEJaRHhzZzdMSEhkWG1qTWVFRnR2eUZ0eQ?oc=5",
+   "source": "Demokratis.co.id",
+   "source_url": "https://demokratis.co.id",
+   "published": "2026-12-05T08:49:36Z",
+   "description": "",
+   "hub": "ai",
+   "origin": "google",
+   "image": null,
+   "topics": [
+    "ai-general"
+   ],
+   "companies": [],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "general",
+   "region": "international"
+  },
+  {
    "id": "0a71b4517904",
    "title": "Taiyo Holdings Successfully Forms 500nm Linewidth Wiring in Semiconductor Package Material",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ydTVpVGxoMlFUYlhvLXV5Q1hSd2JvNzd1R0NXVDB2b0hLc2toWjg2bnJ6OE5oSVV2ZkJEcVNiOUwwTEVPcUFXNUhmQTE5aTB2NVB2QWpmOThMdFVQUEk0dXRmbXFDQkFKUjBIcGNYd2Y0Z3Z0Y3c?oc=5",
@@ -922,6 +1927,25 @@
    "companies": [],
    "first_seen": "2026-12-05T20:48:54Z",
    "section": "market",
+   "region": "international"
+  },
+  {
+   "id": "c5bdff69b9dd",
+   "title": "Can AI crack the internet? What Anthropic’s cryptography findings mean for online security",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNanl3RlpWM2Q4eXRvSUd4dXE5X1VfYkpIWTl6bEdiTFBOMWdSOTNFaVVxQ0NzbmRRbDdlYjFYcF96MmpraGprVEpvQUFtRHpsVHVfRzJBWGxqTzlSN0pDV2pReWJCSHZhNE56dTNkamZFTTNkUkgydE9fRkVZaFVUQ2VsMzZTUGZRUVZqdDdsMDhIU19zMExIWEx3a3JZYTFWZlJjSWtyaVQ4OEJyV2ZvOF9QX1I1cHZFalFjSTF5NkR6b1RxNGI1dQ?oc=5",
+   "source": "IOL",
+   "source_url": "https://iol.co.za",
+   "published": "2026-12-05T08:00:00Z",
+   "description": "",
+   "hub": "ai",
+   "origin": "google",
+   "image": null,
+   "topics": [
+    "ai-general"
+   ],
+   "companies": [],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "general",
    "region": "international"
   },
   {
@@ -961,7 +1985,7 @@
   {
    "id": "30931f05d379",
    "title": "SK Hynix Walked Off a $45 Billion New York Chip Campus. U.S. Memory Did Not Die With It.",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTFBHWW9EWG4zRlM3cWFpSGZsLU1BRW00blVjb2xnN2x3VzFsTDVaQ21EQTN2MHhJUzNmdkpRdkN3dHk3YnMyQjFaYlpuUkRDNlBub0lrVDZ1MWVWOW5yVS1pOEZ3Nk5xcFNNS1JQWHYzV1VMZzlxeTJfNm40OWVmWkpDQVRSUU5neWROdGxrUEVBMkppQjUzOUIxSTJtQ1Aw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUEt3ek92VnlTWklUWW1wTTZTMDFGczBydVBTZ3V0TEhla21yWjJKYldTd3lMeWdlejcxMk80bUY5UU1iakl1clg4Um1Sc3RPNGdGb0NWd2JhWklVTDlLbkRmeHBETEk2UUFwakVLU3dFTHBxZFRBMHExZmswZHRQeFRqM21kajhOT3ZiQUVXRQ?oc=5",
    "source": "Money Morning",
    "source_url": "https://moneymorning.com",
    "published": "2026-12-05T07:16:25Z",
@@ -1070,6 +2094,42 @@
    "region": "international"
   },
   {
+   "id": "f41ce1af19f6",
+   "title": "AI Infrastructure Creates New Manufacturing Opportunities Worldwide: India, USA and Singapore Lead the Growth",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcnRyeFh2WUZHQWs3dmNXNVp5RUNhQU5yQUlReE5WRXlZTTZWbHN1bTVkRGxqLW9uVUlhXzNJQWRPSWpwelUwYVlhTkhCMThDbktaT2JjV2ZZQXZNb0ZNejFodTVPS1NlUnZjdGt1LTJPc3pEM01OOWV4ZGpRX0d2eEZoQmZJYm43ajNzNnRvSDViakVoN2ZTcFViQ29VOFIxUzhYQkZ3XzI5eWVlaW80c0ZGTGJjcVQ5SzcyQUxtT1JZcmZPSkdLRlFma3dwVTNrNmkzVV9aVzZRcWRJX2ZLUnVoRlVnZVk?oc=5",
+   "source": "Business News This Week",
+   "source_url": "https://businessnewsthisweek.com",
+   "published": "2026-12-05T05:44:51Z",
+   "description": "",
+   "hub": "ai",
+   "origin": "google",
+   "image": null,
+   "topics": [
+    "ai-general"
+   ],
+   "companies": [],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "general",
+   "region": "india"
+  },
+  {
+   "id": "6b842d7c1256",
+   "title": "IIT placements 2026-27: AI, robotics and chip roles gain ground as hiring shifts",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPNmRHdjBKTzczUnJwYmNHOUhHaXVDaFBVQktnNU5NekZQOEEtVzVCblBiM0lqMXdJa3hxQ1lUbkR3T2c2TVhZVnZrb3B0SkZaeDhQb0QxLVA2Y0o0eEE5Y1FxYU9hTEJGdVFiYW9xeU1jT016TkZmdFJRQWZVV1F6N3hxOVprQUpVTjBRQ2dXNmdjenZZYVItbHNmc1F3eXFYUGxlSzdrSks3ajdrZk10YWJkbHdIZ1BXTnQ4RW1iSDFwaHJkR2dYR2lnbXNoTHh3M2lKZnpGMTJ5Y2NxMzdYWEZ6aTN4Yi1CU29KeDBVR0ZCWHhfX1FLSWozcHlkVG15ek1WR0tn0gGMAkFVX3lxTE5RZ1NuZi1GQXRTeTZxT1czUlRLSVZGcFRxSngtZGd1ekVWWklOcHBqMUtLQ19YUWZyUUN0eFdxSDMwQVVSb2h0ZmM1SFZwcDFtSnVlM1p0SWY2Qld1T19Xa3puNDA2QjdIVnZudVo3VWY0WmVOeHZTSzlSZDNlUl9oejM0eVhvdmZFNjlRaG9ET285LWVrNVRSd0lGck9OQ3JDOHdEYktvZEJjRVJ3QUhPYVpBaUNjYjB6NkptbEpzdFJ5UnEzZFo2S2VwMTBidjhXdlJZNzZKcWhIUzhIMEtKa1VTZXNZeVExeC15dFBGWXl4Q1VDQ2V4Qml1Y2J2cXNkeEJNOHhpQ3lpLXY?oc=5",
+   "source": "The Indian Express",
+   "source_url": "https://indianexpress.com",
+   "published": "2026-12-05T05:38:00Z",
+   "description": "",
+   "hub": "device",
+   "origin": "google",
+   "image": null,
+   "topics": [],
+   "companies": [],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "market",
+   "region": "india"
+  },
+  {
    "id": "65606a020979",
    "title": "US and eight tech giants push to shield the internet from AI math breakthroughs",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbWNCOEFwOVZfQUQ0NlpyWl9rbjRlQ0pGUjZHU01ra09JLVpac05MSkphekhKQmloREVMcmw4b0pFQndzYUNlNEZkYllvaDh2NkFsdkRKa0lHdDl2TTB5SXpzZkxXVVk0WVlKaUdvZzFCempjLTVEdmVubzBmelpsV3F4WlQ3V2lhejV3b2xabXhvY3NTeEZnUHpaamQweVN6bXdNdGRTZTJlZndIQmhPbGNZM0dkUQ?oc=5",
@@ -1091,9 +2151,9 @@
   {
    "id": "6a265a5acb74",
    "title": "SK hynix Inc. (SKHY) Stock Forecasts",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQa3J5ZlVzYzZkelYtdWwxQV9Wd2tTOU1wQ0otSWU1VXVuTTYwbDliX245XzVnY3hGMUFMVGViUWxNVEdPSktTWnF0cG1tN2RyRHRNOXprbHFSTGhqSDBqSnZiYy1OZmNZMU9vaEtmSkxINWtUdXcxN013NkdrcXZQYzdDUVZxakI0c2VmV05n?oc=5",
-   "source": "Yahoo Finance",
-   "source_url": "https://finance.yahoo.com",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNTZRVXZ4c3FaczlDaEs3NFBmQzJST0FYS2NoNGZacHJWMW9fTG5OZXhMNDVvQzVkQ0xZQ210U3d1d0R6UEFjdno5cGlxZkwyNGJRd19Mcmt6czBLWFpYVHRWSUROd3pzMVFINFRlMVRnczBIRkswc3paQVVINVNVMDF3dlBRS2tKV2s4c2xkQlA?oc=5",
+   "source": "Yahoo! Finance Canada",
+   "source_url": "https://ca.finance.yahoo.com",
    "published": "2026-12-05T04:49:14Z",
    "description": "",
    "hub": "device",
@@ -1224,6 +2284,25 @@
    "region": "international"
   },
   {
+   "id": "25262c6413b9",
+   "title": "Data connection creates economic momentum in the AI era",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQTliZ3Q4MXVYNFd2cG9HSHZEN3JUZ25BRDZEcmhZb3FnNzhuTTVjV01reUJDU1N5TF9EYTFJTHREREZZU29yYXBGMDFRa3FSU0I1YmxoMmswUm9EZ2V4U0FQbExhMUdvUkdRMjNFSXpZbVAzX0k0YjVsUTFhYXV6RWFMWUFrWXNiTXVhWkUzVHlpMGQ3U1hpUjNJT2RKbzNYakRJ?oc=5",
+   "source": "Laodong.vn",
+   "source_url": "https://news.laodong.vn",
+   "published": "2026-12-05T03:00:00Z",
+   "description": "",
+   "hub": "ai",
+   "origin": "google",
+   "image": null,
+   "topics": [
+    "ai-general"
+   ],
+   "companies": [],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "general",
+   "region": "international"
+  },
+  {
    "id": "a803d1c46342",
    "title": "The AI ​​craze is driving RAM prices skyrocketing, but who's paying the price?",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdVdPVklCNWRDUHJWall0ZS1BUlZkMjJtUldpaHdqZnBtU3Rma0Z4a1MxYi1seUVYRUtWR0FZZWFPR09mVXRlbm8xZWZiTU1NSHZwSTNvbERPeDA4SXZucDR4RjM0LTZWZWExc01LaExYcFZ5ZWVPcFc2bWZoZXF3VE5kUmJ0YWM?oc=5",
@@ -1243,7 +2322,7 @@
   {
    "id": "ddce60eb82bf",
    "title": "Nvidia misses SEC deadline for quarterly report as it probes Jensen Huang's affairs",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOS1F6NXlqMWpfRFZ5SkZUNlFUUHUzVzdqSU1uZm53MWpmUG9JOW5ZV05VaEhMMnFWSW1jQmRDT1ptakZnZDRkbHFwTDNITnU2eDlxOFFGRFRaRnJJWkZpQ3RMQUp4alFaaWVtV2tiYWVsSmNscjJXX19DSnVjeWk3aVE0VldnNk9Eb29MWExEX29fME9aYmtTSjVOQzR3ODZZWV90VHhfMXR2UEhuYmxUbHRicUxtTjZiel9tcVcydXcwUVVtd0p2cDVhcVZfVGtJZmlCbEZRczlxRFlEanZpRlJuY0pJcy05cnMzYXlBMTk1TTDSAfgBQVVfeXFMUEEwVkpBR3BmX2FoWHpjX1dxXzlEQm1zNVNUbHJWa2RiMDlaYzV2MUljMFJsUUxXT1psVmR5REgyS2lVNkp4SWM5YWtEbU5RdG5pMWpldVFseGdjVUxoQzZzN2RtLWp0RUxfMEJ2WkRwOTJfYnVPLVQ0dFpYTHZ1ODhWTlcyRHU4VXBXRm0wNkN1R3hVa2xWdWhTZEtzb1htNFFhLTVVRDRLVlB2ekp0bzFLTmJvN3gyd1RtMVRQSnZFeENOX1ZaSTQwVnlzbE1Cc2E5eVpRcmlwTlY5RFNheXc0VHk5LTE2OG5NRnF0V0kyM0g4WTFCZ3A?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPN0dQWTB4NUsxRng4bTNwakxlVkg0RVlPbHRrVEg5NkdSTTl6TUNMeURRdHFZbTl4UW5PZE5TSS1Rc2JnSTVlZVIxd2x6YklPT1V1bHYtWEFVVEVwNXBGa00xWmhRTkJRVHFCMmtVU1dQTUp2ODUtT3BFOHFEbHo2V1VIYkFBVkFzMGlHeDVES2Y1TWJXOFBUZnJQeEpNY0Z5b2NpemVZSFpvdG5xYU5yYWo0a0IwQV9UaEpDWXBqOGxKVkUtUDFCQ0RSV3FmVjBySGZUalFYakhSWUlUdGZJMWNBMUxqU2l6XzZLbThHRjhoSzjSAfgBQVVfeXFMUEEwVkpBR3BmX2FoWHpjX1dxXzlEQm1zNVNUbHJWa2RiMDlaYzV2MUljMFJsUUxXT1psVmR5REgyS2lVNkp4SWM5YWtEbU5RdG5pMWpldVFseGdjVUxoQzZzN2RtLWp0RUxfMEJ2WkRwOTJfYnVPLVQ0dFpYTHZ1ODhWTlcyRHU4VXBXRm0wNkN1R3hVa2xWdWhTZEtzb1htNFFhLTVVRDRLVlB2ekp0bzFLTmJvN3gyd1RtMVRQSnZFeENOX1ZaSTQwVnlzbE1Cc2E5eVpRcmlwTlY5RFNheXc0VHk5LTE2OG5NRnF0V0kyM0g4WTFCZ3A?oc=5",
    "source": "electronics.economictimes.indiatimes.com",
    "source_url": "https://electronics.economictimes.indiatimes.com",
    "published": "2026-12-05T02:35:44Z",
@@ -1254,27 +2333,6 @@
    "topics": [],
    "companies": [
     "Nvidia"
-   ],
-   "first_seen": "2026-12-05T08:08:10Z",
-   "section": "market",
-   "region": "international"
-  },
-  {
-   "id": "fbab21a17ddb",
-   "title": "TSMC says it has not increased investment in Arizona factory",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaWZaWndQbDNHem5HaGxkUzMwd2FVcnNwcldiY0ZkM2hLVjBTVy1mS09wcEdfczFRVFdTMGtWMV9ocE1UQWlpUkNuQzVLdGNDV2p3UkE3V3U3UTRXVTU1OGxUbEM4dWRWUlFaM1hIVVRQVjkzNWRnQkhMY2JoVU9YU2xNTzBzQ3lTLXkwYWFPTkRja3V1b2d3QUdJWjhrM1FWNWdneVFjWnBNTVhaZE5Lay13?oc=5",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com",
-   "published": "2026-12-05T02:18:27Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "industry"
-   ],
-   "companies": [
-    "TSMC"
    ],
    "first_seen": "2026-12-05T08:08:10Z",
    "section": "market",
@@ -1296,6 +2354,48 @@
    ],
    "companies": [],
    "first_seen": "2026-12-05T20:48:54Z",
+   "section": "market",
+   "region": "international"
+  },
+  {
+   "id": "b4acf85a7c5d",
+   "title": "SK Hynix drops $45 billion New York chip plant over China export curbs",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sdS1pWnRKZ1hEZm5lTVNBRVNfbWp2TmlXMDZWWjZ0Ml94Q1E0R2JuOUs0R1c4Tms0eEl4bk82MTAxY0tjbTF3NHRTRlZRYzZBVVNJbXZOQ0dtUzUyZUh0OVRGZjNZSGNmOF82M1NvQklvNWExQ0hCMlMyMA?oc=5",
+   "source": "Cryptopolitan",
+   "source_url": "https://www.cryptopolitan.com",
+   "published": "2026-12-05T02:03:32Z",
+   "description": "",
+   "hub": "device",
+   "origin": "google",
+   "image": null,
+   "topics": [
+    "industry"
+   ],
+   "companies": [
+    "SK hynix"
+   ],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "market",
+   "region": "international"
+  },
+  {
+   "id": "fbab21a17ddb",
+   "title": "TSMC says it has not increased investment in Arizona factory",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaWZaWndQbDNHem5HaGxkUzMwd2FVcnNwcldiY0ZkM2hLVjBTVy1mS09wcEdfczFRVFdTMGtWMV9ocE1UQWlpUkNuQzVLdGNDV2p3UkE3V3U3UTRXVTU1OGxUbEM4dWRWUlFaM1hIVVRQVjkzNWRnQkhMY2JoVU9YU2xNTzBzQ3lTLXkwYWFPTkRja3V1b2d3QUdJWjhrM1FWNWdneVFjWnBNTVhaZE5Lay13?oc=5",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com",
+   "published": "2026-12-05T01:46:00Z",
+   "description": "",
+   "hub": "device",
+   "origin": "google",
+   "image": null,
+   "topics": [
+    "industry"
+   ],
+   "companies": [
+    "TSMC"
+   ],
+   "first_seen": "2026-12-05T08:08:10Z",
    "section": "market",
    "region": "international"
   },
@@ -1333,10 +2433,16 @@
     "dram"
    ],
    "companies": [
-    "Samsung",
-    "SK hynix"
+    "SK hynix",
+    "Samsung"
    ],
    "first_seen": "2026-12-05T08:08:10Z",
+   "also": [
+    {
+     "source": "ShiftDelete.Net",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9PNTRhdGRxRzNyNjFUV204R3hGOFhZZVJhclR3ZDM4a3Y2dlFkTF9VLWs5Ny1lcFRXM2ltQlAtTWx5Q2h2SW9jSkM2RmlKV0tCME04UGpNNUMyZjY2eklmZUhOc1pnLUdyZ25qeG5xcU5XM3Y4X3BRM3dvSQ?oc=5"
+    }
+   ],
    "section": "tech",
    "region": "international"
   },
@@ -1617,6 +2723,25 @@
    "region": "international"
   },
   {
+   "id": "25ad0431c5e2",
+   "title": "AI Is Changing the Swiss Job Market: With These Skills, You'll Be Prepared",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYUZnSnotVHFqRjgwQ200QnVuQ1REQzZFMXhwc0NGS3J3ZWFmN2JzcnhsVUhJVXpvWWVPd3E1NHBSM1lWVGwtUDNTZERJLUR6cHBiT0NyT0lEV3Z1Sk1TSjNNajhYc0VnQlduTmlqeDR5M19hejR2RkM5QzhnOEJIa3B2TmVTVXlOVlhIcmc3a2FIZ1ItMmtLZ1EwbkF5NVFJVnE3QThyMC1XT2lRSU1lLVI4aGRiZTBZbGJ6akR4TEhHcTNU?oc=5",
+   "source": "blue News",
+   "source_url": "https://www.bluewin.ch",
+   "published": "2026-12-04T22:27:00Z",
+   "description": "",
+   "hub": "ai",
+   "origin": "google",
+   "image": null,
+   "topics": [
+    "ai-general"
+   ],
+   "companies": [],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "general",
+   "region": "international"
+  },
+  {
    "id": "fccb9db1c430",
    "title": "China tech spat sinks SK Hynix’s planned $45B chip plant in New York: sources",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWi1ZMjh3eUo3c2tjWTA4WmJINVpxSk5iOFF1dlpLZGw2VE5ZR2c3Wmd5SjV3NHUyVV9BeHI3Q09keEhBeHJhOE0wRnBxLXp1Y0RNRllnVXRkRW14eWItRmQ5QkhsenpwZ3F6T2ZiWXVBY2JKMnVLX2lFZnh4UTBUcHdTYzZPMGFzSl85bXRxZ3hvZHpwWlk2Tm0wNXliOUh2NW9KUFFOcW1IaHNHdXJQZUFSakM?oc=5",
@@ -1714,25 +2839,6 @@
    "region": "international"
   },
   {
-   "id": "39ddba236bac",
-   "title": "Goldman Sachs Just Called Micron Stock a Buy. Here's Why I'm Not Buying Yet.",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOek9FNlpSQjRLT2VBVW1uN0U3RnNUOUx2YzJOMFRGOG1XTU1QckpzTEpYLWR6d0ZINjJyV2t0WW9xUUlyaXlRT2thUTltR0hjTVZZQ3M4cm93c0hMLUhCcVRTMWJmTTJ1LTlyX0hLOXZGN1J6M0dYVkNsQUU3ejNtaTZabWYyMi1Vb3BpQW04dkQ3eUNySTkzTzFCX2FSZ1ladEFEVm9EYU9mS2dncUs4RGp2WklacmNNNGJDUTMwN3NNNnNEYUpyZlFVRFJxa0JnNmZINDJUWEtHVGhEaDhYQ0dpQWdDaFJEV0lDRlBR?oc=5",
-   "source": "The Globe and Mail",
-   "source_url": "https://www.theglobeandmail.com",
-   "published": "2026-12-04T21:25:46Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [],
-   "companies": [
-    "Micron"
-   ],
-   "first_seen": "2026-12-05T08:08:10Z",
-   "section": "market",
-   "region": "international"
-  },
-  {
    "id": "a78deb87d066",
    "title": "More game devs are using gen AI compared to last year, but survey finds most still think it has a \"negative\" impact on the industry",
    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPdHlvRjNlb1NDUUY4T2V0RG14NUVYNzNpdE11dWpWc093NzJTT090MG9kd240SVVROG5WbWpHNF9RSGl3Ukg3NW50aDBrZDd0WDFZTEZNYlp6V0NVbE5nQS0zcFJ0UFVsbTBTNW9aUzJpNFhyQUdLd2dBNHRtU0didENFcTNXVWhPTURMVGk2amR0aTllUlliczhHNGp3eXNtWl9NMEpfTTh3bWY3TS05Vk4zcTN6bWdCUTkzXzdrcjRFX2ZvNE9uZzgwdl9sVmI5VXVHZV9feW91amRaMUgwcnF3WUVnQXlYc25kMk9CM21YX0hl?oc=5",
@@ -1749,6 +2855,25 @@
    "companies": [],
    "first_seen": "2026-12-05T08:08:10Z",
    "section": "general",
+   "region": "international"
+  },
+  {
+   "id": "39ddba236bac",
+   "title": "Goldman Sachs Just Called Micron Stock a Buy. Here's Why I'm Not Buying Yet.",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeXZsTmJOU1FxS282M1I5ZzlwVFk4T192QUU5Q1JRaG4tREZkVkgzZVNrWFhFY1dTUG1LLVo0b1NySXFHUDh6ZVBoSHN2RWl3ZDd5LV9JdG1QUjVVdUZiWmVZb2dCbUJsUmRvM2JkdmdRME5XdXZXeG5KQ1d3NmVfcXd6REVCNUo2eURsUE80Y19HNFB1RGYzWWdSTVlFckxmMDYtUzJKY3MzdHV3b2dQTFVFWjg2d1ZjWnRMbGJkTF9tejBTcThpeWtBU0Ribjd2QUxsQXo5aTVnRDJuRW51T1Y1WXdTYkJLbWwxYXdzbmg?oc=5",
+   "source": "The Globe and Mail",
+   "source_url": "https://www.theglobeandmail.com",
+   "published": "2026-12-04T21:22:29Z",
+   "description": "",
+   "hub": "device",
+   "origin": "google",
+   "image": null,
+   "topics": [],
+   "companies": [
+    "Micron"
+   ],
+   "first_seen": "2026-12-05T08:08:10Z",
+   "section": "market",
    "region": "international"
   },
   {
@@ -1875,9 +3000,9 @@
   {
    "id": "ffde70b3b9ad",
    "title": "Trump Attends Semiconductor Groundbreaking In Arizona",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdDNwQjZvR2g1LXMzemtMcU1KTGM4Tk5mYlRwWkh6WHFtVDlsckFZak82cGc3cXFOQ0lCOEh2Z1o2NXdwMFNGUWFkTktUM2JfSGltandmcGNnSVl4RFU5QjM3Q2tydktsUTN3SC1mb08zUU9WdkFKU0lhcjc5NElodmJJcDdnS1gtRERZbmNUU3lELVg2U3g3MW4yZWtCel9Dek5VTl8yMA?oc=5",
-   "source": "iHeart",
-   "source_url": "https://newsradiori.iheart.com",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQmE1WjRrazVkT2lVNldVTjQyZ3oyZzZDXzFLOTVnVHpuRFZTbl8tS05ZZFd6ZjRMLU9WR09Tek9QQ0tRZXREYjBCOW85dGhiRVNudUNHSFIxd20ySGI2TmdWa2tzYzFQLTlzcDJ4cHBmY2l4T2s3M2xhclpRV3hVNklReXJTb1ZHWlNQY3dINkJJUnlhS09EZC1RS0IzdURjcmEwSndnTWwwMm9ZTjQtbWMzYkgyQ0JPclpjQ2MtUlhaSmI1cktPTmdNTVBjWS1KT0Fv?oc=5",
+   "source": "WBZ NewsRadio 1030",
+   "source_url": "https://wbznewsradio.iheart.com",
    "published": "2026-12-04T20:26:00Z",
    "description": "",
    "hub": "device",
@@ -1907,6 +3032,44 @@
     "TSMC"
    ],
    "first_seen": "2026-12-04T21:07:20Z",
+   "section": "market",
+   "region": "international"
+  },
+  {
+   "id": "ff04ebd95b86",
+   "title": "Chang Gung University researchers solve p-type bottleneck in 2D semiconductors-News-Radio Taiwan International",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TR1dSVTFGdWNCMVFSNUsyb1lKclNzX09JQ0RtbV82T2tEWEdTVmZTdEd4eTNMNFZwQ3ZxLTFyNDhxSEt4NW0xMFVEZnFJUldJalh1Z2hlMDFoQ2s?oc=5",
+   "source": "Rti 中央廣播電臺",
+   "source_url": "https://www.rti.org.tw",
+   "published": "2026-12-04T20:24:06Z",
+   "description": "",
+   "hub": "device",
+   "origin": "google",
+   "image": null,
+   "topics": [
+    "materials"
+   ],
+   "companies": [],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "tech",
+   "region": "international"
+  },
+  {
+   "id": "6b7e2bc7ab2d",
+   "title": "Tesla, SpaceX CEO Elon Musk Hails Technological Singularity as AI Sparks Explosive Growth in Math Breakthroughs and Cyber Threats",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQaGJ5Z1VpTDhtY0JsU1dlQ3F4MUJtaGtkVG9ncThiaHppSWNaYlJfQmJrd3FPelh2TTdIcThJWkJMdFN1aUVBeGZOT3J0TnIzY3RMQkxRU2Y2Um54SHE3S0hvQmwtbVR1b2JJM1dWTGhTNllsYmlxcjh0ZjFEQmZqZWhnSzUydmt6NDVTaUN6eXpaY2FET1ZvQVdQZGNqNE41X3NXOEpjTXdZS21DNlRrWmw5Q2w0TW5MbWpYMXNkM3h3THRlbGNoZUs0ZXd1dGg2MXFobS04WnRtQzVPTU5fRXBzZ29ybkpsTTB0Mkt2VldKVXVuRFIzdi05Q2hUMjBBTlVzbnlka1c?oc=5",
+   "source": "Crowdfund Insider",
+   "source_url": "https://www.crowdfundinsider.com",
+   "published": "2026-12-04T20:20:33Z",
+   "description": "",
+   "hub": "ai",
+   "origin": "google",
+   "image": null,
+   "topics": [
+    "ai-general"
+   ],
+   "companies": [],
+   "first_seen": "2026-12-06T07:53:36Z",
    "section": "market",
    "region": "international"
   },
@@ -1946,6 +3109,25 @@
     "SK hynix"
    ],
    "first_seen": "2026-12-05T08:08:10Z",
+   "section": "general",
+   "region": "international"
+  },
+  {
+   "id": "cf26f2ce73e1",
+   "title": "Is Bitcoin’s AI Cryptography Scare Warranted?",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcHktRjJjeHk2QW1OTmRwaURLRWgyZmlScXpMZTlXelZIbzJEaEJROGJOeW5kQlE0ZkdIcDJ1RDRtWHpEM080R1Q4MFpnNG1Wd2dfMUU2eVFSV3VXRm1ONnRCQUtkdjI1Mk8zSjFBRXBUTjNRWGg1RnpvRF91NFd2OWFwOXRHU3h0SEF4bmhwdWdBZ3BqREZHUHg0emQ0SnMtd0hrNHNVUkQ3bHlJ?oc=5",
+   "source": "VanEck",
+   "source_url": "https://www.vaneck.com",
+   "published": "2026-12-04T20:13:05Z",
+   "description": "",
+   "hub": "ai",
+   "origin": "google",
+   "image": null,
+   "topics": [
+    "ai-general"
+   ],
+   "companies": [],
+   "first_seen": "2026-12-06T07:53:36Z",
    "section": "general",
    "region": "international"
   },
@@ -1990,6 +3172,25 @@
    "region": "international"
   },
   {
+   "id": "969ffa27a1fd",
+   "title": "OpenAI’s revenue growth rate is reportedly stagnating after GPT-6.2’s disappointing debut",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeTAxemo5ejRzZDJCRDBYMWw2ZW5HQzIzaXJQRFdHZUJGS1dUcll4YWgxcWo2THlZNm1fSTF4NVVLRnB1ZEN5bWNEX05qTS1DelphY3lNSk4wVXNHY09vR0hVMDZ4RGlKeEljNkVBQ3VDTGRzLUVmbmg5bmNlVllMQXNRX05sTkhETXJRLThfWEVMaDFCRlZuR0s5OElvMzZ1NFVRYnQyUV80VEpBRGJHOUZhQQ?oc=5",
+   "source": "inkl",
+   "source_url": "https://www.inkl.com",
+   "published": "2026-12-04T20:04:41Z",
+   "description": "",
+   "hub": "ai",
+   "origin": "google",
+   "image": null,
+   "topics": [
+    "ai-general"
+   ],
+   "companies": [],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "market",
+   "region": "international"
+  },
+  {
    "id": "054cd42cc8fe",
    "title": "SK Hynix drops plans for $45 billion chip factory in New York",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTHJZeEpsSFc5SUJiRmZ4aXNRTFNLbEdsV252MVhfZlp6NHFXVDU1TmE1dkNCTUVpMXo3ZzBLNHZMdlg0Yk1oWFBRaTZBNklmN2g4ZkRnNFlfN0s4ZDRiRHNuS3ltbEtqLTZCUmwzNFFJbzd6STJUME55eENPcngtUkRxc3hTei1hZG9fc0FXWnVUVm5wbUt5Qm9yTFVkXzd5ZjdOQWV3dWwxSjU3MVBrWHJlZGU4ZWVXemVfZUZLNGdNa3BhM1E?oc=5",
@@ -2009,6 +3210,10 @@
    "first_seen": "2026-12-04T21:07:20Z",
    "also": [
     {
+     "source": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPazFKTkstZUVEMlZrZTNTdUUyOTZndnNyai03T2MtaEZRcFhsWnQ3MVZJSjl6UnpIdWFrVnBGZml3aDQzbERhb25kVGZ4Wk9UUnA3WXhxUXpCS2VFQ1E3T0ZoNDhPSHpvOUl2dE9HcElEdll2WjJVYWMzMjVFNlAwaHZkUVdmMXhVQVpMTnE3X012a1dJelRsbmxlSTBDRWZiSXhBUDJDSGtLbVRPazVDbl9aVGtIbmpGclM3cDJGMF9ySkdLYUMyZXUwSmE2eTA?oc=5"
+    },
+    {
      "source": "CNBC",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWlliblBzOWRneDdiTVV5TGZzWkViNjY5b1ZIbjBoT0dlNXVUMVVXcFFkcl9ITzhKcVVMazFFV25rYXRJTXFHdDZIX2c5NVV2c25td1djbGlUOUhtZFVfV3U5ei1sM0hnZXJodFVIRlExSThvNXpJb252aWMxX01hMThVMHFweHdiM2RWX0NIS2pyaGo4N1ZPNFJ3QdIBoAFBVV95cUxOZHRZRGM4dmZDTHBXVWt1Y0xFaVA0NFliZjJ4WGZaY0dIOGNMMmMwaERsMFhKNGcxdkQwRDdtcW9TQUhYU1VYakpGX3EzdlBPTV9tcDFXSkhzQ1c1eGVvel93NGE5RGNnOTJkb2ZHemstcVZQSVMtTUhRRExRNHlWMC1id19HQ2NSQ1k4ZXZna3JIamxLSENFX281VkJLWTB0?oc=5"
     },
@@ -2017,23 +3222,49 @@
      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1wNzNRaVZxQ0d6TGNhQkJoRVdyVGNlZ0lWNnVIZWhNNmY4eTJhUE45OGZ1TDQ1bnVUb1hURm04cndaS09iTmlhTHlRbHRYOEgy?oc=5"
     },
     {
-     "source": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaFh5Y3dsendEdUgtR2h4S29EVUFIalNwNVh4NS0zWGg5WXREalJRbmt0VnZaazM4N3RoZDNzVXZacDVjOVVuV2pySXFYU2E2MUdiYzBadmdZTWNVVExqVG94c1NGVlZJMnlWZzZpQms1TWprNHFWVzEwX1F3czZxNGJETGpVbWhPcHBEWHF1cEdKNnN2c1dQdTJZSTRIUnVSY0lMT0tkYmFYcmNQTjRYSW1uVmxjZUlRWUtXX0F4UTVGWGxv?oc=5"
-    },
-    {
      "source": "The Korea Times",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZlNSOGtHb0RRRTdmVHpTa0dUTklyd3U5NzV2bFpBa2Y5Mnc4eUJyUXVJU2MtZlUyT1RyM1VPQ21oVXp3c29HZkdHVWxSWHZBOEdhay0xUXVKdlhXVXdBLTJPalBsS3JscFNqNXgtMjBXcUtLOEJNRU9vOXRCT2tYWjZWZW5xVTB4ZEtJV3l0NEpuSUxEQWIxazU3UWVrUnNteERoOEVVcUxBX1RSZmtZT09BbGxpbGc2aGg3OWJiVdIBxAFBVV95cUxPenc2dHQ3U0N6WnczMmpkc3U1TDZNbUFkbFdpRndmd2dOd0dLMzFnSEg1NlZpeFBTZVBIdi1LWnBBN1FjNXhJdWhjdWY0ZlZNNFBZbENIYlI3T2lsazdOZml6c2dJVHRHNHVjRUJPTFMzcmVGeXcxeXE4M19rd3Vvb0p4aWVaVzlkelV2X3gxZ3FCR0ZwM0Q2LUk2ci04dGVWRFU3a20zSE9zdC1ucUJNUUZpTS0teHlITzZlWUlOZ2l3ZDha?oc=5"
-    },
-    {
-     "source": "The Business Times",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNV3pyMnRkbEdRMV8zQ2tXOGtKVUtnWXZERFdnV2NpQUtyRGd2a1lYbVItQ3NFSU1pMF8yQnR2Z2kycS1OR0c2R0RBZmkwc3VmMDJIUlhjQkh2dzBwYlBfY2VobmdlTU5CNTNPTnFFaV94dnMtQlIyeHBUOVN6R0tBR3E4aGlTcGVUWXZFR0FIT3ZQVXU3SDVXV0YteFRoQXlwOFplVS1VRnBZaXpxSmE3RVVIUGk4MzJzX2FiWmZVTHVKT2g3aHVhZ29oay1hVnFiajl0bE93Nmc0NDBLaGc?oc=5"
-    },
-    {
-     "source": "The Lufkin Daily News",
-     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPOTVOaXNHZ1B1dnBIUF93T1pWVFpNZG5sbUF2X3dETFdWRlF3VktYS29JdVJiWWZvRUhCQTJHY2hUZnR1eU5tRkg0YXhMbldMRk54cmI0dkFSS2gxdUxhTTNaRVlsYjlXODJRS2VXSDdVbHVJYzBxajAzcWl2OHc4QjRtN2d2ZWNNajdzWmc2dUt4NEhBUUN6N3JqMFJIZTk4MXg2VkFPMVBWNlRyMlZCRDlLZlpUdXBpLWRMdF9tcGhWemR3MHEzV3pVM0JqMld1U2l2N19iY2FtRGxVOW1jbDk4VE5yZ3FNWDh2bUhwYmM?oc=5"
     }
    ],
    "section": "market",
+   "region": "international"
+  },
+  {
+   "id": "44d43f761d23",
+   "title": "AI fears push Bitcoin close to $50,000",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV2NZblFtckhjYS01NG1qbW5YS19Sa19TVDNmUTRhc21iNE9kYkRCUGQyVDFGazdUX2dfSDVtd0NZMjh1Mnc1Z1U4MVFUb05Xd21kU3ZMMDF4dVVYdGNKcHVXclJ5QlNhNWQyUXR6Qm5XQnRKaDdhZi1uNXFtc0hyNUQydkk1ay1iS1VHdk43ZE5hbEM3YjdzRDcyd2RHZGNU?oc=5",
+   "source": "Galaxy Television",
+   "source_url": "https://www.galaxytvonline.com",
+   "published": "2026-12-04T19:56:39Z",
+   "description": "",
+   "hub": "ai",
+   "origin": "google",
+   "image": null,
+   "topics": [
+    "ai-general"
+   ],
+   "companies": [],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "general",
+   "region": "international"
+  },
+  {
+   "id": "9c4b954a4c8d",
+   "title": "A Layman’s View of Math and AI",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4xTTRPa3k5dmpTRWVsUjZFanFDM3NONkVhMzNIVzRpV083TklBMkhuMWVRXzJzZjlQLXRIN00yc0h4T0lUSE00RWM0Ql9ORlVwUUxWc0FZOUlyc010enZUcTNWdEx5SGQ3R2tUcFhSRkNscGNTNkhVSXZR?oc=5",
+   "source": "Minding The Campus",
+   "source_url": "https://mindingthecampus.org",
+   "published": "2026-12-04T19:47:05Z",
+   "description": "",
+   "hub": "ai",
+   "origin": "google",
+   "image": null,
+   "topics": [
+    "ai-general"
+   ],
+   "companies": [],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "general",
    "region": "international"
   },
   {
@@ -2210,9 +3441,9 @@
   {
    "id": "64466903e9f3",
    "title": "SK hynix Stocks Fall 6.28% as Early Rally Fades on OpenAI Revenue Report",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTTJFdDQ0YjhtU1d1Y2p1d3VITzQ2MjhuUXpxa1VCLWJ4M3dNcnR4d2tRNVVnZHR1b2F5RHljZTliVTZ5cWtDZk9MTnRNN0xmamtwTEZkWHhqMFRHcW1ydG9WUWtuZW45Yk4wdlVfV1I3dUFNYWZ4SFFROWQzV1BhNm5Yay1GZDRFazY1RTRNSFRwMnlfMnhvN2xtbW5LR21nU3kyMTdkNHZXYjZQUHJBVE8xWnF4XzQ0NWZvMTNiaDlFVzkyUVhMcnlOUQ?oc=5",
-   "source": "TradingView",
-   "source_url": "https://www.tradingview.com",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaHcwV21GM09QTEZWVFJZS0VxMGRlUGhSTUxzVU9iTWcxQzVJYjNsbzFqNmp3MmlEMUZQd1pyM2l4VGxkei0yY2s4a1lqbW03Y3V4a1NzWEN6Q2FqdVNsS00tRXdKYTRmY3FEbnpONGtqbzAySnVJcW81WHJ6N1lXZGFIaVdHYTVoZ0RYNnN4dm4?oc=5",
+   "source": "Yahoo Finance",
+   "source_url": "https://finance.yahoo.com",
    "published": "2026-12-04T19:00:04Z",
    "description": "",
    "hub": "device",
@@ -2226,6 +3457,25 @@
    ],
    "first_seen": "2026-12-04T21:07:20Z",
    "section": "market",
+   "region": "international"
+  },
+  {
+   "id": "487b519204fc",
+   "title": "Indiana advertising professionals take different paths in adapting to generative AI",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOXgtREtzcXQ2NmZkek4zSEtZTXlEa0g1WEV3djY3ZVFmcHFOR2p3Y1pNZGVHazI0SV9ZbXlCUFVWVWZ5Nk5PM0Y3eElvYUs1U2UtUWNVazZLVkE3R3A2VHFvd0p2Nks0NGxuMUlqbkJEMUthRF8wc284SFNBUk9salpGMTN0QWhacG1xVkVLRG1VQ0pJNFpzWTZRV1lOdjQySFNBNTdyR19TVElXeVlYNEVR?oc=5",
+   "source": "Indianapolis Business Journal",
+   "source_url": "https://www.ibj.com",
+   "published": "2026-12-04T19:00:00Z",
+   "description": "",
+   "hub": "ai",
+   "origin": "google",
+   "image": null,
+   "topics": [
+    "ai-general"
+   ],
+   "companies": [],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "general",
    "region": "international"
   },
   {
@@ -2517,6 +3767,23 @@
     "SK hynix"
    ],
    "first_seen": "2026-12-04T21:07:20Z",
+   "section": "general",
+   "region": "international"
+  },
+  {
+   "id": "91d0569ad5fd",
+   "title": "Qualcomm bets on diversification beyond smartphones",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUHBnY1dNTnlZYmdKR3hINEVXYm1UellwN1c4QV9jazlWNDhQekZ2WDBySmJFVzNwY1I5b01YY3l0RzJfQ2xrYmcyYlQ1cVBneElPVjgxQnpwaXBEMTR0Sy03S1d3cktYOGtkb0tMS0JreXpYc1dQUVd1em1MbjVqajhudEhTMjFoOWl4Q29jLUhFVkZBRTNXdU13UUFhLU1QR1BqZE9tLTlHRHhHS3pKMtIBtwFBVV95cUxPNFNYS1pEOWxVUlZtdVNaWVBndmNNS0JyNmVoUkZDejc0UEgyellGSXJJclBYdUl4Y2lNM2Q5LTd3bXJsX0FUdGpjb3hzR0pYWGhYeFNuYzNqSGR0T2ZQWlBBaDU4Z0hXblVob2NlRFY1Q0o3X3dZYmFfMXJEOHlGLVR0X04wbGlqaktEWHdFNU5pdjdEMVpoUUpudng2YkdkTDlHZnV4WlBQMHVIclIxZDgtOUxmZW8?oc=5",
+   "source": "The Financial Express",
+   "source_url": "https://www.financialexpress.com",
+   "published": "2026-12-04T17:45:45Z",
+   "description": "",
+   "hub": "device",
+   "origin": "google",
+   "image": null,
+   "topics": [],
+   "companies": [],
+   "first_seen": "2026-12-06T07:53:36Z",
    "section": "general",
    "region": "international"
   },
@@ -2883,29 +4150,6 @@
    "region": "international"
   },
   {
-   "id": "c81728e01be9",
-   "title": "SK hynix Sinks 6% as OpenAI Trails Revenue Targets and Kioxia Eyes U.S. Listing",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdThMS2pWRHJ2WmhzQ004UUUzUFhvNUtoQkNDNHVJZi0tUVdjenhIYVNiUGUzckNJUUN1bVU5dVFubHhjckJBeENubVEzdndVQ00weHBCVi1ucDFhMlN2S0dVazI2S0lURUswM2pjWl9XSzAtYkFiOG5QTC1uckZJdGZBSkRZRXIxRU9xamdXQUlGbzB1aGItUlh3VWFWdXZPTWFHNUtvTE9KMUhTbnJqejBDWUVGTk0?oc=5",
-   "source": "TIKR.com",
-   "source_url": "https://www.tikr.com",
-   "published": "2026-12-04T15:59:36Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "nand",
-    "industry"
-   ],
-   "companies": [
-    "SK hynix",
-    "Kioxia"
-   ],
-   "first_seen": "2026-12-04T21:07:20Z",
-   "section": "market",
-   "region": "international"
-  },
-  {
    "id": "4dbbaa91a484",
    "title": "Trump Administration 'Could Not Clear a Path' for SK Hynix's $45 Billion New York Chip Plant, Says NY Governor's Office. The Stock Is Tumbling 8% Now",
    "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNZ3I4Q3dyRGZLRGdZSGJ0em1BODBRaVlUcTR3Wkh4eTV4SWtqVHRtcHduWEdvTnp2dk5XdnUzSklSbjBTODNnbDZ5WWlVLS1XRUljWm5aRWFjRWY4ZExxcFVDcXAxeWVWbWJmOU1EeWRuV2RsQUNEQkNHekJxclpJYXlqZ0liQ3dvbGlMLTFvTV9NNXhqQWVKUUh6bzVFS3piV3VULVMxTGt6Yk5ha0ZJR3Zwb0JnSENiZnZGcDBfaVByYkpjcThBZ2F5OGktZ010UjJmQjhkakR1U1hlYzFQRGFTVFgyZ1ZSam1QcGtqV2NjU3NEdFRFeVh5aTBLdjkzTkstUEF1UGpWaURNMk9YdDc1cw?oc=5",
@@ -2960,6 +4204,25 @@
    "companies": [],
    "first_seen": "2026-12-04T21:07:20Z",
    "section": "market",
+   "region": "international"
+  },
+  {
+   "id": "9ed632f70565",
+   "title": "Dell Technologies Slides Over 5% Amid Broader Pressure on AI Hardware : 기업주식정보 : JKN",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vRDAwaUJLWUUyYWg1VEJkdjA4cTNma3ZHenN2MWpnRFhyMU1LVy1wOGRXZ2pZWXByRTgxTjhLNVBDbDlkMmhxSkhDMmZUeVFJeWJYS1BMNUxDa0ItLWpmdV93?oc=5",
+   "source": "재경일보",
+   "source_url": "https://news.jkn.co.kr",
+   "published": "2026-12-04T15:37:00Z",
+   "description": "",
+   "hub": "ai",
+   "origin": "google",
+   "image": null,
+   "topics": [
+    "ai-general"
+   ],
+   "companies": [],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "general",
    "region": "international"
   },
   {
@@ -3098,6 +4361,29 @@
    "section": "general",
    "region": "international",
    "also": []
+  },
+  {
+   "id": "c81728e01be9",
+   "title": "SK hynix Sinks 6% as OpenAI Trails Revenue Targets and Kioxia Eyes U.S. Listing",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQjl1SmdDQzlCcnlINlN4aktsQWFiRHBuQjR1SmQxWjdnS1MzT1N2Zk9CZ1hkanhaYllNdl9WNkx5MnA0bEJVUmJGUnh6Q2sxOTMtX0ROREJXRFo1eTVrUzlkWTNSWThQdS00UGhiWHNVaEttYVpNTEZaT3lfRWpMREpWQkJuX2xhU2Q0ZWNhcmU3ZloweU9GVXdMRzczWVYtcjJCeEN3?oc=5",
+   "source": "TIKR.com",
+   "source_url": "https://www.tikr.com",
+   "published": "2026-12-04T15:07:05Z",
+   "description": "",
+   "hub": "device",
+   "origin": "google",
+   "image": null,
+   "topics": [
+    "nand",
+    "industry"
+   ],
+   "companies": [
+    "SK hynix",
+    "Kioxia"
+   ],
+   "first_seen": "2026-12-04T21:07:20Z",
+   "section": "market",
+   "region": "international"
   },
   {
    "id": "9e3c9de90fa3",
@@ -3568,6 +4854,14 @@
    "first_seen": "2026-12-04T21:07:20Z",
    "also": [
     {
+     "source": "Talk Android",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbXhBWlZhdTdiZXo3NmNDOUgtRlJZWTRkTlE3WHc5SW45d2x3VjVEb3VDTUlITmJnSWgtNUQ3RVlHSUIwLTZDcXdRQmZkVWM4Y1pjd2c2cmV4dUpkcG9pdGdnQnluVjNlOUJHTFlZQ1FwXzBpSC10NzRkczNDQWZUVw?oc=5"
+    },
+    {
+     "source": "UrduPoint",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSFNqZDJwX09aYXRESWVzenR1UlpwZjNjWFJxV3YyS0pPby14THJWYWJzb3VyeWNuM20wQ00xc3JrdDVjQ00tc2lKUTlKdEdqc1YzX25lNkM2R3doWjRZNWFGT0ZUdkFmS3EzVjFob3AxZ2JNYThaVHY1S1ZiOEVkUm5HUVJEbnJJUUFwTThjSGxsVDNqWmpqNktNVGpkWFd3YVpPZmtZVndGTG1kR3RHOS1vRkFURFdTRFpTQzM4SWdySkZyMWoxQw?oc=5"
+    },
+    {
      "source": "NeoTeo",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeGE2QmtJOHVoSDBHMmdCeVFLV09QWUNQWUNmRTBhUm1KazV3TjVoRm9CTzJOb3BBbTlvYmxNVFYzZ1JtZlZrUWxyV1ktUjB3SXB1UU84S0hKSVpiRmU0N1hPYmpOYXJMczU0R2NiSDA4RWZLczRLQ2Y4M0M5ZE1QWGJqd2lrWVRaWnZhR1d5clViZw?oc=5"
     },
@@ -3586,7 +4880,7 @@
   {
    "id": "055a233b7972",
    "title": "Broadcom’s (AVGO) AI Growth Looks Underpriced Ahead of Earnings",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOM0daX3k2T1RDUnVKQ0tlNlE4bVhXa1BMS3VJWE9hRmJmWDNkUFB2bXdiSjBuMjJsYnd4elBmeFF5S1U0LWZxZ3BOSGFxTnFOajc3R0pob1B5M24xZTlfbm9YX1U3aVZibDd0UnhBY0ozTFB0REQ4dlQ1OG5OY1gyek0xNmZ4NnRUWVBBTzc0Qmc0eTc2eEhCWVh5d0c0NWtGXzB3VmFWYVVBVUctNUNCNXk2ZUxTeVhPSWE5UlNZLUlNTG1tRk10Szk1ekMwZkl3OXp0LWRCUFJYVDdaRGc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUHFodURHVjBtRTBOOVVWb0ZSb3BLdmhWUWo1YjBsTFA3UWxYV1RVYW1mUEJIc25SbHE4MVdWOGJ0a2NkT1FTMFJyQ21wbWwtWGpBUjZkMi1XUTlNUm9tanNQQ3pQdkRXUjlwOXB1V3UxdlYzaWdxWkpCRGp1S1FaUXYxekUycS1vNzN6dS1ibk84d3VVTm9tbkZVVkdWWDdCSFdYNmZtQjA4VEtDVzRBc2VHY3VxLW9ITkZ1azZCQ2VseVAzaGFuOENuaVRoSWJZdE5oeVpLbU5JRGVF?oc=5",
    "source": "The Globe and Mail",
    "source_url": "https://www.theglobeandmail.com",
    "published": "2026-12-04T13:44:04Z",
@@ -3696,9 +4990,9 @@
   {
    "id": "641a2a789951",
    "title": "Hyperlink InfoSystem Drives the Adoption of Generative AI in Next-Generation Mobile Applications",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMFQ4TDFzcnBZX2tnVlhpeVM0TW5lV2hUdm5Wb1RXOWkzc0stdUk3eGRWazlydDZKbjcxYnh2b2ptbFlidGw3OXJiY2owNkdveDF1QmZnUzZ5ZzlYaGlBYzhJZlptX0xpcXQyTUhVelQ5bEFOUEY0c0pwV1N3WjNqelNRQWVFeDJjLXItbHBTWElybHZ5ay01RFMyT1BmMGIwcFotMkRlWWZKRFBXYW1UY25sOVNTZUFvTHl5T3BIYTdhSVR6RlA5ajZ2QTk3T2RoRDVOZEtnejJTVllOMVhXNFZoRFNZMTg?oc=5",
-   "source": "PR Newswire",
-   "source_url": "https://www.prnewswire.com",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTm1QZ1owMmZnMGZMSENyZUk0RHMyZzFYUW84R1huMHVPVktzaER2UTJKZzR5ODNDZ0o3X1NTX3QwVno5Tm5xTG1GQzVnN2JrYjFhVmJOWFVUUl92RW1aYklHMlAwZkZoQmpIeC0zUTVaNldOcUZjYW1iSi1pZ1BiMS1VZU9SQ3Zjb3FYc3FYNzdjWHl6N1pYcFRSem9PdDVmZ1NZU29jTGs4aHB1VVlTaA?oc=5",
+   "source": "Yahoo Finance",
+   "source_url": "https://finance.yahoo.com",
    "published": "2026-12-04T13:30:00Z",
    "description": "",
    "hub": "ai",
@@ -3886,31 +5180,6 @@
    "region": "international"
   },
   {
-   "id": "5a66bcc0b2bb",
-   "title": "SK Hynix drops $45 billion-plus New York chip factory, sources say",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPazFKTkstZUVEMlZrZTNTdUUyOTZndnNyai03T2MtaEZRcFhsWnQ3MVZJSjl6UnpIdWFrVnBGZml3aDQzbERhb25kVGZ4Wk9UUnA3WXhxUXpCS2VFQ1E3T0ZoNDhPSHpvOUl2dE9HcElEdll2WjJVYWMzMjVFNlAwaHZkUVdmMXhVQVpMTnE3X012a1dJelRsbmxlSTBDRWZiSXhBUDJDSGtLbVRPazVDbl9aVGtIbmpGclM3cDJGMF9ySkdLYUMyZXUwSmE2eTA?oc=5",
-   "source": "TradingView",
-   "source_url": "https://www.tradingview.com",
-   "published": "2026-12-04T13:12:22Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [],
-   "companies": [
-    "SK hynix"
-   ],
-   "first_seen": "2026-12-04T21:07:20Z",
-   "also": [
-    {
-     "source": "The Korea Times",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR3VNdXZwVFBhM3RZUTFrTTJXaGtPLTFkc2tGdEtwYXJ5U3R4b3ZJMFJwc3dxQnZwR1lha215VFkwQkdlRWtxb24wZHo1c3luQ0k4SDZmWFI4UXlGNXhJVUI2OVZNWjhjOVVSOHFZekQzcVRFZmNEc1hxY2IxT01YZTU4a19YYmZ4WS1MTnRPbEhlcWx3c2M0SG1uMG9RR002THc0OVh6aTlHd0nSAbABQVVfeXFMTUplTXlIYzlRcTczMXZua2pXajFlRVVoUG1zbVFyM3hHWWJteHRndWxnUmVtRkxsUHZoWENLRHNUdGQ4NEx6UnVjZnNMZE5aTjlqa1pUc3Z3NDhRTzRmTlpkSGJMWHRQNDVLQjY2My1LZU1jMTUxVFoxTlpvUWt1dTRuamhHTXRRZHNhRk9WZTVTTVB6SVhFMEZib2EzUGpRanIzREhYSk03eER4c0dxS2M?oc=5"
-    }
-   ],
-   "section": "market",
-   "region": "international"
-  },
-  {
    "id": "dd3614d14768",
    "title": "Apple and Nvidia Can't Make Their Chips Without This Foundry Company. Here's Why Its Stock Could Soar.",
    "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNNFlOeEFEeURRamNaU3FHd0g4ZnJVUUpkR3BGdzNMQmZPTVhlWHhQVllnTDhxcjJvRXpwRWp5bjBCOURTemNQTWU4U2lzRUZuYnAzSjFtcmRzWEp6eVlEQ09rblh4WUQ0cWtEZzJ4MG4waGw1eFQxSk1YeEJDdkxmTXRFQUVEN19TZnRmUWhCQzdJMlB0NC0zdHJkS2Y3YkpQMkFyT1YycnFqUlQtT2txTHhRNzhrRnRleXJFajlBdTFFZmxiY1pkWXJGLVJ6cUg0SWlvclpmbW5xdjRoLUx0b3J1cGViTjktRmxLUEdObHRRdkJUcUFrQlZpRVc2d18xckdTenRheFI5QVB3SWc5ZmJnTDM?oc=5",
@@ -3972,6 +5241,33 @@
    "region": "international"
   },
   {
+   "id": "495bfb23a698",
+   "title": "SK Hynix drops $45 billion NAND factory plan in upstate New York- sources",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNa0lkNEdNeW5fXzlhUE1lZWNtRWdfa1ZSekJsdDlBQWFHX21EUUFQYTNvZFctTjdPNFRKLWQ3TDMzWk0wRmFQWG16VlZ1OG9ITkQwZk5OSHR1TlNXSFZEb3AwTXQyRzdvU0pOX0ZCaWVJdnNsMXRvOGVIV18teHkxTl9Fb1hUSk10aXBmdlhxUWVtSFplLW4zU251RWpSMUdieVJKUWM1OEY2eUF1SlFkM1ppV0VDeThQVTZISGlhZFJpV3ZtZXhFQlJ2aXctekRUeFJLSXVvOUo?oc=5",
+   "source": "TradingView",
+   "source_url": "https://www.tradingview.com",
+   "published": "2026-12-04T12:55:08Z",
+   "description": "",
+   "hub": "device",
+   "origin": "google",
+   "image": null,
+   "topics": [
+    "nand"
+   ],
+   "companies": [
+    "SK hynix"
+   ],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "also": [
+    {
+     "source": "The Business Times",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNV3pyMnRkbEdRMV8zQ2tXOGtKVUtnWXZERFdnV2NpQUtyRGd2a1lYbVItQ3NFSU1pMF8yQnR2Z2kycS1OR0c2R0RBZmkwc3VmMDJIUlhjQkh2dzBwYlBfY2VobmdlTU5CNTNPTnFFaV94dnMtQlIyeHBUOVN6R0tBR3E4aGlTcGVUWXZFR0FIT3ZQVXU3SDVXV0YteFRoQXlwOFplVS1VRnBZaXpxSmE3RVVIUGk4MzJzX2FiWmZVTHVKT2g3aHVhZ29oay1hVnFiajl0bE93Nmc0NDBLaGc?oc=5"
+    }
+   ],
+   "section": "market",
+   "region": "international"
+  },
+  {
    "id": "a321ce6ef39e",
    "title": "One NASDAQ-Listed Semiconductor Equipment & Testing Company Near Resistance Level: AEHR",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ3RDeFBEU1RCalpIa3VIWFJuTGhJT25HYmR5OGJic3ZJaWdkcFNUQ2dLb0NZY0c1ZEx0RGR6T3l1MzlNSlIzSkd4TVhwUkx6WU14RHFLVS1DeWFNZlg4Sk5RUnJMVW8xQXpFVjFCWklkSVJRR1lpRTRkdVRacFgwSmVNYVdQcWljU3hfYXdfTThTdW55X0ppM3NFazJWTDRBa2I5NUQ5LW5oYUZtU2hVX2VMSGN2emNpaVJOZk4zQWE?oc=5",
@@ -3985,6 +5281,26 @@
    "topics": [],
    "companies": [],
    "first_seen": "2026-12-04T21:07:20Z",
+   "section": "market",
+   "region": "international"
+  },
+  {
+   "id": "705e212a81fe",
+   "title": "An Executive Who Bought Nvidia Before the AI Boom: The Market Was Wrong to Write Off SK Hynix",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOY3JrdzFjR2hFUUtDYjlqSjJFaDZNR3I3TnloU0p0Z2hZNFdGVkV1VE9NRmxhMkxPSU9Fd3JZNkw4akJQZ0hiZ19VRm5ud1hyMjhUOGhKU0Y3QzcwS1JleEE4cjNCSVNYN2ZfSXlsNGdwWDluYkRReTMzWldIc3ZiUmhXWXo2QjBiTFVyeHByYkthU1pqeWpTZUp2dXFxUmllQVpseHVYXy1VMF9SQnk1NE4xdU44MUV2V0ZUdS10MUExUQ?oc=5",
+   "source": "Oninvest",
+   "source_url": "https://en.oninvest.com",
+   "published": "2026-12-04T12:40:01Z",
+   "description": "",
+   "hub": "device",
+   "origin": "google",
+   "image": null,
+   "topics": [],
+   "companies": [
+    "SK hynix",
+    "Nvidia"
+   ],
+   "first_seen": "2026-12-06T07:53:36Z",
    "section": "market",
    "region": "international"
   },
@@ -4143,6 +5459,25 @@
    "region": "international"
   },
   {
+   "id": "3a5369e98540",
+   "title": "Fresh Worries Over AI Spending Put ASX 200's Appen (ASX:APX) in Focus",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcUpZSFJpcEQyZTRFSFdlZVhuLVVyZWt5bmY3a1B3TUt4U2Z1SzRWRktwUTZWblVfWlBxeVpPVERPRWJHamhfWk45NWw5SDZoblNLY0dvS2ZSamNhRmpQVHVVT25nZ1pDRmxCU2xUWEtPZmlkSkJubE8tbnZjeTBhREF4blk2c1JNdnN3TEpxMTFFNFl4Tk5uVnNjOGFPX3FZSXFnTkZSLVgtdVpKVEtrTFg5UTV6OHE4Q28weWZxZkt0UQ?oc=5",
+   "source": "Kalkine Media",
+   "source_url": "https://kalkinemedia.com",
+   "published": "2026-12-04T11:58:00Z",
+   "description": "",
+   "hub": "ai",
+   "origin": "google",
+   "image": null,
+   "topics": [
+    "ai-general"
+   ],
+   "companies": [],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "general",
+   "region": "international"
+  },
+  {
    "id": "fcdfddd87bf4",
    "title": "Amazon (AMZN.US) is in talks with Samsung and SK Hynix to supply memory chips for Trainium4, as analysts anticipate a \"Taiwan Semiconductor moment\" for the memory industry.",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbTgybG85WkZ3RjBnSV9kTVNYekJ4MWMwUmgzQmw1eklmbnlYX3JZX3g0NDVyanJhQUJ1Q2RXM1VneEpLZWItUjZabklwcmRZdHFCeUxVNTZSSlViclRQV0JUNVRMZTdkdEY5VS11VmItNlBJN013RWdUNllGMW1meWp1Ui1nREZZdWpfSUZfc2EwRTFGNDJXM0ZKaw?oc=5",
@@ -4155,12 +5490,18 @@
    "image": null,
    "topics": [],
    "companies": [
-    "Samsung",
-    "SK hynix"
+    "SK hynix",
+    "Samsung"
    ],
    "first_seen": "2026-12-04T21:07:20Z",
    "section": "market",
-   "region": "international"
+   "region": "international",
+   "also": [
+    {
+     "source": "富途牛牛",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSzQzWXJDbXhyT05hbWhWbWoxc0pBMVBoZzlSemtjR1Nqa0NYcG5YY2ZIUzRBTkJqSnM2UE5jNWN1TGlUQzUyVkFvanBKMFJEbGJ5UElIMTJyUDFJNU14QXh1cjBtNHpkUkhzSkVzMjJoYWhWWWJCYXRPSUdTRG1ZUVVNZnM5aFllM1liQUt1MXdjRk5P?oc=5"
+    }
+   ]
   },
   {
    "id": "e852a2289174",
@@ -4220,6 +5561,25 @@
    "region": "international"
   },
   {
+   "id": "d1736166e273",
+   "title": "Beyond Smartphones & Appliances! Samsung & LG Eye Humanoid Robot Debuts At CES 2027",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTGtVSlNxMEltcFRJek5xMUFNSjhPTVBmMVQ3WVBFcmM1RnktOEhtcE10WVNiX2FvY0J6cmNpM3VYOFVwQUpORlBkUmV3RnVkS1B2REVQUDZHVnl4Z0E2V1BEcUdEa2prWlZGOGZnX1dPaFRuMzJpQnlrS0IyM0pJa2JkMzFqM0Fqb0lXRDFVREQ5dG9EUFZGSE92Q1dnZXZWMTZNc3BhM2lQTWRTQmEwTVJvNFJ6QdIBuwFBVV95cUxPbjlzT3lPRm5QWWFDcHlWUUZ3UHNJUXJFMFhhZWxiWHJ4M3NKRWd5c1pHQ1FSdlpyZGlyeUcwdWpfdE80bHowejNQcFVMVXdpek5RYWhOOWQ2c3lKRS1ZMi1zUlFoWEtOdTROODdjUG1oRksxSUU3RmtZdnVDS3I3WjNZR2g3Yk00d2xmY0EtRHNudzhlRjVXRXozbTlGdk1KbFNzOWV3Vkx6NkVFNl94a1FmbWo0Z0J4eF9j?oc=5",
+   "source": "Free Press Journal",
+   "source_url": "https://www.freepressjournal.in",
+   "published": "2026-12-04T11:29:33Z",
+   "description": "",
+   "hub": "device",
+   "origin": "google",
+   "image": null,
+   "topics": [],
+   "companies": [
+    "Samsung"
+   ],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "market",
+   "region": "international"
+  },
+  {
    "id": "87079a2deaf1",
    "title": "Debates the impact of generative AI on art and employment in the Canary Islands",
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbzczc1h2S0hhWU9PWUJZT2IybldNRW13Y3dGaUh6SVZzbWFfbWQyNmFnWS0wRWNvUWFzWTF2TG9xcGVrWUlySzRnRGFKcGstbXBKVFdBZ2lGMUxIcnBfWkMtMURMM0xvNFJEU3g0dHdjaFlobklOalItLVByM25uQ0NkVUxYQ1VwNjkxczE5b0MtMkNTQW14c1I0eW94djFUaEFDenc4SUNtY2hSRC1DX0JETW1SOGhWRFpFVzhSakxFeWREbHBWak9LRWI4N0dQNlBpOTQ0QVZSYjRBR2E0NjVn?oc=5",
@@ -4256,6 +5616,23 @@
    "first_seen": "2026-12-04T21:07:20Z",
    "section": "tech",
    "region": "international"
+  },
+  {
+   "id": "cc08421620f5",
+   "title": "5 Companies Control The World’s Chip Supply: Who Are The Biggest Semiconductor Giants?",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOLTYxeVJYSmZCbi1yVVl6UURoMHZfUWpFVTNhb2JvclVWX0FkeXFwRmlaMjRldV9EOVBlQ2g3bmFPTlp0TFFpa1BXQlJWOGs1SEQyNzYySzh2MXZtYzN4eTk3dkpyLVhRVEJWNk9QNkhveXBfOTdOMnVPZ3ZiS05nV1dRSnZuY2tmdDdDc0t0dF84UzFIRXV3UHRPOFVscXdKNTEwUFNNVkdvYkt0dk1zcUZERGVCQ2ZJMUMzZHExbFNlYVJDa0dwTjBRSVJ5NFJLU2JLQ1I2SWptdmJQenp1aE5n0gHnAUFVX3lxTE9zUW0xUXFuNV9TMS1HWjlxU2NrT013Vm1uS3B6M3lPOUxjQ3NWTmY4clk3azdiZTZlSmdhNVpKYmUyWktkQngyMzA5eUphUHQ4T2IyNjFTT0hIa2F4N0I4eXZXb0lMYkJNdjhLeUVzT2pYbVVKdnNpelF4ZkhjNXowcXBkMEp2WjNYYlRXMFhjNnk5aXJOYi1jVmQ1dVU0WWo4cVNDUnVlWnA1ZURJM0Y0amFodFVUd1lHSWZwcVhSZklTTzFuOGcySEU1UDdLSlR3RDRvV0lSa3BBaTZScWRLMld6bkFldw?oc=5",
+   "source": "News18",
+   "source_url": "https://www.news18.com",
+   "published": "2026-12-04T11:21:37Z",
+   "description": "",
+   "hub": "device",
+   "origin": "google",
+   "image": null,
+   "topics": [],
+   "companies": [],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "market",
+   "region": "india"
   },
   {
    "id": "1575002ea3ad",
@@ -4338,6 +5715,25 @@
    "companies": [],
    "first_seen": "2026-12-05T20:48:54Z",
    "section": "tech",
+   "region": "international"
+  },
+  {
+   "id": "69b1f490de43",
+   "title": "Samsung Heavy Archives",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ncnZfSE0yVlk3MEJldjl3c1JYSFFPUVAtWng1T3Rld3MwQnFoQnRpYzFTeFNYSTUzbFpfUmgwTFljUm1xdW9Ual9TODdlcG45UThZYXMyN3BiZw?oc=5",
+   "source": "Semiconductor Engineering",
+   "source_url": "https://semiengineering.com",
+   "published": "2026-12-04T10:45:15Z",
+   "description": "",
+   "hub": "device",
+   "origin": "google",
+   "image": null,
+   "topics": [],
+   "companies": [
+    "Samsung"
+   ],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "general",
    "region": "international"
   },
   {
@@ -4487,9 +5883,9 @@
   {
    "id": "a9c8411b420f",
    "title": "President Trump's Investment Team Buys 2 Ultra-Popular Artificial Intelligence (AI) Stocks",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPd0RvUjNPZmlKM0hsR0J0WTlGM3hDcGFZNnJnZVduaTZOOXF0ZmVmZHNyenBXNS1IUDlrMXlUUzVMUWxNSTJ6Ml92VTE0c0Q2THdiamxRWUFYc2NvVEoxX0hTSXFuWmlpSHlUcTF3TjhaOU5jNVRGQ3E0bUNyaF9qdkVIWnRnNmdDLW9INTYzQ2YzZXdIUng2ZmdCU0pMeGNDQ2V6UDc3NXNiTWhtVm9HQ0tOdk03U205YVM4?oc=5",
-   "source": "Nasdaq",
-   "source_url": "https://www.nasdaq.com",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQYVlSXzFiMnlWVV9OM1A0NGs0QTRtSUlpNkowQlpudGhaWkJldkJIVEZaanhRaTlSaDF3Yldvb09GRFgwZ0NtQ1FxdDZkZUhWbXluZXExOXNQS2xyZDU5aWtBb0pBYjZ3YjN3bWJtaUZ5NnRJSDBidFgxZE1pUWU3WFdzS1prRm5zTDJSVkZhcmFiZmZfUnhJWDVTMnk4TWF3WjdvVTQtUlFGWXhrNmJHVnFWSGJkQ19fWjZMRjZXbmFxMnFoeVozaWd4b1RFSkxtT051SWdralhja0RVMUdJYzJTaTFZUzcwYTJOM2JNUWhDa3oxQTVXUkZ3SnpST0M4ZG53?oc=5",
+   "source": "The Globe and Mail",
+   "source_url": "https://www.theglobeandmail.com",
    "published": "2026-12-04T10:17:00Z",
    "description": "",
    "hub": "ai",
@@ -4542,6 +5938,25 @@
    "region": "international"
   },
   {
+   "id": "d02b5f6427b6",
+   "title": "Insilico and Hansa Biopharma Team up to Design Therapeutic Enzymes with AI",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOM2VRY0FOeWJqRGc5RjR3SkpaVEkxeXJuWHJqZnRZcXFzQ1IteVp3VllxVlNrTUhGdDI0SnVmWDB4NHBUeHpkc2prT0Z1bW55WnZXTVJnaXZvc0gwNGZFNnNVMk9FYnNxM0tPcHhGRjFVTUpLWGdUaHBEYkZ2d3drZm9Ud0tMbk9BUTRvS3dDVGc0Zw?oc=5",
+   "source": "Briefs Finance",
+   "source_url": "https://www.briefs.co",
+   "published": "2026-12-04T10:02:00Z",
+   "description": "",
+   "hub": "ai",
+   "origin": "google",
+   "image": null,
+   "topics": [
+    "ai-general"
+   ],
+   "companies": [],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "general",
+   "region": "international"
+  },
+  {
    "id": "0fe8cae183fd",
    "title": "IBM Sub-1nm Chip: 100 Billion Transistors in a Fingernail",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9femh0RkNRVDlaMnF5aWI3bjRzMGljdHR0dS05UDhjdzNkb1dNeW1KNXBjbmVQSXIteEVKRlRXSmQ1dTNCNTd4bzIwZlAtLVJtbWVZaXFVNUdzd21QSE1nQVpJQ25tMzBIVXVZR2VsSHI1TV82a2xVdTNmbw?oc=5",
@@ -4578,12 +5993,12 @@
    "region": "international"
   },
   {
-   "id": "e0cc818cda3c",
-   "title": "Qualcomm AI Coprocessor for Phones Coming at MWC 2027",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbXhBWlZhdTdiZXo3NmNDOUgtRlJZWTRkTlE3WHc5SW45d2x3VjVEb3VDTUlITmJnSWgtNUQ3RVlHSUIwLTZDcXdRQmZkVWM4Y1pjd2c2cmV4dUpkcG9pdGdnQnluVjNlOUJHTFlZQ1FwXzBpSC10NzRkczNDQWZUVw?oc=5",
-   "source": "Talk Android",
-   "source_url": "https://www.talkandroid.com",
-   "published": "2026-12-04T09:38:51Z",
+   "id": "e8130767b769",
+   "title": "Encryption emergency: Tech giants accelerate quantum-safe security transition as AI advances",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSGRLbDhqMUVXaEt3Q0tiMC0yVk95eVJFMVRWaEFmekUyQWV2VkNSVlJHVEhZc0NGeFdpZkVWdDJRQTh3bTlqWkxsbUw0MEgwRzl5SUFiSWx5N0M5YUItSnhwaTZuQnNjTWpmdmdtOXNsaHplRXgzWDA3Y2NETi1yQS00OHc5RWRzaUV1RFJ5WWNsRmN2NmNrOFVqRmp4UUZVVl8yalI0RFAtM3pvUWhMVkxMakl5YXQtbEtlRHdLS3pNUWRSODRUQUtMWWUxdGRO?oc=5",
+   "source": "Intelligent CISO",
+   "source_url": "https://www.intelligentciso.com",
+   "published": "2026-12-04T09:38:20Z",
    "description": "",
    "hub": "ai",
    "origin": "google",
@@ -4592,8 +6007,8 @@
     "ai-general"
    ],
    "companies": [],
-   "first_seen": "2026-12-05T20:48:54Z",
-   "section": "market",
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "general",
    "region": "international"
   },
   {
@@ -4700,9 +6115,9 @@
   {
    "id": "26bab9b0f658",
    "title": "MiPhi Semiconductors Takes India’s AI and Enterprise Storage Capabilities to the Global Stage at GITEX Global 2026",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPU251TkxsVWZ4aXVLRE55ejJSTkNqZldRN2gzMkU0aGhMQzREc2c4V0NhajhZMzF6YlZSSXF1YXRnUDRVYXkwMXBoTkxzajd4TFFKeHJoN3lwdjVCQmJlakpvRGp4VFc3MVpPV2ZCTktSNVVBajB5Y29YWERtOWVxVnlTendPYkdaOWlwZUhSY1pERnRrYjBVSzNiNTJ1VDZaaVN0WEFQdDdpcW9ndFh5R2dMQ3dnUGh0T0FCNGVQMXNEaEZ0Y2swZ054d3NKRE9TakZ2MFl0RjlORjBoWHZucVdFaER2c0E?oc=5",
-   "source": "Passionate In Marketing",
-   "source_url": "https://www.passionateinmarketing.com",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOODFWYk12QS1HY0l6dHVPSHpEZW1KUGoxUlhGdEpVUjZWWl9wMDdWN3NUbXBsRUl6bkdnbklsR3NWMzYwRnFoYS1CMG5OZVNZR0tacHRwTFNKQjQ1WEl4TWNqWE1SX1Jid3VTV045M05pM0lGWTZmdFpjNFd6dHFOb2ZyYWFxUkRmc2lyaEpMUTV2Ml9BbEc1YWtVWThXWWh1cTJXSjJxamF3eUdZRUVFRERLWDFNYkxwQWQwTE5KN1pYTnIyZnV0aW1pa0lTNTBRRGdpM0hrcTU?oc=5",
+   "source": "AiThority",
+   "source_url": "https://aithority.com",
    "published": "2026-12-04T09:18:31Z",
    "description": "",
    "hub": "device",
@@ -5180,6 +6595,25 @@
    "region": "international"
   },
   {
+   "id": "54afb059e6f0",
+   "title": "Birthday moment for PM Modi at SEMICON India 2026",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNR1lwenZwT3AtWnp4bE9WODhyZF85dWN3NC1VcThaOElHLVBGc2FTdFo0dDhsTkQxdWhlVFhQYTF6X0FMVko2anlTczJxUVc3a3phSHZXZmM3U0ZJLWNtMU9pMkRsRUlOX1hlSXVYUllxR2I2QjJ1VUVhVjhQMlM3RA?oc=5",
+   "source": "DD News",
+   "source_url": "https://ddnews.gov.in",
+   "published": "2026-12-04T08:02:08Z",
+   "description": "",
+   "hub": "device",
+   "origin": "google",
+   "image": null,
+   "topics": [
+    "industry"
+   ],
+   "companies": [],
+   "first_seen": "2026-12-06T07:53:36Z",
+   "section": "general",
+   "region": "india"
+  },
+  {
    "id": "5566855f5ae2",
    "title": "Chip Industry Week In Review",
    "url": "https://semiengineering.com/chip-industry-week-in-review-166/",
@@ -5261,6 +6695,23 @@
    ],
    "companies": [],
    "first_seen": "2026-12-05T20:48:54Z",
+   "section": "tech",
+   "region": "international"
+  },
+  {
+   "id": "368e6b7fa4a9",
+   "title": "Vivo V80 vs OPPO Reno16 Pro: OPPO Packs a Faster Chip Into a Smaller Phone, and Vivo Charges Less for It",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5GZ3hqOFVCMmJvQ2RMR0tWQWhoV0thR1I5QkpkUHNmc3UwbjA5UWttdjFSc3Bya2Z2d01GaU5BU3NQVl9NNEdyRGp0U2pUc0JCNENtTGtyLXVuZGpuNWc?oc=5",
+   "source": "Memeburn",
+   "source_url": "https://memeburn.com",
+   "published": "2026-12-04T08:00:00Z",
+   "description": "",
+   "hub": "device",
+   "origin": "google",
+   "image": null,
+   "topics": [],
+   "companies": [],
+   "first_seen": "2026-12-06T07:53:36Z",
    "section": "tech",
    "region": "international"
   },
@@ -5632,6 +7083,10 @@
    "section": "tech",
    "region": "international",
    "also": [
+    {
+     "source": "India's News.Net",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOaUhpS0ZYcUtoOExlTW9ZX1FKRXBUOVNOdWlXZGF1YnpxSXJZdXdJMklZUlhSMkFGVDJBR1V6UGhxbWVUUGZ4Y21Uc0JrYWx2TmNwT2JvdjdodllENm5ITnV6MWVOay1GUTZ1NHh4ejRkMURCd2JteUVaaE5sRVJ2bGxUV29LRDhyQy1WandxQUdlRUxOWEJJcy1Wc0lodDIyTFIzcE9UcWtBQTFGa0lzMGhQWkE0S0lvaTZZVlZmQzlqX2pvVGcwVmg4SkFPUW1uX0ZnTW0zT1FDMGllaHkwY0wwSWxvSHVC?oc=5"
+    },
     {
      "source": "Big News Network.com",
      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNX2ZRQW50T2ZxcWs1ZVlsWDhTTUNKQUoxYlVva25tRkh4eUktQ1NuejlISXZsQXNVMjNKWHpLWTFUZzNyQTV3emFHWUdwSHU2OHhTZS1UM3hjUkk2Y1hJX3k5YVVWbzVsYmNqM3p1NUw5eVA5VWdoc3FZVWxzd1NTbnBtWTd0RkYtRnpjLWwwSE5NdHFHUVFXa2k2MnlKeU1sT1dwUlhvYzRGOVNqcHJyRTRLZml5V2wweGc1TkJ5NG5HZFZqeGd1V2FHTGEzT25YQUR4aVAxRzYxRFNNSFVMaHdPckJqWFlySUtDcUJn?oc=5"
@@ -6804,8 +8259,8 @@
    "image": null,
    "topics": [],
    "companies": [
-    "SK hynix",
-    "Samsung"
+    "Samsung",
+    "SK hynix"
    ],
    "first_seen": "2026-12-04T01:16:43Z",
    "section": "market",
@@ -40215,1926 +41670,6 @@
    "companies": [
     "Kioxia",
     "Nvidia"
-   ],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "general",
-   "region": "international"
-  },
-  {
-   "id": "c0056e03d4f4",
-   "title": "AI Data Center Market to Reach USD 2,548.7 Billion by 2032",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQekxvRHIyWWhwMHAyVDRHSG1fU0xwRllFSHFnejJDUmVTQlBmLS0ySjlWQ2FKb1VCaW1mYl94Q21YdEpxQTNiRUwzSlpuTGJsdU9EcXdHeW5OWklaWkxUeE5seDZrazhXcG03ZGQ0a21GcnBQQ2NwcDBtYzcxZUhONFVVcE1OTzMtX0FIOUw4MDN1cWxJTVhORHBB?oc=5",
-   "source": "openPR.com",
-   "source_url": "https://www.openpr.com",
-   "published": "2026-11-26T07:53:19Z",
-   "description": "",
-   "hub": "ai",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "ai-general"
-   ],
-   "companies": [],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "market",
-   "region": "international"
-  },
-  {
-   "id": "06eb57c99242",
-   "title": "Memory chips are in short supply, but U.S. 'overproduction' pressure puts Samsung and SK hynix on alert",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wbkZ5bjgyTm1YZkVaSDNVUjIwTTFhX3U0UlRYczhCVzZ4WFc4UXNtYmpBUVlDQ21SNXU1N3ZuR0RjUVpJR19xRE45V1JsTUl5d0FkYnJGOF9JSnBDQXprdVFPRkp1OHdsR2dYQkUwa24?oc=5",
-   "source": "머니투데이",
-   "source_url": "https://www.mt.co.kr",
-   "published": "2026-11-26T07:50:00Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [],
-   "companies": [
-    "Samsung",
-    "SK hynix"
-   ],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "market",
-   "region": "international",
-   "also": []
-  },
-  {
-   "id": "c0340a843d86",
-   "title": "Chips, SK Hynix and AI boom: Why South Korea’s ‘divorce of the century’ making headlines",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQOFl4MlB1ZUFKZHJialFFUFhnWEVISTB5WW9uNUVqSy01clZ0RWV5czRBNnpUV0pyUWdDdmxHcFg3LUYwSlh1ejVXZEdxWU9hT2xwVWJJT1RFVEdXNXY2SWdGOHUzYXFPZUJMa1BRZUFBZlJ5YmxTb1dQRHd6MXJUMGFSRV8wOWR2Snd1eThOZm1DU3ZKQzZ2STFMSmVlUDZzUmI1SS1CVE1ENG1YdUxsaU1NMTBuV1dZUllwNE5WaDVrVWo5U3VsNkJrblBnNTBkdVprcExEal9OQVpQYWktWmc3bFUzODlab015NFJOWThfM3d4aUFnNtIB_gFBVV95cUxQc3ZpeHh1UnY5ZXNHdXNFellGcjhfZGM3R2x1am0wR0lCX1FPaFlHUExUTW12dHFOeVBwcENraHJPTV9SUTVmTW04SkJVV09USURCTDIzS2RjRWxLNDJOdnl3c1J0OEREeWV2bm9GQUhmV2VJMTRtNUE4OVRpcU16YUZ1WWx4bGtOOGhWcGJDdVQtQ1RqTS1rWDZIU0YzSjl3UThZNjVCanpiSk9laFRja0tqUkxOTkhqNVF1TW1rSTExVTlIMEZETUtXRHBZcEFScy12S0JXTXBTTEU2SzRRN0pnY2FpNFRObFBROVREdmlIcU9qYW1wQ1Vsb0ctUQ?oc=5",
-   "source": "Moneycontrol.com",
-   "source_url": "https://www.moneycontrol.com",
-   "published": "2026-11-26T07:32:12Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [],
-   "companies": [
-    "SK hynix"
-   ],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "market",
-   "region": "india"
-  },
-  {
-   "id": "40f083f16a78",
-   "title": "SK hynix VP who led HBM development named IEEE fellow",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1RSkd3eHBFYkd1TjV1bEduSkREU2J0ODBVQjRfX3RPd3NpMFZLNnFscVZUZnZ0cGc1Mmp2eEdvOTVodW5fYlpqQjB4aGo5Y3dwWmFUMUxZbw?oc=5",
-   "source": "헤럴드경제",
-   "source_url": "https://mbiz.heraldcorp.com",
-   "published": "2026-11-26T07:24:36Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "dram"
-   ],
-   "companies": [
-    "SK hynix"
-   ],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "tech",
-   "region": "international"
-  },
-  {
-   "id": "6ab8e67f0316",
-   "title": "“Targeting a Niche in the South Korea-Led HBM Market,” Kioxia Teams Up With NVIDIA",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wX1BiLXA0MDIwVngzaGhNa01qLXZFNnFJRlg5YWw1cDFZWmt5dmFiWXFqZUFkSzdPZnFET1J1S2FOVWViM0hzSHBwdGdVSGExREJENlFCNnE?oc=5",
-   "source": "파이낸셜뉴스",
-   "source_url": "https://en.fnnews.com",
-   "published": "2026-11-26T07:20:39Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "dram",
-    "nand"
-   ],
-   "companies": [
-    "Kioxia",
-    "Nvidia"
-   ],
-   "first_seen": "2026-11-26T21:50:28Z",
-   "section": "general",
-   "region": "international"
-  },
-  {
-   "id": "c45109c3589f",
-   "title": "US AI Chip Export Rules Spare India, MeitY Says",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeHQxa1BZZmFSYm1LVWJvZlhxblFiRXVVendfMDRHVmRjT2k4UzM5Mjh0M2IzQXNYS3F1YkJXLVFMbGl6TnJsSGktQlVrOXhGS1Y1clRORE9hYWlVLV9EdEhXaGlJay1TTGZpMjdPLVFrOWtBU3FHQzlsTko0OUw1OWVWcGtQSE1MSWRqVk5nOFNMVzYyTEFhcw?oc=5",
-   "source": "CASRAI",
-   "source_url": "https://casrai.org",
-   "published": "2026-11-26T07:07:49Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [],
-   "companies": [],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "general",
-   "region": "india"
-  },
-  {
-   "id": "d9f98a854fb0",
-   "title": "Chips are moving from merely serving industries to actively defining and shaping them: MeitY JS",
-   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPTklKTVFOeXpiU3hWWEdPVThYeGdSYTY3NFkxejdGLTRGcmhPZ0N4dFNGb2E4RC1zNXo3OTdKZVJpUXJBSDcxSzNsQUtxbVBMaFFHTkw0Z0RrWDI4SW0yaks3Y0xacUJWMDJSSW02ckVFZDlVOXV6a3pJLXF4UGd3RWZhb1FjUFVJWjUyLWpUeU5Ec0xCM2hnSFdhSzdVTzJoeDN1TFM0OWE2bWlHaVZSWGtsMHBRZmhBR0JlUUt4cVRaY0VpVmU5NkpkaXRScG9JWG5YbHkyTGhBTlFiU3NSWmo1U0pIUXhmQmVfZWw1T1pJR1o0d1I4OUJfUkRvU2I0YjVF0gGIAkFVX3lxTE91T21DMGZTRDlMU0JvZ3pmbVRwU2lDc29Hb2pRclZ3WkkzdEg4ZVl6VFhyazhMZTZXaWo2bTVUbkpzOHRPbXpZeWpNbE5qM3Bpa2w3Y05EOVpsV3Exb1pqY3RIb1ExN2VLbjF0UjN2WUt2aUppaXFkQ1ZxQ1MtNVpBRnVZWEJqMmtiNGtJNm9sb0Zja2YyUFZPb0VvMUtPdXRjelowZGFvQmI2OWFIN21Hc0FuaXVqOFptQUpHemtoYkt0cnlrMzlteG5ZbWZuaFQydzRFR1BtTkhYRENBc1NxbzJuTVF3VjZIUldzY1p4SFpMeDRCblZoRlNuak00LWlXOC1VOWZ0bA?oc=5",
-   "source": "electronics.economictimes.indiatimes.com",
-   "source_url": "https://electronics.economictimes.indiatimes.com",
-   "published": "2026-11-26T07:07:30Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [],
-   "companies": [],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "general",
-   "region": "india",
-   "also": []
-  },
-  {
-   "id": "1e2dc3047e1b",
-   "title": "Intel's Razor Lake-AX Sample Surfaces With Four On-Package DRAM Slots",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SRDgwQjZTMVVQVEQzSjJYQU1pUnVINnp2ZmdhMW91dzRwSzl1U2ZCd1BIajdwY0x1YjltSW9tM1MzMTJYQjRnZVYwUHd3azYyVXpMaW1ZTGF1RU9Hb05LU2RoYWNkU1AxbmEtYzk2bnZLV3hhYUE?oc=5",
-   "source": "BigGo Finance",
-   "source_url": "https://finance.biggo.com",
-   "published": "2026-11-26T07:05:00Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "dram"
-   ],
-   "companies": [
-    "Intel"
-   ],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "tech",
-   "region": "international"
-  },
-  {
-   "id": "d9fe0f9a09c3",
-   "title": "Japan, South Korea Stocks Pare Gains, Kospi Closes Up 0.29%; Kioxia Surges Over 12% With Nvidia",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMVREN1Bkc1FtdTl4OG1KRloyRU5haDhDUUJIMl9pRldwbzBMb3NvV2JtenRTS2VYTnVXdmpOTFhpQWMxZDlMRzVHRTItMnJBYVdIaGNrT3FUaG45ZkVTaVliQlpXLW5SZ1dKTElmN09yTHZnSFdCM3FFME4yUHRTNHloVUJmWnZObFpYazVQQlFVVEY0MG1UNmZMQ2xYSmlLMVN4eEZHUFVnQzItMUJUVUJmb3NBemtrcEpxSnhON3lGV1BmVnVyYjFJcG5uN1Vab1JxNWxB?oc=5",
-   "source": "TradingKey",
-   "source_url": "https://www.tradingkey.com",
-   "published": "2026-11-26T07:02:41Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "nand"
-   ],
-   "companies": [
-    "Kioxia",
-    "Nvidia"
-   ],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "market",
-   "region": "international"
-  },
-  {
-   "id": "20bc2418ae58",
-   "title": "Industrial AI Provider Protex AI Launches New Certification to Empower Safety and Operations Leaders with Site Intelligence",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUGtIR193TWxFZEtpRGtQc18wcjhzWi1OaFdnUXFCWkIwLUFaWnVCSE9GZGdIWlRDLTJwdHFWQVZtWTZ1c2JrYnBVbUFGLW5UWWlyeGlBTWQ3bUdDcEVQLS1La2ZBUVlNQmVUT3FnSjdUTVo5UHBQNEExYkxHaDRqZ1A5UjlNQXhzUU9zR0F1S09nZkRhaE03R2wxd3lpTXZIWTNSMVZkWjlHR2ZXYU5FbmpINzV6Ny05eTVwMWhPaXd2TTJBMkZONmFEb2VzbmFQQnozd1U1VWZkTDJ2SGhUNFhwQVRnRUxRWnFMbFlhRQ?oc=5",
-   "source": "IT Business Net",
-   "source_url": "https://itbusinessnet.com",
-   "published": "2026-11-26T07:02:39Z",
-   "description": "",
-   "hub": "ai",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "ai-general"
-   ],
-   "companies": [],
-   "first_seen": "2026-11-27T21:34:29Z",
-   "section": "tech",
-   "region": "international"
-  },
-  {
-   "id": "fa3444cccf96",
-   "title": "AI Solves Riemann Hypothesis: Math Crisis Erupts",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbTlfU0NMWkQxRjAwM2dFRy1lNDRiVnJqZkN3MkgyZkxoWmlCbzBqczlhUGFpVEwtdjd1SWUzSGMwRDN0SUg0ZFk1YTFEUDVDdm51bEpMNVBQZEhBb0hnV2ZzdjEySzAxdHQ2X2pTY3lGYjY5b3JVVU1rQWNvVkF2MlBrRHhMSFN4OXhMSjJWeTZ3eVFQanQ0Y2x2NXlEdjZPR0poSkEwLUFPRGdIQW1VVjVGdw?oc=5",
-   "source": "Daily Beirut",
-   "source_url": "https://dailybeirut.com",
-   "published": "2026-11-26T06:56:34Z",
-   "description": "",
-   "hub": "ai",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "ai-general"
-   ],
-   "companies": [],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "general",
-   "region": "international"
-  },
-  {
-   "id": "853cd6db0ea0",
-   "title": "Japan's NAND flash company Kioxia has joined hands with U.S. Nvidia to demonstrate that it uses high..",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1Zi0wZGdCeS05cjR6cXhPLUdKV0FMcVc3TjVaNUFLQ3VIS0x3WFotY3EyUUdiZGlkUGRoODlpNG5STm5Ua3VNRW5BZ3dlbUE?oc=5",
-   "source": "매일경제",
-   "source_url": "https://www.mk.co.kr",
-   "published": "2026-11-26T06:52:46Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "nand"
-   ],
-   "companies": [
-    "Kioxia",
-    "Nvidia"
-   ],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "tech",
-   "region": "international"
-  },
-  {
-   "id": "708bd3947586",
-   "title": "Top 6 Semiconductor Stocks In India To Invest In November 2026",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1xOFhuZnFYcWNxdFVkbTdpbDdGSWtwcDVBSTZBbWpFYWdZVHBDVFRXOWtFb25GMnJwUjc3aFN3djc3TWNad190YzctNFpwR2FqMkFaU2F1c1hiZ1piR2h3cUNFNGZMM20xVGtOM3ZqVGVudElTRzM0?oc=5",
-   "source": "Samco",
-   "source_url": "https://www.samco.in",
-   "published": "2026-11-26T06:51:03Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [],
-   "companies": [],
-   "first_seen": "2026-11-27T08:52:06Z",
-   "section": "market",
-   "region": "india"
-  },
-  {
-   "id": "c719b8b53398",
-   "title": "Intel \"Razor Lake-AX\" MoP Chip Pictured with Four LP5X Memory Pads, Memory Not Included",
-   "url": "https://www.techpowerup.com/355230/intel-razor-lake-ax-mop-chip-pictured-with-four-lp5x-memory-pads-memory-not-included",
-   "source": "TechPowerUp",
-   "source_url": null,
-   "published": "2026-11-26T06:42:09Z",
-   "description": "Intel is readying the Core Ultra \"Razor Lake-AX\" halo-segment mobile processor to compete with the likes of AMD's Ryzen AI MAX 400 \"Gorgon Halo\" and NVIDIA RTX Spark N1X processors. Pictures of this processor/package leaked to the web. The processor features a memory-on-package (MoP) design resembling the Core Ultra 200V \"Lunar Lake,\" but with a key difference. While Intel sourced LPDDR5X memory from DRAM vendors and integrated it into the package for \"Lunar Lake,\" the company plans to change the way this processor is sold, guarding itself against volatility in the memory supply-chain,…",
-   "hub": "device",
-   "origin": "feed",
-   "image": "https://www.techpowerup.com/img/ZAVRvgVWMgsDu7QU.jpg",
-   "topics": [
-    "dram"
-   ],
-   "companies": [
-    "Intel",
-    "Nvidia",
-    "AMD"
-   ],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "market",
-   "region": "international"
-  },
-  {
-   "id": "fad586c5bfaf",
-   "title": "Huawei's new HBM memory doubles the interface width, aiming to challenge Samsung and SK Hynix",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTEhPZ2dnZXFyWHQwOXJUOXVkcHNJcWE0NEt0amU4UllHNjZrWDBqRlJDUE1Nc2o0aEZGeXEzMnREak5DcHg1Nm9hYXo0NlFxRkFIV2tEZzY4R3ZENTNodFA1R3FzamxUYmR5ODBidzNBRlNicGktc19HTkVacUhFQ2l3M1Nqek5lZ05JaWx2bnRWcG8tVTIxeFROeFpYdk15YUpKN2hDYkVYUXFDVWxsVFdTb0NiSGl0Zy10ag?oc=5",
-   "source": "KuCoin",
-   "source_url": "https://www.kucoin.com",
-   "published": "2026-11-26T06:35:39Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "dram"
-   ],
-   "companies": [
-    "Samsung",
-    "SK hynix"
-   ],
-   "first_seen": "2026-11-27T21:34:29Z",
-   "section": "general",
-   "region": "international"
-  },
-  {
-   "id": "5fd3a77d996e",
-   "title": "MU, SNDK, SKHY Jump As Nvidia Tests Kioxia Memory Fix — Analyst Presses Memory Giants For ‘Massive’ Buybacks",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTnZkQXk4VGxKb3BMQ2RkX3BhZVdVRzJrRWFsaEhjQi0tdDV5ZmNIVWE2X0JtUXlFLTZBTXN2TkV1Z2Z6NU5CNU1MSmkyb3NCeTVTZ0hqekw0VWQ5dHMzemxyQjZWV2JaVEJtdEpRVnNELTh0YXN3R2lrVGlMcjBDazZNa241YzVjUi0wbVluWW5hSFU?oc=5",
-   "source": "Yahoo Finance",
-   "source_url": "https://finance.yahoo.com",
-   "published": "2026-11-26T06:30:00Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "nand"
-   ],
-   "companies": [
-    "Kioxia",
-    "Nvidia"
-   ],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "market",
-   "region": "international"
-  },
-  {
-   "id": "71372d4c215e",
-   "title": "Huawei Develops Custom HBM with 5-Layer Hybrid Bonding, Challenging Samsung and SK Hynix",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5McXJBVWxlVUNRcjJFQVEzU3dRalU5N093eGo3bm5ycFRpOTFBMUxTZ2Y4VVk0OFJKN0c2a3RQU2syR0lfcE5xZVZSZml2VXlsbHFEY1YzR0h4OHRGMVJfbm1VYUVVYlgtaFJKMHZaNEpWOUZQaGc?oc=5",
-   "source": "BigGo Finance",
-   "source_url": "https://finance.biggo.com",
-   "published": "2026-11-26T06:25:00Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "dram",
-    "packaging"
-   ],
-   "companies": [
-    "Samsung",
-    "SK hynix"
-   ],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "tech",
-   "region": "international"
-  },
-  {
-   "id": "d6124e505945",
-   "title": "Micron shares plunge 15% in 2 days on AI and memory price concerns",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9WR3RkalBrWGlDM1M2RzE3Y01xSXNPczZWY1hTUWlvQUpoLUwwOXNtMm9vbG9WckNFQlNTOHZ6UEZmNV9ucDlyaEpHX2VGbGFCUkFmbXFSbkxUd0NkaTdodXdCbWIxYVRXMDJFOWFoSkQ2YWN6RTVsb0pR0gGOAUFVX3lxTFBWcUhiSFVGeWhMZTdJcjVlRzJyZWU2UFdfYmhqM0c3cENUU2k0bC1qT19Ya1VqcHJ1RmlZWExic2Y4b1IwQUxVNmpFNDU0cG5KX0hVZjRMWFM2N2RmZjhRUUNXaGthNHlkTEFnZGxoSlBzSWY3MTcxalNTNTJyU2F5Z3h4bWhKWGt1NExpQXc?oc=5",
-   "source": "Chosunbiz",
-   "source_url": "https://biz.chosun.com",
-   "published": "2026-11-26T06:21:00Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [],
-   "companies": [
-    "Micron"
-   ],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "market",
-   "region": "international"
-  },
-  {
-   "id": "ad55597d75a7",
-   "title": "Samsung and Hynix adopt YMTC’s Xtacking technology",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMUdSV0lQbWNsVkJqODAxLWhTNFBsTkc0RG5nR2hpRFVPTlhFRjJETUVBclZUaHpxVUJLN25XTmJFejA5RXZMdGJoeUZIakRsQkZrbkJLZzZHSjB0YkVCZE9JUk5JRE85NERYT18yZzFoSkVyNnNIRmVGU2FKOUZkc2lsUTdSZ0piYVYxb2U3N3RycElGeEhXLXdjdmRqR1BGaUFTb2laalFIdw?oc=5",
-   "source": "Electronics Weekly",
-   "source_url": "https://www.electronicsweekly.com",
-   "published": "2026-11-26T06:19:22Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [],
-   "companies": [
-    "Samsung",
-    "YMTC"
-   ],
-   "first_seen": "2026-11-27T21:34:29Z",
-   "section": "general",
-   "region": "international"
-  },
-  {
-   "id": "d706e9c2619a",
-   "title": "Why Samsung and SK Hynix stock rebound could be a classic bull trap",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQazYyOG9kTjJvTEkwUUx2a3FOSGU3T2V5Q3duaE01ODQ2RWloTGJJUUhlWDhQbWRxbS1lSWpvZkRkemN5Zzh4RjZzUThGeXNFOXpwMFhWbWJTdk04Y0FHVmlfNFhEUnNvVmJHQXdaSjNWUGxrajc4dXI0cjNST2RNYzktRlpFRVNTV2YydXIycDRXM3diSk1ETmR5Si12QnljRUgwc2Q5MlBJektDa1VSMEo0NWR5WVBjbUxWR1JzMklBaElmV1J2NG1YZUM4cUtOVkVyNjVyS3hHNlU?oc=5",
-   "source": "TradingView",
-   "source_url": "https://www.tradingview.com",
-   "published": "2026-11-26T06:13:00Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [],
-   "companies": [
-    "Samsung",
-    "SK hynix"
-   ],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "market",
-   "region": "international"
-  },
-  {
-   "id": "368cc114c782",
-   "title": "Huawei to unveil next-generation AI memory chip in challenge to Samsung and SK Hynix",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbmdCWUxyZExXYWF1RFlHRmJ5YnhubmVadTRhNUgyUlNPVGhCWnFPWks0N3liOWNiUkxCZDhSQU1aQnlJVWY5a0VJQTl4T0otYURjZllRZWZtdUQ1R3ZoaGVGRXlKQUl1OWpSMnpEalY0V1RrSG5FbjFnMzlUcVItQWloeEVXbFRMQ2hlTTQxb2lFd2oxRmlxUXBLS1hOT0l4RFBfdmdfcW5aS0llRXpDcWJMME9UUQ?oc=5",
-   "source": "联合早报",
-   "source_url": "https://www.zaobao.com.sg",
-   "published": "2026-11-26T06:12:11Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [],
-   "companies": [
-    "Samsung",
-    "SK hynix"
-   ],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "tech",
-   "region": "international"
-  },
-  {
-   "id": "9269acc1ea84",
-   "title": "China Memory Orders Cut as US Curbs Remote Chip Access",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRkpYeE4xWV9XOFA3N3Q5WEktOHFVaDJveHVjamxYTjRwRlV1ZC0tLW9vVTJhTDZXbVF0cmtWMmJXSmQ2b202ZGE0b1g1aW1zUW9WbV82VU5CQkF2WWxDRG02YlBoWi1lLU45QnBBLUxJY18weUstM0hkUHRGMFljamNjYUFQVnRqV1g4TQ?oc=5",
-   "source": "Wisevoter",
-   "source_url": "https://wisevoter.com",
-   "published": "2026-11-26T06:10:24Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [],
-   "companies": [],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "general",
-   "region": "international"
-  },
-  {
-   "id": "153d58171347",
-   "title": "Italy keen to contribute to India’s semiconductor ambitions: Ambassador Antonio Bartoli",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPejREUWFvZTlBTWNXNk56QURocElQR3JNa2haak0yRTVpWUtCOHJqWkx0S1VobzV4ZjNEOWtZd1lwVWlLN1ppMjVWUmFMNy1oTHQwUWtneHgwRjY0MjluUWtsT2RScnJHcjh4cnAzQ2FFTjIxN2pYLVZGVWZkdXV2Rm5pajdsQnp1TmN6NHQ5cGgtQnliMnd0ZFRkd3RJVERySXBYa2VrVHd0U25JNi1JSVoyWGtXeW9WelpVTXhEYlBWSVNjUkRVVTNQWTRQVUtMZ0JqM0l1elpJcGV5WnZzVGF3N3F6OUhsdGJKNmpJWkowdUNJVGg2YjJ3QjXSAfwBQVVfeXFMT3o0RFFhb2U5QU1jVzZOekFEaHBJUEdyTWtoWmpNMkU1aVlLQjhyalpMdEtVaG81eGYzRDlrWXdZcFVpSzdaaTI1VlJhTDctaEx0MFFrZ3h4MEY2NDI5blFrbE9kUnJyR3I4eHJwM0NhRU4yMTdqWC1WRlVmZHV1dkZuaWo3bEJ6dU5jejR0OXBoLUJ5YjJ3dGRUZHd0SVREcklwWGtla1R3dFNuSTYtSUlaMlhrV3lvVnpaVU14RGJQVklTY1JEVVUzUFk0UFVLTGdCajNJdXpaSXBleVp2c1RhdzdxejlIbHRiSjZqSVpKMHVDSVRoNmIyd0I1?oc=5",
-   "source": "electronics.economictimes.indiatimes.com",
-   "source_url": "https://electronics.economictimes.indiatimes.com",
-   "published": "2026-11-26T06:06:42Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [],
-   "companies": [],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "general",
-   "region": "india"
-  },
-  {
-   "id": "d7d42ca14425",
-   "title": "China's Huawei Preparing to Unveil New HBM to Rival Samsung, SK Hynix",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zQ25UT1E4Xy0wUzF2RGZ0SHRKNFhXSldkdmxtMExiVFhLTnI3cXFSejFEejJ1dUU4RjBtSnloUmFDY29YREtvaXBFc3dzUDlrOXluaTBNQkliUUxVbjlrWklIODVTLURNOERYalZ3?oc=5",
-   "source": "news.sbs.co.kr",
-   "source_url": "https://news.sbs.co.kr",
-   "published": "2026-11-26T06:05:45Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "dram"
-   ],
-   "companies": [
-    "Samsung",
-    "SK hynix"
-   ],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "tech",
-   "region": "international"
-  },
-  {
-   "id": "6a1e2c6d0757",
-   "title": "GlobalFoundries Invests $10 Million in Cyient Semiconductors at $510 Million Valuation",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOT1NteURDcXRSYWlGanpJQ0M5Y2NISnJ1aGIwNFFIUTlXdTRBOFNiZngxNXRPa1VITXVZX19wU1hoWFZPd1Y3Wk83MDNocWpvZnZrUHdzSFFmcVF1R3Y5R2R2N0dBVjF1ZkhwQXlSUThBNTNZdlJTSGZoQVA2QzEyY2ZOX05ObmhFdzZ5cGtLTHUtSFdNUkQ3Qi0xc05wY0xqYlZ2RzdtLXd3b3RLSjhfbUxwVmsxZjJYa2FFSNIBygFBVV95cUxPYm8zaEdzTnktWGd6YWNWT2VnMEd2Tmxja2dLQ2FyaGtfRFhVOXc5ejdYbXlkVzlVTnpaaHdMOFhvTVpfNXlfX3lBWFk1V3MydWViNGFSMXU1M2JPNE5Md1NjS0U1Z05yanVQQXhNcFF6czV5MWVUU2xvUERJZi0xM0htSFMwaFpvdXJaZGhZS0xaVjdBeTNaYV9tc1hjVlJSRC1RUVBKd0lHZHhGMUFSQzUtaUJlRGFYc1lBUjhRaThqM09GXzRGeXdB?oc=5",
-   "source": "digital terminal",
-   "source_url": "https://digitalterminal.in",
-   "published": "2026-11-26T05:55:50Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [],
-   "companies": [
-    "GlobalFoundries"
-   ],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "market",
-   "region": "international"
-  },
-  {
-   "id": "4290dd3ede9d",
-   "title": "AI labs may be hiding 'bombshell' cryptography breakthroughs, computer scientist warns",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTHpQcHBZRnh4VHp3dzM5clZXNWkzYWM2WGZqV3hHMHkySmxENEZUcVZiVkhrMDFuSmxzRVNfQkZCMTZHZFVJUWZhM3pocC13eUZPZGNvb01uNTJna2M1U2Zfc3FlNVJIbS05UVhXYnNMT3hpSjBVc3BRNkdYSTRhbmxZT3hhZFZ1R3FWRGVXX2J6SGdJcFJmVW9jREZCeDlQbExzV0NRQ1B5NFRGUVU4RzlrUUY2bXR1VzI3aG5sVDl2U3hxdnBxNA?oc=5",
-   "source": "디지털투데이",
-   "source_url": "https://www.digitaltoday.co.kr",
-   "published": "2026-11-26T05:37:44Z",
-   "description": "",
-   "hub": "ai",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "ai-general"
-   ],
-   "companies": [],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "tech",
-   "region": "international"
-  },
-  {
-   "id": "26e4ec14c4b7",
-   "title": "Samsung names new US chip unit chief and reorganizes memory development",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1XWFEtaUp3Y19RUjR0SDNlVVZ1NWwwWmg5WGcxNHg2NGJ5RmRVMEhBYWVWOGJBdlV3cWRleGliQ0hBdjd0NUViVGxReGZjeEtRRXlQUnR2Z2IxRnFRQzVPYkxiOHY2d2NieXFpYkZwU3owajllUmtwMktB0gGOAUFVX3lxTE5TT0xsbzExeW80QXlhNDdvSTVNenZZcS1sNWZMN0lEVm05cFUyTmxhTjg4d2dGcmcwa1NtbVhZVjRGSktfT2JVandKdl9reUJjaDZ0Z0ctRHYtMDJaRER5cnc4MVhhTlpCcUVYdjB0ZXBlU0hkTDV6Q0ItZFFZNlI2TzU5dFExU29VMVdXakE?oc=5",
-   "source": "Chosunbiz",
-   "source_url": "https://biz.chosun.com",
-   "published": "2026-11-26T05:09:00Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [],
-   "companies": [
-    "Samsung"
-   ],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "tech",
-   "region": "international"
-  },
-  {
-   "id": "e9622a7d9c54",
-   "title": "Arup and Schneider Electric partner for AI energy infrastructure software",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYTVkXy1Wb0gtS0hIOVpTVVVoZTRzYWNMQ05ZbnRIZW9Hak55NHNOaWlYLWI1b21vWldjaGtqa3JVVDZlbHZhMmk0c045YldjbXFKcDQ0dEtzZ1lIekpsd1hKekRlQ2ZtR2piWjR2dUxqMnF1d0E2dUJxc0F2TlZEeng2ZzJrOXB0VVpQSFNVNHFwVXhQZ1BRcFl0WE9YZUQ0Nk9OajhGV0FSclR1cmpQREwtcUpDd9IBtgFBVV95cUxOYTVkXy1Wb0gtS0hIOVpTVVVoZTRzYWNMQ05ZbnRIZW9Hak55NHNOaWlYLWI1b21vWldjaGtqa3JVVDZlbHZhMmk0c045YldjbXFKcDQ0dEtzZ1lIekpsd1hKekRlQ2ZtR2piWjR2dUxqMnF1d0E2dUJxc0F2TlZEeng2ZzJrOXB0VVpQSFNVNHFwVXhQZ1BRcFl0WE9YZUQ0Nk9OajhGV0FSclR1cmpQREwtcUpDdw?oc=5",
-   "source": "Consultancy.uk",
-   "source_url": "https://www.consultancy.uk",
-   "published": "2026-11-26T05:03:57Z",
-   "description": "",
-   "hub": "ai",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "ai-general"
-   ],
-   "companies": [],
-   "first_seen": "2026-11-26T21:50:28Z",
-   "section": "general",
-   "region": "international"
-  },
-  {
-   "id": "501ebe695635",
-   "title": "Asian Tech Stocks Rebound: Kioxia, SoftBank, SK hynix Lead Recovery - News and Statistics",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOX19QMlBzS3J5S2dhU0JMYlBaTVc3a05DT0h3dHozNmpkaGpUVGdfTDZJM2g1SWlHMTNpUUNCOW10VW5HeFcxcU05VHJ2NXg2WTF0a2ZwZUV0X1duZHJ0XzhvN0pUQ09QUDY0Ml91UkxvVG9ldll4RmE5N2dfNWhSTkJqNkNCNWtabk1wMExEYzhwRFFRNjh5VUNXWFhHX3YwaEdj?oc=5",
-   "source": "IndexBox",
-   "source_url": "https://www.indexbox.io",
-   "published": "2026-11-26T05:00:40Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "nand"
-   ],
-   "companies": [
-    "SK hynix",
-    "Kioxia"
-   ],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "market",
-   "region": "international"
-  },
-  {
-   "id": "884602e816b2",
-   "title": "Indian firm izmo develops 40 GHz RF semiconductor package",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM2xFc25Ga2I1ZTg3cXBYS2RRcWE1SGN1bXgxOXZKMHQ4aV9yenY2dUFxanp3b1V2SHpkaUIzaG40YWlhWm5DRlhxQ0JDSGdQWUdpWTdMNVcxdU5icFpCNlV3SDBVSWF1NVNVQVFtSmxuamlmR0ItVnlFOE9uNm5xRkp1OTRvWHlBa0RLcTlBN09FVnd6dWpSdQ?oc=5",
-   "source": "Evertiq",
-   "source_url": "https://evertiq.com",
-   "published": "2026-11-26T05:00:00Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "packaging"
-   ],
-   "companies": [],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "tech",
-   "region": "india"
-  },
-  {
-   "id": "0f1e6b95dee2",
-   "title": "Kioxia XL-FLASH Gen 3: 3 µs latency, 70% higher bit density",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdkZ6RUFfb3lGTUpfOXpoQ0ZZS19vQTMweVRqSm1kVHhuUXA5Mk1jLU5rYlpzdnBTVlJJM2tCLWJTZlY4aGJ0SXhGdV9ldWQtWXA1VHRETkNTRWhnUFd0NXExaXJvbEY3cTI5dmxFOUlIRTJ4TVJDeDVuNnlvaF9xSEx6T0VsNS1YU0ZzdnFSa09tVVZwN0k4d2JyVThhQkZ1WGtBVUI3VGZVeTBNMWFlOS10QjZfVTd0?oc=5",
-   "source": "igor´sLAB",
-   "source_url": "https://www.igorslab.de",
-   "published": "2026-11-26T05:00:00Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "nand"
-   ],
-   "companies": [
-    "Kioxia"
-   ],
-   "first_seen": "2026-11-27T21:34:29Z",
-   "section": "tech",
-   "region": "international"
-  },
-  {
-   "id": "882c5bc5754a",
-   "title": "Tata Electronics reportedly opens talks with contractors for phase 2 of Assam chip packaging plant",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd3N3TW5JY0EyQzBwUXdJWFZYVW9EaHZibjNxQ2RWdTVHbnd5aXFTLW9xbFZIakFZMlFISnNWXzROM0N3Vk1XdFA3T1k2UzBVcW91OGZhbnk2RXdrYWFKTng3cmtEOGFXbFBTQzRYdEc3RzZuU2EzTDBvVVo1Rmtfa3ZqV3BSNkxDM3BhOFZacGdYZUx5QVZtR3hNakNBMi1NNmJ2X0dn?oc=5",
-   "source": "digitimes",
-   "source_url": "https://www.digitimes.com",
-   "published": "2026-11-26T04:51:49Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "industry"
-   ],
-   "companies": [
-    "Tata Electronics"
-   ],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "tech",
-   "region": "india"
-  },
-  {
-   "id": "0cadb007e4e2",
-   "title": "AI could threaten Bitcoin’s cryptography before quantum computers do",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPakIzOF9lTElRc21xckI0U0RleWVmTjNyUU51dzVUMnJzZlpNell4cmZZVDY4WGVxTHI5cEZ2TGlaU1RPMEdVZXB5TVdhSmVZRFkzYnNrZDhaSTFiOFU2MzVnU0ppMDhWNDRJa2JnNklFcnNpU0tEUU9lZElhR0ZXV1Jta3dhZkprWmdSamlLVllTZw?oc=5",
-   "source": "Crypto News",
-   "source_url": "https://crypto.news",
-   "published": "2026-11-26T04:42:00Z",
-   "description": "",
-   "hub": "ai",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "ai-general"
-   ],
-   "companies": [],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "also": [
-    {
-     "source": "Analytics Insight",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdF9HZ3VPTkJXSG9JUlNzY19FR2JRNUhKaE9DR3hqMXhhSkxoNE5JUVUtaU1vcTBBaUY0cEdoYzRIYnNWS2ZyLWVXZ0FBSU5UaF9tR18zYVFrTXh6VzQxS2xDYUE4MnlEWWZ4YVpNc3poZlJuRTdLS3ljbU5neUt5R2o0NUI5NkpLR05SbWI3cUh6TW5fLURHbGtIM3o2LUVfMGlmMUxOckRPRURJZHEyStIBvgFBVV95cUxNdUo0Ylc4WGRJaU9pOV8wVW81X1ZzMVAzYWFwYUExVXd4bXIxU2FLVjBBQlo5S0pfQWMtUGlwQkNoZGdGYlNyRmJ3V0IzRGJKdmdJaU1jRWZYRnBsZVBrT1IwOWlTbF9hWDJ0WGxLQW5CZ0pfYWhScVlySGRoSzl3Y0VNeG9vMVZ2dFlFQUFUM1FHQ0NnUmpJek9OWW1waWpjMnNyLUJKNlQ3QVVhSkZxUnlFay1VS1FySVJCbi1B?oc=5"
-    }
-   ],
-   "section": "general",
-   "region": "international"
-  },
-  {
-   "id": "0812088b141b",
-   "title": "KIOXIA GP2 Series SSD Delivers New Levels of Performance for GPU Memory Expansion",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5kU1N3OEZES18tM25OcXloeTA3cmdBOWJDRlpYN0FOejZ0d2FwTmNYTGFFY2ZiMVhHSm56aWt2TWhlUERUZ3dHWU9yVW1NQjJQb09LMmlvOA?oc=5",
-   "source": "jiji press",
-   "source_url": "https://jen.jiji.com",
-   "published": "2026-11-26T04:30:00Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "nand"
-   ],
-   "companies": [
-    "Kioxia"
-   ],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "market",
-   "region": "international"
-  },
-  {
-   "id": "b28d939df8a7",
-   "title": "US warns of memory glut as Samsung, SK Hynix expand",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNlhzZEJKZ3pkbnpFOVVZOG56UzQ5QjRVUDhBRkFyS1dvS1ZRSDFkdUFBb2hXczA5RlNOUW9kTzhPMEQ0ekJwemJhUTFFakdCTko2X0xoOVNxaUZZVF9RYjNqQzctUHQ1RnJCa3FFYUdaRDVOYmtCLTVGZ1RxNzNoWW0xQThnbWxYcWQ2MHd0VE1oSFZsdklNdU93MA?oc=5",
-   "source": "digitimes",
-   "source_url": "https://www.digitimes.com",
-   "published": "2026-11-26T04:29:11Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [],
-   "companies": [
-    "Samsung",
-    "SK hynix"
-   ],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "market",
-   "region": "international"
-  },
-  {
-   "id": "e9433d04a480",
-   "title": "China’s domestic AI chip output could rise nearly sixfold by 2030, UBS says",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UeDdOU2ZVbmRoTGozejVmdHBLU1JVOFBsaGxTNXZHeERpZ09ZeWVObU8tZzZoSzlFakZOSUxtQy00d0t5c3ZBdkVjTi1pQjNqYkRvdklPbUlMOTlpNGM3NTl6MHUwcE9Cdjc5bWE2TTVZb0E?oc=5",
-   "source": "Crypto Briefing",
-   "source_url": "https://cryptobriefing.com",
-   "published": "2026-11-26T04:28:29Z",
-   "description": "",
-   "hub": "ai",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "ai-hardware",
-    "ai-general"
-   ],
-   "companies": [],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "market",
-   "region": "international"
-  },
-  {
-   "id": "d5b4a4c4e108",
-   "title": "Huawei teases next-gen AI memory chip to take on Samsung, Hynix",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZDFOZlpQQ2xKSHBIYXpTckViN3hYcTg4ZklLdEsxa0xBa0JnUzNwQWZqVnUwdUpNVjd6eDVEejRWUGFkWnNvTmd4ZGVfQkVaS29mMVVqekpCYi0xUlVCMGRuUFFlMnVRYzRydkd0V3NLWmlfWnBQR2hTeWdyekp5akpjNlZXVVBSaFBiTWNOU0xXbFA3TVVQOFAyUmlLWnRVRFBFNVdrRmlmZnJLZno3RnNNN19DUQ?oc=5",
-   "source": "The Star",
-   "source_url": "https://www.thestar.com.my",
-   "published": "2026-11-26T04:06:00Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [],
-   "companies": [
-    "Samsung"
-   ],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "general",
-   "region": "international"
-  },
-  {
-   "id": "22b0273e797b",
-   "title": "Chinese AI chips to jump nearly sixfold by 2030, UBS says, as Nvidia woes mount",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcVFkdmJnVXo4N3RKXzFIM2ZvZWFON2xURmNfOFNPN0twalpVcnJ5aFVTakUyMGxrT2RCTWRRTVd1N2ZFT2xVWEhIeUI0dWVsZjl6S2VGS2FBLWl6WHI4ZU1xd1J5T2Y3T0Y3ekU4VEt6QTVINjNGLWJUZ0UySWd2Sk5CUXdjRlNiVFhQMUpxclNYdDdKd3dldzRDTUFIalpLTkJaQ19kOGozTFJSV0RpZldfbzZiXzlfZEN4VHRLRdIBvwFBVV95cUxOczRWLVN4Z1Y4ZUh4TGZKUUllUlR2Xy0tSVJlbDNNS2ZWSzZpenc3ZldBMklVWGF3aklncTUtalZtcDBzY3ZMSVY1aFlJcFdMczF3NFJCd2dSdEpzeDhTRUtWc0FIcVBQX1dFRzNOOFBNWDR0TWkta1JsMS1TUzFZeDNCLVUwQXlrZUV0OWlVdTBpZGhWY1lBb0U4QTRGMkFFbHFSLXBYY0c4b0RIZEZDaXl2NHZRVFF2Zl9pQ0lDVQ?oc=5",
-   "source": "South China Morning Post",
-   "source_url": "https://www.scmp.com",
-   "published": "2026-11-26T04:00:11Z",
-   "description": "",
-   "hub": "ai",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "ai-hardware",
-    "ai-general"
-   ],
-   "companies": [
-    "Nvidia"
-   ],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "market",
-   "region": "international"
-  },
-  {
-   "id": "6431e52c2c44",
-   "title": "SK hynix Targets 100-Layer 3D DRAM, With Mass Production Aimed at 2030–31",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zLWVZd0dVRm1aeUZMdUtPbFBmdF9ab29ZZUFTcGx6T0hFSmFpb3FyTW52b2IzWGxpVTN1ZHVPOWZQWVZOSjczdUF6aHdfMEM5bUFjYTdjT3hXalU2aXAwQzQ4U3poX0FmWFp2LURxMVI1YXVo?oc=5",
-   "source": "XenoSpectrum",
-   "source_url": "https://xenospectrum.com",
-   "published": "2026-11-26T03:45:46Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "dram"
-   ],
-   "companies": [
-    "SK hynix"
-   ],
-   "first_seen": "2026-11-27T08:52:06Z",
-   "section": "tech",
-   "region": "international"
-  },
-  {
-   "id": "4eb634ff2a77",
-   "title": "3D NAND analog in-memory computing paper reports 4.8M weights/mm²",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNREhWemdlWFZhbHE1YTFEUHk5Y2w3aXVaWlExeS1xbHBFTzNyU0RHZm9lRWJkNjd1NEctUmRQT1d4T0czLUptQTR2MGU5ZEdQc1VKSHg2TEYyRl82d0JVYWktdnExSHJHSzB4bDZSTHFvRjhLZXMzZENaQ0pqV2lqaFBNSDZZNW5TVVY4M1JXSnRnRDg?oc=5",
-   "source": "NeoTeo",
-   "source_url": "https://www.neoteo.com",
-   "published": "2026-11-26T03:45:30Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "nand",
-    "vlsi"
-   ],
-   "companies": [],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "tech",
-   "region": "international"
-  },
-  {
-   "id": "01e2ff50e371",
-   "title": "Memory Chip Market to Diverge? DRAM Remains in Short Supply, NAND Prices to Drop as Early as Q1 Next Year",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMGg5cXdPTmtkZ0pRYjV3bHBnaUpZOXJvd05Gb0NTRVZBRDNQS0tDQy1IMXdGRVN1Yno3dzB6cXlkamRCM0VhQVQ4UmxBZTVsQl8wUUxMRGwySThlNXY3b29fZURrTnFCLS1KUGdqUlA0X21rMGJHdWxNWlNEUTdMMDVVdF90UkFjTzVMeGNzNmtxR2VFX0Vib3BqcV9kSFZKYkltRQ?oc=5",
-   "source": "Moomoo",
-   "source_url": "https://www.moomoo.com",
-   "published": "2026-11-26T03:37:22Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "dram",
-    "nand"
-   ],
-   "companies": [],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "market",
-   "region": "international"
-  },
-  {
-   "id": "6e1a599157fd",
-   "title": "South Korea's Inverse ETFs Surge 22% as Chip Stocks Plunge; Leveraged Funds Sink 25%",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ucElBS2RHYnVremFjRUtSX2tqOVNCNlU5dnY3WUFLeVhpbkZvMGtFYm5ScUZWLU1kUXM2Qjl0eUZpc0VEWGFlUE0xX1p3azhCZW9UQ0hyNTdZdDhrVS05NWd5VWpQVTFHaGhVS3BiRk1rMW92UHc?oc=5",
-   "source": "BigGo Finance",
-   "source_url": "https://finance.biggo.com",
-   "published": "2026-11-26T03:26:00Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [],
-   "companies": [],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "market",
-   "region": "international"
-  },
-  {
-   "id": "6e4c0d60cd9a",
-   "title": "AI Stock Crash: Here's What To Do",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdHdmTWFpVVc2WGszYVkxODdZTy1ZLVVOS3AzUTAyZGI0SUFvVk92eTFFOHg1ZHZHUkJwQzBpX1dLMVozM2t2MUdYLXVMcjlHSXQxSk5aYUZFVDN5T1ppUjcwWnFoUGo1cHB1VjVSTTc4ZFh0MkRfa2NwcGJxNmhZQXczVVRvdDN3Nl9xSkZn0gGOAUFVX3lxTE90d2ZNYWlVVzZYazNhWTE4N1lPLVktVU5LcDNRMDJkYjRJQW9WT3Z5MUU4eDVkdkdSQnBDMGlfV0sxWjMza3YxR1gtdUxyOUdJdDFKTlphRkVUM3lPWmlSNzBacWhQajVwcHVWNVJNNzhkWHQyRF9rY3BwYnE2aFlBdzNVVG90M3c2X3FKRmc?oc=5",
-   "source": "Rediff.com",
-   "source_url": "https://m.rediff.com",
-   "published": "2026-11-26T03:25:07Z",
-   "description": "",
-   "hub": "ai",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "ai-general"
-   ],
-   "companies": [],
-   "first_seen": "2026-11-27T21:34:29Z",
-   "section": "market",
-   "region": "international"
-  },
-  {
-   "id": "d3357a72142e",
-   "title": "Top Traders Dump Samsung, SK hynix for Chip Equipment Maker Psk Holdings",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbHZFVXN2RElValJlT254U2MyRThoZ3ZnQ3FFWjVkdU9wcnhBWHlOMHppTWM4R2pXY09ENDZXZDhlLXRWZl9DYjY0LW81TllBNFJyVGpqNGdOMXloTE1hZnREX2p1amZ1emQyMk9UcU4wT3R4cUIweGk5NmJ0VkRPbWdBWGRNSFF1VlI4d0Z4cFZJV3pMYzdWNzBtMVI?oc=5",
-   "source": "Seoul Economic Daily",
-   "source_url": "https://en.sedaily.com",
-   "published": "2026-11-26T03:06:06Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [],
-   "companies": [
-    "Samsung",
-    "SK hynix"
-   ],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "general",
-   "region": "international"
-  },
-  {
-   "id": "b7d728735a54",
-   "title": "YMTC now licenses NAND tech to Samsung, SK Hynix: Inside the Xtacking patent wall reshaping 400-layer memory",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQU3FlODBLTTBIS1I5UjE4LWtrVlE2VFlRSzVuclFiNnh0bjdJUmVrcFVyWkotUWwtd0tBbWcxU25sVmVFRElQZHFzajlqbkx4Tm5zdnc2VW51ZEZwcVNKVVVjWTcyN3VURThWd1MtOVBxUVpsVGhkOWlPVjltZGF3X25wdGpET29IVmJIUQ?oc=5",
-   "source": "digitimes",
-   "source_url": "https://www.digitimes.com",
-   "published": "2026-11-26T02:26:05Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "nand"
-   ],
-   "companies": [
-    "Samsung",
-    "SK hynix",
-    "YMTC"
-   ],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "market",
-   "region": "international"
-  },
-  {
-   "id": "6de273c3cb93",
-   "title": "Micron's Legal Cloud Lifts as Valuation Storm Builds",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUGpqU2RtX2dSVkRldHRwcEc0ZlVpOW1EWFhRNDhudUFKRl9KX0hjTHdVZ2FlNjdlWmlrVUtIWEpkZjJMSnNuQnNQR05QUEt1dmJNUnlhWHB1WDV5d3gxY3BKR19xeEpzQ1VXOTJEUUVmNXh6LVdoMm5Qb2RheFA3NE9uUHNNUDYyNzBsR1pIZkhTZ19tVE1QbXhnUlVxOE9iZ2JraURTM2c1VmhoVENtb3pta3lxTjBVTllQVWVnRDRZZw?oc=5",
-   "source": "ad-hoc-news.de",
-   "source_url": "https://www.ad-hoc-news.de",
-   "published": "2026-11-26T02:22:52Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [],
-   "companies": [
-    "Micron"
-   ],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "market",
-   "region": "international"
-  },
-  {
-   "id": "57edbd98ffad",
-   "title": "AI Chip Shortage: TSMC 2nm Hits 8% of Revenue in Q3",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdVY3VkJrY1d2VFhES2NoWkRSTEFUMTZzYkRMSjF0Ml9Ga2JIaHl6akJrXzZLa3ltUG8zbE1BSmEyazd2UmtQN0IyZlhsOXM5OGxXTUM5c2ExRHYwZjlneVlMdU1GeTdGdWJRM0lTRS16RmhwUHpkdUVRNm1LZmx3XzhMT0w?oc=5",
-   "source": "shattered.io",
-   "source_url": "https://shattered.io",
-   "published": "2026-11-26T02:14:31Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "logic-devices",
-    "industry"
-   ],
-   "companies": [
-    "TSMC"
-   ],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "market",
-   "region": "international"
-  },
-  {
-   "id": "2054f20143cc",
-   "title": "Samsung, SK Hynix Reach Cross-Licensing Deals with Yangtze Memory, Leveraging Xtacking Tech in Race to 400-Layer NAND",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yX0R3bUc1YmFSYTlvTzlKM015RGppM3d2REE4eWxndTI1ejMwSjhBa1Vpa0lpRDNER0JBVVFneURrUVRNUjRvUzlOeXlHSlRlbW45VVhZbHlnLWRHYWQyQmNjWnAzUUd1WTg4TEtaYXRIT0cyWFE?oc=5",
-   "source": "BigGo Finance",
-   "source_url": "https://finance.biggo.com",
-   "published": "2026-11-26T02:07:00Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "nand"
-   ],
-   "companies": [
-    "Samsung",
-    "SK hynix"
-   ],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "market",
-   "region": "international"
-  },
-  {
-   "id": "709bcd02951f",
-   "title": "Samsung Electronics, SK hynix rebound as U.S. chip stocks recover",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4cDhkakQydHRKNFpmRGZSZ1dSX2tGMTItcjVvQ2tScml1anhPVlF3X2gzZFJhYlZjaFVwWXprb29tLTUyS2xBbTExNnpDaW1NdWc?oc=5",
-   "source": "매일경제",
-   "source_url": "https://pulse.mk.co.kr",
-   "published": "2026-11-26T02:04:05Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [],
-   "companies": [
-    "Samsung",
-    "SK hynix"
-   ],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "market",
-   "region": "international"
-  },
-  {
-   "id": "beb94f96585a",
-   "title": "[Editorial] SK hynix to Reward R&D Failures; Initiative Should Spread to National R&D Innovation",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHV1pUQW4tVjB5anl0Yi04VjF2akJWdG1CVGdmcU55VGZtT0FHNTlkeVJlelhPaGhFTG94WWxnbTFiY1pwcGk4b1h5dm95TFhZU1NJdUhOMGJIeGE3VVI3V3NBTkY?oc=5",
-   "source": "아시아경제",
-   "source_url": "https://www.asiae.co.kr",
-   "published": "2026-11-26T02:00:19Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [],
-   "companies": [
-    "SK hynix"
-   ],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "tech",
-   "region": "international"
-  },
-  {
-   "id": "42be66396538",
-   "title": "The Mad Dash for Memory Chips—and the Pain It’s Causing Holiday Shoppers",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNV3lzWDNiMFhrQzZ2alpLdlZEMW1wM3oycmhQUFllTGgyMVlqdlNxejY0WWZvOC1DcUkyaUREQm8xZUIxbmNYMjZtZ2UtVWxEUlpQSDFBOTQ1WVdVb1lHOU1ydGhFbFFUWl9YQU0xbWVsMHhXdFI3Tnhkb1FKSEhfaGZR?oc=5",
-   "source": "WSJ",
-   "source_url": "https://www.wsj.com",
-   "published": "2026-11-26T02:00:00Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [],
-   "companies": [],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "general",
-   "region": "international"
-  },
-  {
-   "id": "547f4e7cdecb",
-   "title": "Samsung Display agrees to buy 9% stake in Ams OSRAM under microLED partnership",
-   "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOWDhxbUJ1YWhLZHJMWnVnNkhKVHF4VUtWMnFaaWxkRjRNa1YyaTdSMC1yNDhFSkNIUG92amRmV0JWM0pqcERmclUzVklHd04zWElNbDloNzZaMFRYeGlfU1YydHJVaHQwdHVkZTVCZEtWNXlCSENRX1oxd3B6bl9XUUI3c2RldHJlOVdORnFnbEZKbVFaZzJJdEdOdnJiRnZYcThjdklIc0lIM254RjlTQkhaMVltaU5lV0U2MTl2UklvdWVWRjZBV3lTdEZQa01kNWdHUGRMbVU3STVPLXlFV3FaNThmakNuVVp4OTV1SU1wZ29VZ3dKSGMxTHRYX3F1aklPVjBDMy1KNFlCTk9PMFZ6LUZ4dEpRckk1TFhhWF9sMXJBU1Vjb9IB-AFBVV95cUxOZjc3alRvaUZTazYxSWUydUJjVUlMMVpTLU5HdEFoOURIbmgtMjd3d2ZPUzd0MnktYTZXZXl1T3pKR19DWDEzVk0tNUZpVlAtNnFYb1VwZjRzOWxUblVLOWplWE05VGh6cWFGdy1yQ2EtU0JXZ2FQRUd0ZGtnbWVPMXQ2M2w1TTJST2hJMjkwT2V0WHBLMEhJRklOamIwSHZwZjhYb3BGMktKMHJsdUszcmYxTE0tU290SnREN2ozbVlyU1JkSU1QQjc1aUdCbGxXVHl1bVVLQWxGMTV6WE0xVC1sVVlsd04yOFVza05LUENLUDM3ZEtwcQ?oc=5",
-   "source": "electronics.economictimes.indiatimes.com",
-   "source_url": "https://electronics.economictimes.indiatimes.com",
-   "published": "2026-11-26T01:59:42Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [],
-   "companies": [
-    "Samsung"
-   ],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "general",
-   "region": "international"
-  },
-  {
-   "id": "65f66c948451",
-   "title": "Naver Cloud partners with nuclear operators on AI agents",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5feldVSGk0ZU44Y3hQNUN3WFJLV0MyelVaS3JCSXZCa2RJb1lPTkFNMlFrRHEwcFpXY1FZYTlUdDA0bnZEZzA5M1VfSm85c0YzUnc?oc=5",
-   "source": "매일경제",
-   "source_url": "https://pulse.mk.co.kr",
-   "published": "2026-11-26T01:58:30Z",
-   "description": "",
-   "hub": "ai",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "ai-general"
-   ],
-   "companies": [],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "general",
-   "region": "international"
-  },
-  {
-   "id": "69022ae91d7b",
-   "title": "South Korea's Samsung Electronics Special Dividend Lifts KODEX 200 Covered Call Active's November Distribution Yield to 2.24%",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqajRtU21QSV9WcEFMajNUZW51SnA2TnprbGdSZDNFVVl5TF8xV1g1NlRxaE9TM1pZcEljandPN2dVaVFscGZOTFFES1Q3UG8xcEk3aks3NGx2ZXJZaXlHRFF4LUttenRYanc2SmV1UG9FdDBSZHc?oc=5",
-   "source": "BigGo Finance",
-   "source_url": "https://finance.biggo.com",
-   "published": "2026-11-26T01:56:00Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "process"
-   ],
-   "companies": [
-    "Samsung"
-   ],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "market",
-   "region": "international"
-  },
-  {
-   "id": "14f1b50ce890",
-   "title": "ET Silicon Shift 2026 kicks off today to accelerate India's semicon ambition",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxObEVBWFI4UDQzV2ZOZkZvQ3FFZVdMUTgwN3kwR2RhdlV2cmpvX0xIdlpER1RUQldpX3dwdi1XSzgzSDNrQUNhUldObTJxdTJqQzIxNkVmSjhsYmpJYm00N2pRUTk5a1RBU1RnZXF3bnVSN00weHQxZkZCOXFkS2xKQ25xUzJyQWN1LXdZZktiMk1aY2xGc2JtWGJDTUMzeXpYbVBXVkhDRmVnLVl2b2F1b2QwWHBlOXlMQU5mTUM0NDBYdXF3YURIeXVwSUdPVDMzdk9LZVNDYUU4NGplSzNER3lReGxvS3A5M3A2Ukoyc9IB7wFBVV95cUxObEVBWFI4UDQzV2ZOZkZvQ3FFZVdMUTgwN3kwR2RhdlV2cmpvX0xIdlpER1RUQldpX3dwdi1XSzgzSDNrQUNhUldObTJxdTJqQzIxNkVmSjhsYmpJYm00N2pRUTk5a1RBU1RnZXF3bnVSN00weHQxZkZCOXFkS2xKQ25xUzJyQWN1LXdZZktiMk1aY2xGc2JtWGJDTUMzeXpYbVBXVkhDRmVnLVl2b2F1b2QwWHBlOXlMQU5mTUM0NDBYdXF3YURIeXVwSUdPVDMzdk9LZVNDYUU4NGplSzNER3lReGxvS3A5M3A2Ukoycw?oc=5",
-   "source": "electronics.economictimes.indiatimes.com",
-   "source_url": "https://electronics.economictimes.indiatimes.com",
-   "published": "2026-11-26T01:48:31Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [],
-   "companies": [],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "general",
-   "region": "india"
-  },
-  {
-   "id": "e269cc16abb9",
-   "title": "Gujarat woos Karnataka firms for semiconductor, space sector investments",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTUMwNHJNNzAteFQzRGhKRmJxYUpQVzF6b1NvU0hHN1lIa3JTMWlsaEhTY1RzM1dKNFpHUXkzMnBISzNFS245YU1NZEdWc3hYTVR2MkJNWkRZbEJ2clRISlhvcmZNMWxYNDUwcVZJUHNmTnZnVVB6MXpDRXVYUVg4dWw1MFJ5TW5zTUxIdDZJVTZRelEzVHl0cWUtRHNpSncwTmlET3N1VG1NS2xoaEN5MlZLLURGc0FKMEFjS3ZiZENJOF80NFFWN2RqVzZxUjdKZ3R2MFVMZ1p4aWJxNnhYZzVR0gHnAUFVX3lxTFBVb3BzSnBJdzc1aXZZYjBCbWtzbVc1RF8wcVhnek9xOFd0SmFxaHAwY1cwTHA1bDZUd25UdEo4VnN5TVJkdXBfRzhKZFJnMlRudDg3ZFE1Wm5tTmpRTDJtaTZkU1UzaklCRXZHdDN1ZWtVcExTTzVmLWNQX0tER3ZYc3VHVS14am9UckwtbWhfakVVVlYxQ2RYRzFaUllZc01nLXRaQkR4S1c2VkduMmlHd2FSNHJxS2x4MTlNMThsTURKTHBuTVJYRXJWbEpYSFZmdm5pSHdiYUNTVFZRUlgtc3V6RVhzZw?oc=5",
-   "source": "The Times of India",
-   "source_url": "https://timesofindia.indiatimes.com",
-   "published": "2026-11-26T01:47:00Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "industry"
-   ],
-   "companies": [],
-   "first_seen": "2026-11-26T21:50:28Z",
-   "section": "market",
-   "region": "india"
-  },
-  {
-   "id": "e977ec41e664",
-   "title": "KOSPI Rebounds 2% as Samsung, SK hynix Lead Recovery",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbGRjTmI1Y2R0bzJwaWJyd1JicUVwWmRENENDM0oyWC1GWDdodGttZUhiU19uUGl2dExuVk9QR0VsdWtjTGg0NXhaYzB6cVFTYzQ2djZWSGxiTjZYYzZMTGU0LVF2Q1Z1WFh1T0hBRlNzVGY2YUs2WHFjcmpsRHBXTkF2bERHdlFXdmxEZC1naG5xUkt4UW50Z3FNaTk?oc=5",
-   "source": "Seoul Economic Daily",
-   "source_url": "https://en.sedaily.com",
-   "published": "2026-11-26T01:45:30Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [],
-   "companies": [
-    "Samsung",
-    "SK hynix"
-   ],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "market",
-   "region": "international"
-  },
-  {
-   "id": "48600234f95c",
-   "title": "How Are Samsung and SK Hynix Weighted in the iShares MSCI South Korea ETF (NYSEARCA:EWY)?",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdWtUcmZFQkVLNXdfOFBleFBrM211NzVQeEpCQ2NfWTZYejE0SlVwNTdDRTRYY3cyUk9rSmlFcEV2bFRLdXhlSFRJbFdxT3lyZzVYTkR6SWV0T0NnSWpHN3lzSzlmdHRyazhNNjdzQ1dsSmN5UUlwTTBrTkQzTzJUcU9nTVR6MGI2Um9fSGVIeDFWU3FSQ0FyajVmcndGRjBTUWRlenNCTUt1bHRGamVBX0ZsQ1hsY05lWDJPMFQ3Snc5dw?oc=5",
-   "source": "Kalkine",
-   "source_url": "https://kalkine.com.au",
-   "published": "2026-11-26T01:11:00Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [],
-   "companies": [
-    "Samsung",
-    "SK hynix"
-   ],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "market",
-   "region": "international"
-  },
-  {
-   "id": "9efccf2846ad",
-   "title": "China Memory Order Cuts Weigh on Samsung, SK Hynix; Eugene Investment Says North American Absorption Is Key to Rebound",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5lend1UEQ5Y1FBVUNfbGpfTVg2NDlCTWFiTVM4MUFPSnR1d09SLTRFTlhRanlOQVFfR1UxVVJzT2dDMEpJNVNWbzdmQUY5dG8zajZvdG9kZXhzVl83TFhpSG50Y0t5eHlFZDd4Zkp3TTk5QXA0MHc?oc=5",
-   "source": "BigGo Finance",
-   "source_url": "https://finance.biggo.com",
-   "published": "2026-11-26T01:05:00Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "industry"
-   ],
-   "companies": [
-    "Samsung",
-    "SK hynix"
-   ],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "market",
-   "region": "international"
-  },
-  {
-   "id": "f85ad0aa1168",
-   "title": "China spearheading standards for generative AI",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPV0VkN0lsZEg2Q1VKem5TREprNlFNR1Z2ME9pcHpYaS1zbkZ1LTJHRXFiMERTLXBnUDIzRWktRGMya2FkYTJfMU5WSDBaUldxbklkZFhRTFFuNUNKekxhS3FQLU5nQzJndENIaTBXSFBxbTJmUHBkWU83UjZ0MGFKWEl3?oc=5",
-   "source": "China Daily Global Edition",
-   "source_url": "https://global.chinadaily.com.cn",
-   "published": "2026-11-26T01:01:42Z",
-   "description": "",
-   "hub": "ai",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "ai-general"
-   ],
-   "companies": [],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "tech",
-   "region": "international"
-  },
-  {
-   "id": "f5019f7faa84",
-   "title": "South Korea's HD Hyundai, SK Hynix Executives Buy Back Shares—Six-Month Scorecard Shows a Loss",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xVTYyUURVVjJwYy1KZXFwb0VwZ3ZmRmRELTdsbmJHSEhGUnYxSmViMHJEWFN6UUp1bWs1ZHhBU1ZVcmVCVHl1YjhBLU1OZjF4MWxDcTQtRUQzcldPbWxqU0w2Yk1SUzRNVkMtbC1HcnRXeExwTXc?oc=5",
-   "source": "BigGo Finance",
-   "source_url": "https://finance.biggo.com",
-   "published": "2026-11-26T00:56:00Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [],
-   "companies": [
-    "SK hynix"
-   ],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "market",
-   "region": "international"
-  },
-  {
-   "id": "76312b4e4d4a",
-   "title": "This Year's Top 3 US IPOs — Anthropic, SpaceX and SK Hynix ADRs — All Trading Below Their Offer Prices",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02eWl0bkNJc3N4anpaTDRTSlVPS1FiSGdpSlNZTjN2Y3VTeFRVaUkxZ0dYOG5mN1pJSzNxWE4tdGJfS0RHTVpjYUhXWUNuZHlXVjE4bUlJTkJ4MC1RQmlJN05pcVhOZEVUSlQ2ajVRazh0clNiNEE?oc=5",
-   "source": "BigGo Finance",
-   "source_url": "https://finance.biggo.com",
-   "published": "2026-11-26T00:55:00Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "industry"
-   ],
-   "companies": [
-    "SK hynix"
-   ],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "market",
-   "region": "international"
-  },
-  {
-   "id": "5aa639c336e6",
-   "title": "Samsung and SK Hynix Drag KOSPI Down 6%, and Foreign Investors Are Running",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdkVwbVBmWFBxbkxMSUd2eUZCRE81TklNUktiNnRUWUdlZ2J6Z2RGWXlIZU9XTkVSak1MNFVDQTdSTWdzbGZZNV8wUTNXS0M4U2ZTR0U4RGt2OGt2RXQxQU10aXNMSm0wTGNRTHVYQUpZUmR1NVZrdEtHSzZSQm9sa2t1SXlLdWFYWDZUc1o3QWxCXzRPWVExNl9VMVJ3cndh?oc=5",
-   "source": "Yahoo Finance",
-   "source_url": "https://finance.yahoo.com",
-   "published": "2026-11-26T00:54:00Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [],
-   "companies": [
-    "Samsung",
-    "SK hynix"
-   ],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "market",
-   "region": "international"
-  },
-  {
-   "id": "66fd3231e47e",
-   "title": "MeitY defends Sarvam AI’s commercial use of IndiaAI Mission support",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSzJKTkphc2dXQnlBVl85Q3hyaktWMTgtT2FtcWQwSGMybGlJSG0yLU04cFQ4UVdlcjc4YjZYcl9QU2JNalFtc3NoVDkzRnRsRXZvWFI0ZW9aZWxOSGFvR1pENGY0MXB0TGRZM21JSzhPS3RJQmNycFBJamtRVnlGdk4tajlhcVZPcDhpSHVKR1UySmpDX3lDazJ6aTA3Rk01MkppSjl2OGs?oc=5",
-   "source": "Communications Today",
-   "source_url": "https://www.communicationstoday.co.in",
-   "published": "2026-11-26T00:51:33Z",
-   "description": "",
-   "hub": "ai",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "ai-general"
-   ],
-   "companies": [],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "general",
-   "region": "india"
-  },
-  {
-   "id": "d36ba944e598",
-   "title": "Why India ETFs Are Emerging as a Safe Haven Amid Semiconductor Volatility : Finance : JKN",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ndnQ0MHg1T3RCUkk4VWVjZFdNRUdwZVJxQUI0a3JYRXUtWUZEVUI0YlFXV0pReUVYSm5kM3FDeEdMSGhKcGtQbjl6cmVRNXctdkNJZHNwbWE0MERPUF8wbHBR?oc=5",
-   "source": "재경일보",
-   "source_url": "https://news.jkn.co.kr",
-   "published": "2026-11-26T00:40:04Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [],
-   "companies": [],
-   "first_seen": "2026-11-26T21:50:28Z",
-   "section": "market",
-   "region": "india"
-  },
-  {
-   "id": "132b27b20c6f",
-   "title": "U.S. Targets South Korea's Semiconductor and Auto Industry Policies... Tariffs Up to 25% if Talks Fail (Comprehensive)",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPeDBQRGJxdjk3Z3VVazNSYjBBRUtNdzF2emd0cm1UaWZMd2NReXg3ZU05NG5uSmIxNE9xSkVRd0VwZG5qUWkwZEFfZ0VoLUZmdi1OQXdsU0dFUHpIYThiXzd2dTM?oc=5",
-   "source": "아시아경제",
-   "source_url": "https://www.asiae.co.kr",
-   "published": "2026-11-26T00:34:48Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "industry"
-   ],
-   "companies": [],
-   "first_seen": "2026-11-26T21:50:28Z",
-   "section": "market",
-   "region": "international"
-  },
-  {
-   "id": "b91434b43a38",
-   "title": "Dholera mega pond to boost industries",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLTlKX25FSGZPT2ktNXQzZ1NSaTRHeHVyWFp5cVktMlFzUi14b2pOa0h5dzRUcmRNdDFhN096TUhmeTBNVWRITGhOWTY2aTBCdWpCQl9mNV9nSl9LLVQ4RklVRHl1elYyanRBMjY2WlBlY1p5QW5CN1RDRl9mS2xYcy1nQ25vbk1tdEU4?oc=5",
-   "source": "Ahmedabad Mirror",
-   "source_url": "https://www.ahmedabadmirror.com",
-   "published": "2026-11-26T00:33:11Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "industry"
-   ],
-   "companies": [],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "general",
-   "region": "india"
-  },
-  {
-   "id": "808fcc79b5e3",
-   "title": "Kospi Opens Slightly Higher, Reclaims 4,700; Samsung Electronics, SK Hynix Edge Up",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA3by0wekVpS1VESkJ4MUw4ajM2eUZKQzY3UGxMN2xCblg3Sm9HWlRPNXlQRkhOMUw0Vk5jb3lGcjIxdEc1dm8zcllvR3dZakN3TFd1Vw?oc=5",
-   "source": "bloomingbit",
-   "source_url": "https://en.bloomingbit.io",
-   "published": "2026-11-26T00:08:45Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [],
-   "companies": [
-    "Samsung",
-    "SK hynix"
-   ],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "market",
-   "region": "international"
-  },
-  {
-   "id": "83843b14c8e8",
-   "title": "Samsung, SK Hynix to Spend $33 Billion on Dividends and Bonuses, Setting Up Year-End Won Conversion Wave",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBnOC1yZW84Nkp5b2t6OXR1QVl4eFBzVmJERUt1THVfVUlIa0c0WTBvZkZDZVlRN3Q3QUdYeHBuU0xZZElJUjRqeHBfZGZuQ1cxX2I5M0s5QS1mRUVWVWppUkJlWmxpMmJHblhxX3BRTUgtcGdtLWc?oc=5",
-   "source": "BigGo Finance",
-   "source_url": "https://finance.biggo.com",
-   "published": "2026-11-26T00:05:00Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [],
-   "companies": [
-    "Samsung",
-    "SK hynix"
-   ],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "market",
-   "region": "international"
-  },
-  {
-   "id": "7278f90dd231",
-   "title": "Meghan used an AI drawing of £10m mansion for her £112 advent calendar",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMURYbXVfN19DZGZUMkl1UUpQbDJFYVhJVnQyS3hqWXdDaFRCMGlUOU9yb2Jrdmh2ZkxhQ2dTb3VVbTl5VU0tdjA1N0lNcVRJVVlvTnJtQlNOWGdhSlVEcFVRQ0k1YzNUdENSdVRqbmtoQkZWVFU1b3Zlczk1cE5fejdUWnVSUEZQRTZaekstY0Zfc2JKdUM2cFR3Zw?oc=5",
-   "source": "Daily Mail",
-   "source_url": "https://www.dailymail.com",
-   "published": "2026-11-26T00:01:00Z",
-   "description": "",
-   "hub": "ai",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "ai-general"
-   ],
-   "companies": [],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "general",
-   "region": "international"
-  },
-  {
-   "id": "f245866deb47",
-   "title": "Memory Chip Shortage: Did Prices Really Rise 10x?",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNkRldnVVX2k2UFpOenV4X0FyS1M0RXl3UHNZaWpEQkQxNm16NHk2WndKa2RYZkFkR3ByU1QwWXBLWFBpam1sSHJfNEJ1M2pIeGpxV3loVVlGSFh4ZFF5MlR3dUNKaWlUaGtpRWhDMHVVNHByd2ZsYlBOb2NIRlhZejdpU1FYZmNNNG5sN1VFaTdobWFMcHo4N3MxRGlnYzdzeUhFUDR5R3gwNFk?oc=5",
-   "source": "explainx.ai",
-   "source_url": "https://explainx.ai",
-   "published": "2026-11-26T00:00:00Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "industry"
-   ],
-   "companies": [],
-   "first_seen": "2026-11-26T21:50:28Z",
-   "section": "market",
-   "region": "international"
-  },
-  {
-   "id": "6901724588c0",
-   "title": "Passion Labs plants flag in Sydney, targets ‘underserved’ AI opportunities",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVVRaUjR3MXY2dE1XQ0sxYVlENHQ1cXRuTUd1ZFI0cHM3UkVNeGUzYjJrYXYteFlwakhta3NIUXdfZkFETG5uQVZSWC1jdmxDdDZzUWtqeWhEeXhzVFpHNWlVS1VpMV9Za1l5Zm04MUZjNGcxanN6LWVtMV9uUDBlUFBLMjExaTh0Ri1KV0M4N3dtUnNrSHNyMWt5eFBoQWk1VFU0ek1vczQyZWRtbjlfclFCUV94MnRHZkE?oc=5",
-   "source": "ARNnet",
-   "source_url": "https://www.arnnet.com.au",
-   "published": "2026-11-25T23:52:14Z",
-   "description": "",
-   "hub": "ai",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "ai-general"
-   ],
-   "companies": [],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "general",
-   "region": "international"
-  },
-  {
-   "id": "18f7bf491512",
-   "title": "Why My Analysis Points to Nearly 40% Semiconductor Equipment Growth in 2026",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPenFkazUxN0xlZEhsbjhEaTRtOHNjbjY4S3VCeHlTaWRzTjU5QU5tNm9BQzdNZzA2by1SX2VTRW45aURJald1VTh3UVB2V0hGMGw1Z0lNY2RzV292em9QT242aHg0WEpaMTdLMDFaV2UzcnFQbXMwSVJqV3VPYnF4Qi1kcVRtNHNfZjd4d1FzX21HVGctWlZPVC1FalVoLWR6VzZiVV9yZFJjbDRReWppMTRWXzBRRUh6TkE?oc=5",
-   "source": "24/7 Wall St.",
-   "source_url": "https://247wallst.com",
-   "published": "2026-11-25T23:42:00Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [],
-   "companies": [],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "general",
-   "region": "international"
-  },
-  {
-   "id": "cf0c8869bf9a",
-   "title": "SK hynix Gains 2% in Premarket Despite Nvidia's 4% Drop",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNb256cG1PZ2ptWk81TTdQVWxweXdNTGNrZU8tdHlXVWtCOHYtSDBmaVJUM0lGd0pjUEdJeXY2VzFsTmEzUHd0NHNWR2J2cDNiS2pMNEQwSjh5T1Q5V0YyOFdQcmVSekVxb1RhZzdaX0d5bGpDSUtTTWs4UGFSamNIZVk4Z0VTQUtrUmZ1eWtHNFUzZHJCQ2hNRDRGZFA?oc=5",
-   "source": "Seoul Economic Daily",
-   "source_url": "https://en.sedaily.com",
-   "published": "2026-11-25T23:38:29Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [],
-   "companies": [
-    "SK hynix",
-    "Nvidia"
-   ],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "general",
-   "region": "international"
-  },
-  {
-   "id": "8e9c789307aa",
-   "title": "China Memory Orders Drop; Eugene Says Samsung, SK Hynix Rebound Depends on North America Absorbing Demand",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ZYzJocW1mOXRLTzNfWEJER1BaS3JONVgwTkJqUW9SZEpFajZhWjZmRWQwSjZNOXIyTXZndl9NZ1pVYnE0SmZKZ0I5SDFmMDk4ZkJCdA?oc=5",
-   "source": "bloomingbit",
-   "source_url": "https://en.bloomingbit.io",
-   "published": "2026-11-25T23:37:53Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [],
-   "companies": [
-    "Samsung",
-    "SK hynix"
-   ],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "market",
-   "region": "international"
-  },
-  {
-   "id": "0c1ba3b196b0",
-   "title": "Samsung Electronics to deploy 10,000 operational robots in semiconductor fabs by 2030; Samsung Electronics and SK hynix to establish 'international standards'",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRQ2xLQUxIREl5bVI5WkN3VG05MWotbmJOOGVtVld2UTh2eXh2ak5RZzM3a1NycDBSWGM0SUNrNGtCSXNIZDlPY2lib181ZWxuTDBSY2xWU0hBLWFwbDZjUnZ6LVdYcXNXWFBWSXNFSXM?oc=5",
-   "source": "머니투데이",
-   "source_url": "https://www.mt.co.kr",
-   "published": "2026-11-25T23:30:00Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "process",
-    "industry"
-   ],
-   "companies": [
-    "Samsung",
-    "SK hynix"
-   ],
-   "first_seen": "2026-11-27T21:34:29Z",
-   "section": "market",
-   "region": "international"
-  },
-  {
-   "id": "6421087b5d4a",
-   "title": "EWY Is a Bet on South Korea. $129,525 of Every $300,000 Sits in Two Chipmakers",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWEV5bzlPdHZFRV9XLXJnY1dDa2VRNExrTUZKOWNaWmVxcUlXT3BFbjBpOGVZcUZwbkZrcDhNZjFBcGdsN3NtaERaTlEyX0h4azk0M0kwNEM2dWNXUzFodHpKZmlmUVBkMHdyNTVjdjBRWldpVUY2VFdocXF4enA5bXRvLV9EQ3QtYlludmlXWEZtZ29hVVJCNEgxTW9OVGdZRFdFOUxBY2toc0xrMFRfODBWZjl5UlQtTERMRzlR?oc=5",
-   "source": "24/7 Wall St.",
-   "source_url": "https://247wallst.com",
-   "published": "2026-11-25T23:03:00Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [],
-   "companies": [],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "general",
-   "region": "international"
-  },
-  {
-   "id": "5e95a8cf4033",
-   "title": "Taiwan Semiconductor Manufacturing Co. | History, Leadership, Technologies, & Facts",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qcmkzWDFJem9aNjFJODBRVml5UUxNcWk5eXQ1bU41bUFiUG9LMFVHYWpnVi00Q0ZHSUZnTlpSTUdSVTMxUXpQcFUyMHVmLVVCMG96NldrdkU0bExZMW1RWlpyVU80Y2R0N29KejlpNWIweUVVRUxGUUtR?oc=5",
-   "source": "Britannica",
-   "source_url": "https://www.britannica.com",
-   "published": "2026-11-25T22:56:00Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [],
-   "companies": [],
-   "first_seen": "2026-11-27T21:34:29Z",
-   "section": "general",
-   "region": "international"
-  },
-  {
-   "id": "fc8f56e2356c",
-   "title": "Decline in 'Medical School Rush'... Applications to Semiconductor Contract Departments Double",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Mdl9nakpsbXl4NE5UakZKOUxja2s4NFVSaUphSVA3TllXSUxhdkk5YWZnQXhtX1hDVDI2OU8zdkZlZ0c0ZEI1T0Ywa2trRGlHZGVTaU5QaVR0OWlydWNXc2p0V2VQQ3VxRG82ZDFB0gFmQVVfeXFMT05laTQxWENORFpQNVlFYkVpVzhGU2s2NzMtSllxYWN0UjB4dWNDVDJpYVk2RTdqdS0tSnMxR3Ezck45bUtrZTVnSVhQWFdtejZBTHM3THVmaHM4T29hRFFQZmN3VVhR?oc=5",
-   "source": "SBS 뉴스",
-   "source_url": "https://news.sbs.co.kr",
-   "published": "2026-11-25T22:42:29Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [],
-   "companies": [],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "general",
-   "region": "international"
-  },
-  {
-   "id": "d7e9fabc3001",
-   "title": "Ubisoft Claims It Encourages, But Doesn’t Require Generative AI Usage During Game Development",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQ1J5NWFEdmdLOFk4WF9yTk1sSXc5NkxoSlMydXZCWGlSRVQwQWx5RU1jeUZVdF9WYzYxbmVVbjkxeXBBdEZybEZfTk84Yy16c1FfMW5DTHNnNkVEM3ZZM2JkU09iN2k2NkdVLS1Ma05QdmFGR3NuLTYxTW84NzNNUXZnekFNenptR3JtNkVFaFpRTjFTc3k3TWV1TzNKTFRNRGpodGY4Rlo2U01nMHp1MjYydGg2YXc1TzBaX2dMWQ?oc=5",
-   "source": "DualShockers",
-   "source_url": "https://www.dualshockers.com",
-   "published": "2026-11-25T22:38:47Z",
-   "description": "",
-   "hub": "ai",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "ai-general"
-   ],
-   "companies": [],
-   "first_seen": "2026-11-27T08:52:06Z",
-   "section": "tech",
-   "region": "international"
-  },
-  {
-   "id": "d1e4148e8468",
-   "title": "SK Hynix, China's CXMT Vie for 4F² DRAM Lead in 2027 ISSCC Showdown",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NSlNOdFlVNHJGRWxHai1ManVWeUl2SGpGUE5lbTdsNVdKTTF3eU1Kc0JvRjk5NVlyYTd6aVNjckQ3RnlFdDB6LThOYVpZZlVlMmlhTXpMM2hiVlMyS3RJaFQwZU5xRVIxR2x3UmRaMHdhQ0w4Unc?oc=5",
-   "source": "BigGo Finance",
-   "source_url": "https://finance.biggo.com",
-   "published": "2026-11-25T22:25:00Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "dram",
-    "vlsi"
-   ],
-   "companies": [
-    "SK hynix",
-    "CXMT"
-   ],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "market",
-   "region": "international"
-  },
-  {
-   "id": "28790b2447d8",
-   "title": "Samsung and SK hynix Are Turning to a Chinese Rival’s NAND Technology",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1DWjIwcHpiVTkycElMWllMbzZfLVZSc2FZUnVfcmR6NDNBa25CYzhsU0MtMXRtMWF3TWVkLXNIWmRzcVRWYU4wb1NlcXBWS2REckhkWl9PZGVyd2JLUFo1QlBGSTlweVZYU2pJZ0o0eU5xdHljQzE2Sw?oc=5",
-   "source": "SammyGuru",
-   "source_url": "https://sammyguru.com",
-   "published": "2026-11-25T22:19:49Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "nand"
-   ],
-   "companies": [
-    "Samsung",
-    "SK hynix"
-   ],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "general",
-   "region": "international"
-  },
-  {
-   "id": "fd88fdf5f167",
-   "title": "Get 2TB of PCIe 5.0 storage for less than $300 in stellar Crucial P510 sale",
-   "url": "https://www.tomshardware.com/pc-components/ssds/get-2tb-of-pcie-5-0-storage-for-less-than-usd300-in-stellar-crucial-p510-sale-drive-is-available-for-just-usd294-99-less-than-some-1tb-alternatives",
-   "source": "Tom's Hardware",
-   "source_url": null,
-   "published": "2026-11-25T22:10:45Z",
-   "description": "Snag 2TB of PCIe 5.0 storage for just $294.99 with a deal on the Crucial P510 SSD over at Adorama.",
-   "hub": "device",
-   "origin": "feed",
-   "image": "https://cdn.mos.cms.futurecdn.net/FoFXUu2LwvmzpRb2cfASF4-1920-80.jpg",
-   "topics": [
-    "nand"
-   ],
-   "companies": [],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "market",
-   "region": "international"
-  },
-  {
-   "id": "e8dfac4198cf",
-   "title": "IC Manage Extends GDP-AI with Agentic AI Integration",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcFJ6Mno0Tm1qNGNkcVFBSUI2RW5NMUUwRmg3RmZOX3BmX1h3YVQwcGcweGREdW5VNm1xSGNENGltRWZKeXhfMVA0ZGZzTlBlRUNscVY0T3RQWFdpRnVzMUsyQ1dvb01PM3lyekJzSVUyYnB5eWNqNUg1cHJTQXpSS2dTVQ?oc=5",
-   "source": "www.embedded.com",
-   "source_url": "https://www.embedded.com",
-   "published": "2026-11-25T22:10:34Z",
-   "description": "",
-   "hub": "ai",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "ai-for-vlsi",
-    "ai-general"
-   ],
-   "companies": [],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "general",
-   "region": "international"
-  },
-  {
-   "id": "c11fd7b7a656",
-   "title": "AI Chip Companies Hoard Memory via Long-Term Contracts With No Fixed Price; Race to Lock Up Samsung, SK Supply",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12OFZQRVROeHNvZ2s3cG1LNzFVeHljV2ZYTmRkY1ozSUk2djZmN1lCbmxkVXNpSjJWV2JLQktUbUZ1bnJ1elB2TUZzenpfb0duNVhYNDdKZ0xmdG5NZEhHZlBXbEoyMDFCZm1RMXBZYUdUelh5SFE?oc=5",
-   "source": "BigGo Finance",
-   "source_url": "https://finance.biggo.com",
-   "published": "2026-11-25T22:05:00Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [],
-   "companies": [
-    "Samsung"
-   ],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "market",
-   "region": "international"
-  },
-  {
-   "id": "6d4fcff8fe05",
-   "title": "1. The KOSPI sank below the 4,700 mark as Nvidia CEO Jensen Huang's return effect disappeared in a d..",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE94TmNsRTUwanZ1ODFCc1BOOUQ1dnZncnRBREpoaVE0RF9FNjFfWUVsS0YzeGZxRUpzSlh6a2NXaFExdU9PeHdtU2ZfXzI4dFpSd2c?oc=5",
-   "source": "매일경제",
-   "source_url": "https://www.mk.co.kr",
-   "published": "2026-11-25T22:00:00Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [],
-   "companies": [
-    "Nvidia"
-   ],
-   "first_seen": "2026-11-26T21:50:28Z",
-   "section": "market",
-   "region": "international"
-  },
-  {
-   "id": "5a972ce7844a",
-   "title": "South Korea's Chip Sector Bets on 'New HBM' in Bid to Boost AI Token Efficiency 100-Fold by 2035",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1SWlJ4Q2FlVzZTSU1XVmlKanMyZ3otNzU1eHh6VDZKdy1kSFhEdVpJTjJNdEhYTEFtVXk2SU9fdlZtbHVIOThJTkpVTE9PbnBhYUFicVM2UnBTUmpnMkR5Y2hET1U5SnY4RGxmOXR5NVlTa2gtNnc?oc=5",
-   "source": "BigGo Finance",
-   "source_url": "https://finance.biggo.com",
-   "published": "2026-11-25T21:55:00Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "dram"
-   ],
-   "companies": [],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "general",
-   "region": "international"
-  },
-  {
-   "id": "eb1738ecf9c7",
-   "title": "Samsung Develops World's First 500-Layer NAND Flash",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObUh6UmdvdXlpUHVRd2JQYlBHYUxhWHFMYVpIWEw0Y3Z0SnhMcVFZOHlHc3M4bmt1cEZKTEdvM1FzQjN6aFJNTXhRTDVOaDQxVHVGUFd2U2U1WXdDVVBseUdFZWlNdGtfX1h1enk2b0VFU2E1R3BJRHB5N3c2cDdfelY3UmloeUhUV1dpSG5sUUFKWFVNTTZmTQ?oc=5",
-   "source": "Seoul Economic Daily",
-   "source_url": "https://en.sedaily.com",
-   "published": "2026-11-25T21:33:13Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "nand"
-   ],
-   "companies": [
-    "Samsung"
-   ],
-   "first_seen": "2026-11-25T21:56:46Z",
-   "section": "tech",
-   "region": "international"
-  },
-  {
-   "id": "29e3ee00f7e9",
-   "title": "Investor Alert: Robbins LLP Informs Investors of the SK Hynix Inc. Class Action Lawsuit",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORmhMTDdZQjZRX0JReTVFR2Ffd1pRLXVDSHI0VnZLa1daczdKY2xDV3gzYnNRTTRIWnJmZVpoQkFjUW1ZTExKOWhQQmVIeWVXeHU5VkMwNUM5SnVfTHRiUldpMjU4NzY3bEdRNDc0d3ZtZ2c0UjNTX21CcHJCUDI1aERQcVhPcEtBT1F3TlZvWEFuenRPaHR6M1Z6VEFlV3lIXzNXbmYyY3FSWmVoVm1z?oc=5",
-   "source": "The National Law Review",
-   "source_url": "https://natlawreview.com",
-   "published": "2026-11-25T21:31:42Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [],
-   "companies": [
-    "SK hynix"
-   ],
-   "first_seen": "2026-11-25T21:56:46Z",
-   "section": "market",
-   "region": "international"
-  },
-  {
-   "id": "edf28bf0a00f",
-   "title": "SK Hynix Options Spot-On: On November 25th, 145.99K Contracts Were Traded, With 1.22 Million Open Interest",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQR1NYY01IdnJZUU9ONkJMdVhjdEduN0cwM0p5bl9QdnZVbzUyTjhaakcwSW1jWlVBa0VwalcyMHdoSVBsbVJZSFhEMkl2WEFRX0doeWJzUEJ5djd2QVlLV0RhSERMU1gtdnNqX0RHZHdDX2ItUGpMQlpGZDhlQmVJQ3hSZEY0ME9UR1NUckxzbzN1dlZnNXpWdw?oc=5",
-   "source": "Moomoo",
-   "source_url": "https://www.moomoo.com",
-   "published": "2026-11-25T21:30:00Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [],
-   "companies": [
-    "SK hynix"
-   ],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "market",
-   "region": "international"
-  },
-  {
-   "id": "dc992178d6f5",
-   "title": "SK hynix (KOSE:A000660) AI Memory Narrative Puts Valuation Back In Focus",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQTdYeVJiSjNDLUZqeXFHYjdIRFk2ZTdTY25KcjFlQm9DSzZUWFoxei16SkgzbWY4STBXTDl3Mk9nN19lTEtjWXFOMWtndWQ3RTF0dDJwM19PU0FOdW5qNnM2VXhRRGZnSEhrXzdBdlFONHMzY3ZXOFV1TDNuNmItVE94czU4NGlaVHJubEFUZXZrMW8?oc=5",
-   "source": "Yahoo Finance",
-   "source_url": "https://finance.yahoo.com",
-   "published": "2026-11-25T21:14:53Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [],
-   "companies": [
-    "SK hynix"
-   ],
-   "first_seen": "2026-11-25T21:56:46Z",
-   "section": "market",
-   "region": "international"
-  },
-  {
-   "id": "c6d7226814ec",
-   "title": "A report suggests that Ubisoft employees are required to explain their decision to avoid using generative AI in their project proposals",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFByQTUyYno2VU4yck12VHpvUHc5cFgtV3dvX3dDelRETHJ0aFhVNy1zVHdVQUUwNUIxWmZnSS1pZDluZmREbmh3cjRwcVdxNWJaaVhUZHdQeDd4VGFMdzQxc3h6eHdzN1otMjk1dlBTVQ?oc=5",
-   "source": "WN Hub",
-   "source_url": "https://wnhub.io",
-   "published": "2026-11-25T21:13:55Z",
-   "description": "",
-   "hub": "ai",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "ai-general"
-   ],
-   "companies": [],
-   "first_seen": "2026-11-26T08:40:47Z",
-   "section": "general",
-   "region": "international"
-  },
-  {
-   "id": "9c6580bf4810",
-   "title": "SK Hynix Stock (SKHY) Is Cheap Even After Factoring In a Brutal Memory Downturn",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOMnVGcFliU1k3VFp0c2hyMjJLNmFEa3djWXg0V0JualZ0Vng2YnJhTThRckU5QjVhcU5NX09VVzB4dHRGeUhRT3Npa0xjYno1R29mTHBJenBVcllwSUJybUhHRjljU1NSRkF4SDVLdnpUUnZBSDlYenhSRXpHY2dENERmNGtJTjEwRE5zVHNONmxob0tTQzhMTzJQOGVQdDFYV2N1cGxZZHVTaDMybllMam04RWljNUNGWkFsN1RaemR4bEQ2aVBycDhsaGFNQ3lxQ2hMSnJ2a0t5VG9nV0YwLW4xTDgxYWRfVGREUk50Y093ZVBI?oc=5",
-   "source": "The Globe and Mail",
-   "source_url": "https://www.theglobeandmail.com",
-   "published": "2026-11-25T21:12:00Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [],
-   "companies": [
-    "SK hynix"
-   ],
-   "first_seen": "2026-11-25T21:56:46Z",
-   "section": "market",
-   "region": "international"
-  },
-  {
-   "id": "8aae79538186",
-   "title": "Memory Volume Deals Trump Price Concerns in Tech",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdkt0blU4NXphYXF0Q0pJTkxDa0RoOHM1c1JqRXVfRThwX1pLWHVDdk04cEQzLWNvNk9YLTZZNVg5SE5ock9NUlhLTXZBNkhJa0JoZ2tTZlBhcGpiZlN1Rjl3Zk4tM2RXbWNKZVBoQkhNQ3lTNjVrcS1OZE0tMW9OSnJzQWhrdkFm?oc=5",
-   "source": "조선일보",
-   "source_url": "https://www.chosun.com",
-   "published": "2026-11-25T21:03:26Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [],
-   "companies": [],
-   "first_seen": "2026-11-25T21:56:46Z",
-   "section": "market",
-   "region": "international"
-  },
-  {
-   "id": "43da879ec007",
-   "title": "“Retail Investors in Samsung Electronics and SK Hynix Cry Out Again” ... KOSPI Falls Below the 4,700 Mark, Too",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QUlZZTWhRNHhhQ1c1ZHZES1FIdlZtRjIySVE3bXJkUDMxZ1A1bUlIMEZMYm9UcDZ6TXhGMF9neGVYTlpmNTJ3aGh6N3NYZVN0RnpfTDNDa3k?oc=5",
-   "source": "파이낸셜뉴스",
-   "source_url": "https://en.fnnews.com",
-   "published": "2026-11-25T21:00:00Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [],
-   "companies": [
-    "Samsung",
-    "SK hynix"
-   ],
-   "first_seen": "2026-11-25T21:56:46Z",
-   "section": "market",
-   "region": "international"
-  },
-  {
-   "id": "3b2eb5ff014f",
-   "title": "EA Sports FC 27 adds AI-recreated voice of late commentator John Motson",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVndnaVRZYVgyeUNaNklWLXpJTlhKMjc4c0NycHkzV3FabVBmajFfWnVsR29hblBBLUFYdi1lZ3gtSkFiQ05OVEFzWTFPWjFRN2FMTDcyLTd3OUdvMkROQmtHUUFiLUxQRVRtb3dVeVQ1T0FjOXRKTG9KLTVPUExwZDE1M05xM1BWN1JOZEFwSExXZENqYWo4bE1GbnNlMDRtRDhpQw?oc=5",
-   "source": "GameDev.net",
-   "source_url": "https://gamedev.net",
-   "published": "2026-11-25T21:00:00Z",
-   "description": "",
-   "hub": "ai",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "ai-general"
-   ],
-   "companies": [],
-   "first_seen": "2026-11-25T21:56:46Z",
-   "section": "general",
-   "region": "international"
-  },
-  {
-   "id": "f2b90985ca35",
-   "title": "Samsung, SK hynix propose different paths to smaller DRAM",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5QSFJZR3Y2cXpkcy1wVzZTOTl0YV9hS3ktdW9oZmhPXzNmRGxUOTZpeTdKd1hSbko2bVNSRXduRzNOV3BCY3dPcDVrTDk3Qzl4Z09BT3NfUi1tNG9KUlJ5RTIxbjZjV0hQT2tSRWcwZEQtWDI3QVprZEl30gGOAUFVX3lxTE1FVGc5aWt5ZlVwVmFDUDkzME5XWDBaS1F5Um1KemEzVGFRV0YyaHNfUzdTQU4yalJtcUE0cExPWVpWYUNNekVBVFFhbFZRaUFLUmZHLThKakVyS1dndHo0MHI4T0NmZEYzM1UyeE1XQUczelNCdHZkMFZDelFBNUZyRTlsQ3pLb3lZUE5QMlE?oc=5",
-   "source": "Chosunbiz",
-   "source_url": "https://biz.chosun.com",
-   "published": "2026-11-25T21:00:00Z",
-   "description": "",
-   "hub": "device",
-   "origin": "google",
-   "image": null,
-   "topics": [
-    "dram"
-   ],
-   "companies": [
-    "Samsung",
-    "SK hynix"
    ],
    "first_seen": "2026-11-26T08:40:47Z",
    "section": "general",
