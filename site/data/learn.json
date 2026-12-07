@@ -1,6 +1,41 @@
 {
- "updated": "2026-12-06T21:05:12Z",
+ "updated": "2026-12-07T08:54:28Z",
  "items": [
+  {
+   "id": "483a642bc8f5",
+   "title": "BYD, Louis Vuitton, ASML: Why Indian Investors Should Look Beyond US Stocks? Vested CEO Viram Shah Explains",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zdWZPNFRmMnZSdXBTMW5ha3kyR0JyN193RE5SV0tQVFkteG1ORWduZmdhdm1LcHJXTURQclNoNTBvVkUxTF96dmQ3MG9id2hMbWRj?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "kind": "interview",
+   "thumbnail": null,
+   "description": "",
+   "published": "2026-12-07T07:42:54Z",
+   "topics": [
+    "process"
+   ]
+  },
+  {
+   "id": "e9f5523389a0",
+   "title": "OpenAI CEO Sam Altman says AI singularity is near, could reshape chip value [IT Story]",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9iWUt1MUlkZEZyUTdMd09RdEdfcTFCRFJRckVadk14TnBLQ2RiVVk0eXVTeUhiMHBVSWZyQlA0Qm5sRUdRQ1BENkR2Vkc3MmlSMk5kRGkzWHN5ekp3Tng1Z00wYVZfaDJPQkRF?oc=5",
+   "source": "머니투데이",
+   "kind": "interview",
+   "thumbnail": null,
+   "description": "",
+   "published": "2026-12-07T00:07:58Z",
+   "topics": []
+  },
+  {
+   "id": "7a8a5f6020f7",
+   "title": "Sodium Ion Batteries are Here. Now What?",
+   "url": "https://www.youtube.com/watch?v=fqZ9olqIEwM",
+   "source": "Asianometry",
+   "kind": "video",
+   "thumbnail": "https://i3.ytimg.com/vi/fqZ9olqIEwM/hqdefault.jpg",
+   "description": "Links: - Patreon (Support the channel directly!): https://www.patreon.com/Asianometry - X: https://twitter.com/asianometry - Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/ - LinkedIn (feel free to connect):…",
+   "published": "2026-12-06T23:00:08Z",
+   "topics": []
+  },
   {
    "id": "0bbc2fd6fa29",
    "title": "Qualcomm CEO Cristiano Amon’s Dream Of Phones Running 100B LLMs By 2028 Just Hit A Massive Wall As SK hynix Halts 24GB LPDDR5X RAM Production",
@@ -318,7 +353,7 @@
    "kind": "interview",
    "thumbnail": null,
    "description": "",
-   "published": "2026-11-26T09:25:00Z",
+   "published": "2026-11-26T08:00:00Z",
    "topics": [
     "industry"
    ]

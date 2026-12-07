@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T08:05:45Z",
+ "updated": "2026-12-07T08:54:26Z",
  "quotes": [
   {
    "symbol": "MU",
@@ -7,31 +7,31 @@
    "price": 727.08,
    "change_pct": -4.47,
    "currency": "USD",
-   "as_of": "2026-12-06T08:05:44Z"
+   "as_of": "2026-12-07T08:54:24Z"
   },
   {
    "symbol": "005930.KS",
    "name": "Samsung",
-   "price": 188800.0,
-   "change_pct": -6.07,
+   "price": 185500.0,
+   "change_pct": -1.75,
    "currency": "KRW",
-   "as_of": "2026-12-06T08:05:44Z"
+   "as_of": "2026-12-07T08:54:24Z"
   },
   {
    "symbol": "000660.KS",
    "name": "SK hynix",
-   "price": 1253000.0,
-   "change_pct": -6.28,
+   "price": 1234000.0,
+   "change_pct": -1.52,
    "currency": "KRW",
-   "as_of": "2026-12-06T08:05:44Z"
+   "as_of": "2026-12-07T08:54:24Z"
   },
   {
    "symbol": "285A.T",
    "name": "Kioxia",
-   "price": 9743.0,
-   "change_pct": -6.05,
+   "price": 10140.0,
+   "change_pct": 4.07,
    "currency": "JPY",
-   "as_of": "2026-12-06T08:05:44Z"
+   "as_of": "2026-12-07T08:54:24Z"
   },
   {
    "symbol": "SNDK",
@@ -39,7 +39,7 @@
    "price": 102.46,
    "change_pct": 1.33,
    "currency": "USD",
-   "as_of": "2026-12-06T08:05:45Z"
+   "as_of": "2026-12-07T08:54:25Z"
   },
   {
    "symbol": "WDC",
@@ -47,7 +47,7 @@
    "price": 315.64,
    "change_pct": -4.29,
    "currency": "USD",
-   "as_of": "2026-12-06T08:05:45Z"
+   "as_of": "2026-12-07T08:54:25Z"
   },
   {
    "symbol": "STX",
@@ -55,7 +55,7 @@
    "price": 543.12,
    "change_pct": -6.63,
    "currency": "USD",
-   "as_of": "2026-12-06T08:05:45Z"
+   "as_of": "2026-12-07T08:54:25Z"
   },
   {
    "symbol": "TSM",
@@ -63,7 +63,7 @@
    "price": 358.41,
    "change_pct": -4.69,
    "currency": "USD",
-   "as_of": "2026-12-06T08:05:45Z"
+   "as_of": "2026-12-07T08:54:25Z"
   },
   {
    "symbol": "INTC",
@@ -71,7 +71,7 @@
    "price": 58.51,
    "change_pct": -7.22,
    "currency": "USD",
-   "as_of": "2026-12-06T08:05:45Z"
+   "as_of": "2026-12-07T08:54:25Z"
   },
   {
    "symbol": "NVDA",
@@ -79,7 +79,7 @@
    "price": 138.81,
    "change_pct": -7.81,
    "currency": "USD",
-   "as_of": "2026-12-06T08:05:45Z"
+   "as_of": "2026-12-07T08:54:25Z"
   },
   {
    "symbol": "AMD",
@@ -87,7 +87,7 @@
    "price": 451.14,
    "change_pct": -8.01,
    "currency": "USD",
-   "as_of": "2026-12-06T08:05:45Z"
+   "as_of": "2026-12-07T08:54:25Z"
   },
   {
    "symbol": "ASML",
@@ -95,7 +95,7 @@
    "price": 1323.35,
    "change_pct": -3.28,
    "currency": "USD",
-   "as_of": "2026-12-06T08:05:45Z"
+   "as_of": "2026-12-07T08:54:25Z"
   },
   {
    "symbol": "AMAT",
@@ -103,7 +103,7 @@
    "price": 321.6,
    "change_pct": -6.53,
    "currency": "USD",
-   "as_of": "2026-12-06T08:05:45Z"
+   "as_of": "2026-12-07T08:54:25Z"
   },
   {
    "symbol": "LRCX",
@@ -111,7 +111,7 @@
    "price": 196.5,
    "change_pct": -6.85,
    "currency": "USD",
-   "as_of": "2026-12-06T08:05:45Z"
+   "as_of": "2026-12-07T08:54:25Z"
   },
   {
    "symbol": "KLAC",
@@ -119,15 +119,15 @@
    "price": 145.65,
    "change_pct": -5.6,
    "currency": "USD",
-   "as_of": "2026-12-06T08:05:45Z"
+   "as_of": "2026-12-07T08:54:25Z"
   },
   {
    "symbol": "8035.T",
    "name": "Tokyo Electron",
-   "price": 8536.0,
-   "change_pct": -6.91,
+   "price": 8335.0,
+   "change_pct": -2.35,
    "currency": "JPY",
-   "as_of": "2026-12-06T08:05:45Z"
+   "as_of": "2026-12-07T08:54:25Z"
   },
   {
    "symbol": "SNPS",
@@ -135,7 +135,7 @@
    "price": 406.45,
    "change_pct": -4.58,
    "currency": "USD",
-   "as_of": "2026-12-06T08:05:45Z"
+   "as_of": "2026-12-07T08:54:25Z"
   },
   {
    "symbol": "CDNS",
@@ -143,7 +143,7 @@
    "price": 292.62,
    "change_pct": -4.44,
    "currency": "USD",
-   "as_of": "2026-12-06T08:05:45Z"
+   "as_of": "2026-12-07T08:54:26Z"
   },
   {
    "symbol": "^SOX",
@@ -151,7 +151,7 @@
    "price": 9362.48,
    "change_pct": -6.4,
    "currency": "USD",
-   "as_of": "2026-12-06T08:05:45Z"
+   "as_of": "2026-12-07T08:54:26Z"
   }
  ]
 }
