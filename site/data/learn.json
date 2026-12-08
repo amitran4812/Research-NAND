@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-08T11:16:39Z",
+ "updated": "2026-12-08T23:56:32Z",
  "items": [
+  {
+   "id": "e29962f5bf6c",
+   "title": "SMIC Co-Founder Predicts China’s Semiconductor Industry Will Stand “Shoulder To Shoulder” With The U.S. By 2032, Despite Being Unable To Scale Past The 7nm Barrier",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdEdwaGxWRVhVUG9GSGZoVjd0ampraWN5ZzRZVEctRVhEblByYTJ4VGNNYmtVT2sxVlE2SUdPLTJTY2k1STN0YnhPQVJiTS00U2QtbmNaYXU4UW5YMDhheGRRSDdkSTFtS1Bud1ZnY252OG1UaTlaX1hRMEhtMVFYaThRaDZDTWlJdWhDetIBkgFBVV95cUxNWE9ZN2Q4VFhaLTRhM2lHNGozVTBtYVFYcl9oM2s5aTdFWHQ1QmhIQkN0TG1YVFFPRFZtdXVaOWwteHBLa1dfdTFYdUhObU10aXA1Z2V6R3hWb1VyS3g2dkNCclNOajBYTVh6ektOZ1hQOTk5c0ItZVYwLVJFOF9rSVV3UnBwZnJqd25fWFZmVFZzQQ?oc=5",
+   "source": "Wccftech",
+   "kind": "interview",
+   "thumbnail": null,
+   "description": "",
+   "published": "2026-12-08T16:58:10Z",
+   "topics": []
+  },
+  {
+   "id": "16a46c93247a",
+   "title": "Nvidia lawyer contradicts CEO Huang by praising his 'amazing' memory",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTldHanVMYTdESEFwZU0xaUxpNlFuQjduMkxNczJzcjdGdkY0R25pcFF6MzcxMlBkakpSeWphd0Ztc1VKX3RVQjNUVThVYkxzZ0dhOUtpOEUxS2p2eFJfQkNJa1FXOWlzQnE1c0RsbHV3THNqZGtwb2U4UDJDZHdWWUtLSzlVdmd3cTFldlJJc2RSdmF1UUZGalo3VmR2amFGUmFXZXRCZTZ0YW8teFFWUFM0ZTBnSllMWjV5N2JfUUJnSVRSb0h6NmYwWdIB0AFBVV95cUxPZW96NkM4WUNEYjI0T1EwRUtHSThMU21HYUFzV2ZwdGVrZldxckQ0eHRab3FqSWRQclFjc3BNeHR5REl6QThrNHFadDVtakttaUloRjBwa0JuR2x4YkRScVNtc2hsMjZJMlRVT2pTZ0RxY2V4dy05T3dIUVVNbkRjRFVJa3ZwZC1QWDllMXVjZG5LaklxX1VVektfQzIxcGlSUDdJMnd6TS1Fb290eGNMTDhMWVJGaVlsakZoNGFRZHFfSklKZU9Ga0MxRnBJR3d4?oc=5",
+   "source": "Business Standard",
+   "kind": "interview",
+   "thumbnail": null,
+   "description": "",
+   "published": "2026-12-08T03:45:36Z",
+   "topics": []
+  },
   {
    "id": "483a642bc8f5",
    "title": "BYD, Louis Vuitton, ASML: Why Indian Investors Should Look Beyond US Stocks? Vested CEO Viram Shah Explains",
@@ -1404,20 +1426,6 @@
    "description": "From the A16Z podcast",
    "published": "2026-10-13T00:01:06Z",
    "topics": []
-  },
-  {
-   "id": "fe0de0ceb8e2",
-   "title": "Agentic AI and Why Everyone Wants CPUs Again",
-   "url": "https://www.youtube.com/watch?v=Q_QVlJkyaWc",
-   "source": "TechTechPotato",
-   "kind": "video",
-   "thumbnail": "https://i2.ytimg.com/vi/Q_QVlJkyaWc/hqdefault.jpg",
-   "description": "Agentic AI runs its tools on the CPU, and no vendor tells you how many cores an agent needs. In this keynote at the Design Automation Conference, I compare AMD Venice, Intel Xeon 6, the Arm AGI CPU and Nvidia Vera, then follow the problem down into advanced packaging, CFETs and…",
-   "published": "2026-10-09T13:00:13Z",
-   "topics": [
-    "logic-devices",
-    "packaging"
-   ]
   }
  ],
  "courses": [
