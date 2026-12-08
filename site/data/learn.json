@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T08:54:28Z",
+ "updated": "2026-12-08T02:43:32Z",
  "items": [
   {
    "id": "483a642bc8f5",
@@ -377,7 +377,7 @@
    "kind": "interview",
    "thumbnail": null,
    "description": "",
-   "published": "2026-11-25T23:35:00Z",
+   "published": "2026-11-25T08:00:00Z",
    "topics": []
   },
   {
@@ -1418,17 +1418,6 @@
     "logic-devices",
     "packaging"
    ]
-  },
-  {
-   "id": "96fbcd1f4743",
-   "title": "Beijing Will Not Pace the Frontier: China’s Speed-First AI Safety Regime",
-   "url": "https://newsletter.semianalysis.com/p/beijing-will-not-pace-the-frontier",
-   "source": "SemiAnalysis",
-   "kind": "article",
-   "thumbnail": null,
-   "description": "AI safety is on fire.",
-   "published": "2026-10-08T17:46:05Z",
-   "topics": []
   }
  ],
  "courses": [
