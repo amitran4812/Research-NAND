@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T03:45:48Z",
+ "updated": "2026-12-10T14:53:35Z",
  "items": [
   {
    "id": "9d9ab6660a66",
@@ -339,6 +339,17 @@
    ]
   },
   {
+   "id": "eeab9ae37741",
+   "title": "Huawei Pushes Semiconductor Self-Reliance Amid Sanctions",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTGw2ZEdLeHQzUzZiUnlXc1FWX19yS1ktNVR6bWRtcE1HUW5YVGdBNUh1RmpzNzd0T2RsakVBMXNUNlBoOE1pOFY3SW5vWFNsZ1pITUFtZ05ucldNRFY5TlJrTmxrQTFZVnh4c0VibnBVMVZOVTdMa1FYWmY5QWVqT3NBREYtTzlr?oc=5",
+   "source": "조선일보",
+   "kind": "interview",
+   "thumbnail": null,
+   "description": "",
+   "published": "2026-11-28T08:00:00Z",
+   "topics": []
+  },
+  {
    "id": "99dbe3403628",
    "title": "Huawei Advances AI Semiconductor Trio Amid U.S. Sanctions",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTGw2ZEdLeHQzUzZiUnlXc1FWX19yS1ktNVR6bWRtcE1HUW5YVGdBNUh1RmpzNzd0T2RsakVBMXNUNlBoOE1pOFY3SW5vWFNsZ1pITUFtZ05ucldNRFY5TlJrTmxrQTFZVnh4c0VibnBVMVZOVTdMa1FYWmY5QWVqT3NBREYtTzlr?oc=5",
@@ -361,17 +372,6 @@
    "topics": [
     "modeling"
    ]
-  },
-  {
-   "id": "eeab9ae37741",
-   "title": "Huawei Pushes Semiconductor Self-Reliance Amid Sanctions",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTGw2ZEdLeHQzUzZiUnlXc1FWX19yS1ktNVR6bWRtcE1HUW5YVGdBNUh1RmpzNzd0T2RsakVBMXNUNlBoOE1pOFY3SW5vWFNsZ1pITUFtZ05ucldNRFY5TlJrTmxrQTFZVnh4c0VibnBVMVZOVTdMa1FYWmY5QWVqT3NBREYtTzlr?oc=5",
-   "source": "조선일보",
-   "kind": "interview",
-   "thumbnail": null,
-   "description": "",
-   "published": "2026-11-27T15:39:45Z",
-   "topics": []
   },
   {
    "id": "06a3a36e9dcb",
