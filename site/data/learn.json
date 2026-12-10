@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-09T12:00:33Z",
+ "updated": "2026-12-10T03:45:48Z",
  "items": [
+  {
+   "id": "9d9ab6660a66",
+   "title": "TSMC A16 vs. Intel 18A-P & Samsung SF2P, High-NA EUV Stitching, CFETs, 1000L NAND, 3D & Z-Angle DRAM, and More",
+   "url": "https://newsletter.semianalysis.com/p/vlsi2026",
+   "source": "SemiAnalysis",
+   "kind": "article",
+   "thumbnail": "https://substackcdn.com/image/fetch/$s_!vJIK!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F169ddf92-5ef3-4c76-bfaa-579b41302ebe_1820x1024.png",
+   "description": "VLSI 2026 Roundup",
+   "published": "2026-12-10T02:40:53Z",
+   "topics": [
+    "dram",
+    "nand",
+    "logic-devices",
+    "process",
+    "vlsi"
+   ]
+  },
   {
    "id": "e29962f5bf6c",
    "title": "SMIC Co-Founder Predicts China’s Semiconductor Industry Will Stand “Shoulder To Shoulder” With The U.S. By 2032, Despite Being Unable To Scale Past The 7nm Barrier",
