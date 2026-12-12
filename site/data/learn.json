@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:49:08Z",
+ "updated": "2026-12-12T06:15:38Z",
  "items": [
   {
    "id": "6d9a579d74a0",
@@ -1477,17 +1477,6 @@
    "thumbnail": "https://i2.ytimg.com/vi/Y7VigDmUds8/hqdefault.jpg",
    "description": "Meta builds its own AI accelerators, and at Hot Chips 2026 it presents the next two: the MTIA 300 for training and the MTIA 400 for generative AI and recommendation. Recommendation compute at Meta grows 3x a year, and GPUs sit idle waiting on memory for those workloads. I also…",
    "published": "2026-10-13T13:00:30Z",
-   "topics": []
-  },
-  {
-   "id": "de553a58bd0f",
-   "title": "Pat Gelsinger : Why This is the Best Time to Build Hardware",
-   "url": "https://thechipletter.substack.com/p/pat-gelsinger-why-this-is-the-best",
-   "source": "The Chip Letter",
-   "kind": "article",
-   "thumbnail": "https://substackcdn.com/image/youtube/w_728,c_limit/1Q_7yU7FZ1k",
-   "description": "From the A16Z podcast",
-   "published": "2026-10-13T00:01:06Z",
    "topics": []
   }
  ],
