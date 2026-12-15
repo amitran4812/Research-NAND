@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-14T14:49:58Z",
+ "updated": "2026-12-15T10:30:43Z",
  "items": [
+  {
+   "id": "95cc873b03bd",
+   "title": "MU, SNDK, SKHY In Focus: Counterpoint Says Smartphones With Recycled Memory Will Double Next Year Amid Record Chip Prices",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNSFphaXhqSDVXQ3AwUVFfejd1T200cnVSVWpScTRrc0hGNFdWME9hMEpXbDRwRnZhLXdKU0ZzMmN3SzhQVXpma1B5UWEwX014R25OSW1nX1l0YXNhUjFzbXg0ZmJFc2ZTWEJDNnlmNkI0YzRDSnVYWHU2c0JOU2tiZnR1S2U1R2xiV25xbUdxN05HUHpjcDg2Z19neGI4cUtZUmMxUUJIemx4MmJYLXFiYVpBUnMxX3B6eVR5ekU2aXN2UENuaW91c25NVUp3QjBWRnB6dXV3b29xajN1dzM3Mm1qRFlOdHZqbE1JZ1JnOGFOZVZsOEdONmNFd0hLWGhxaTBfSkJnUkxhczA?oc=5",
+   "source": "TradingView",
+   "kind": "interview",
+   "thumbnail": null,
+   "description": "",
+   "published": "2026-12-15T09:29:26Z",
+   "topics": []
+  },
+  {
+   "id": "d0438d26b807",
+   "title": "SK hynix: \"Memory Is AI Performance\"... Unveils 'Customized AI Memory' Strategy",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RZFF6Y1Fxck41eWtWSDZrWUdHR1JYVGYtQmkzTUJMZWdHYmg1SjZTUk5NenpnZThpbEpDNGlYRk84LV95NC1veEw4THR1dG52bzFKMkZrNDdYUXpLWWMtYmM2TDM?oc=5",
+   "source": "아시아경제",
+   "kind": "interview",
+   "thumbnail": null,
+   "description": "",
+   "published": "2026-12-15T07:09:42Z",
+   "topics": []
+  },
+  {
+   "id": "e1bd70296a30",
+   "title": "SK Hynix Declares Shift in AI Memory Paradigm: \"The Capacity-and-Price Race Is Over\"",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wRjdPOWFYV2wyMkFfaHdqTURUOU5lQTZEWlRoVG5CeEVRUmhFbV9vTjZPMHp6S2ZsSEYzcFJRMThManlZMUxZMlpNWUVHTlM0bDhCNGI5bHJwSnlGTXMtQ1VKOU50SEpqdS01dUhIMmg2SGVadlE?oc=5",
+   "source": "BigGo Finance",
+   "kind": "interview",
+   "thumbnail": null,
+   "description": "",
+   "published": "2026-12-15T05:56:00Z",
+   "topics": []
+  },
+  {
+   "id": "17757c4c7183",
+   "title": "SK hynix unveils vision for integrated AI memory platform",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5GYVpSaTk0TEs3TFhWQlg3WjJTdTZubnFyZEtyY0VMeG8yV1YwY25GY1NJOFNqcnNoaExoa3B5NHZqUEZ2WnA4WlBqVkdoSlF5eHUwNG16QlNkc0tGcFdYVTZxWFAzWUp3VU1vaVk2anRXNERUSG1rTmdn0gGOAUFVX3lxTE1YRGxnOWtLM2ZjYlpMckYwQnNIWHhUR0h6VENMTmcwYlp6cEJJSS1EXzhZTl96REx2ZjQySlFOdDcxMmNXN1lSTWtMVWRaZHpEd3hjNWQxbjMxSXN5SzVhZ1J0VE9JTlFPSldrY3hVamxrUjNZX0hzMHBEUTcycTFJVnBWV182QVR5dGpFUVE?oc=5",
+   "source": "Chosunbiz",
+   "kind": "interview",
+   "thumbnail": null,
+   "description": "",
+   "published": "2026-12-15T05:35:00Z",
+   "topics": []
+  },
   {
    "id": "31561e5a4161",
    "title": "Why Airlines Don’t Make Airplanes",
@@ -1519,20 +1563,6 @@
    "description": "IBM's next-generation Z processor doesn't just run Z; it runs Arm natively too, and at 5.7 GHz that makes it the fastest Arm chip ever made. At Hot Chips 2026, IBM opened day one by unveiling a dual-ISA core that switches between z/Architecture and Armv9.3 on a per-thread…",
    "published": "2026-10-16T13:00:24Z",
    "topics": []
-  },
-  {
-   "id": "2bcdcac996ea",
-   "title": "ASML Is Building a Hybrid Bonding Tool!",
-   "url": "https://newsletter.semianalysis.com/p/asml-is-building-a-hybrid-bonding",
-   "source": "SemiAnalysis",
-   "kind": "article",
-   "thumbnail": null,
-   "description": "ASML is building a hybrid bonding tool! The company has not announced anything yet, but its patent filings, a news report and its own roadmap all suggest so.",
-   "published": "2026-10-15T19:27:20Z",
-   "topics": [
-    "packaging",
-    "process"
-   ]
   }
  ],
  "courses": [
