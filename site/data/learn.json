@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-15T10:30:43Z",
+ "updated": "2026-12-15T19:54:07Z",
  "items": [
+  {
+   "id": "7ff7c199d976",
+   "title": "SK Hynix pitches custom AI memory built on one common cell at IEDM",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcFJnamVnVGozMVRkTHpzbGVoSzYwSHJBSU1fOXpIeUxTNy1yejRBS25BdG00Y0lsVVJlemcyZkcwVk5tZGZpYkEzZjl0QUhKdEJFM2JPWE5LOTlhZUhzZE1HNWtDSlh4TjRScGZWSlVhMzloTHFmRHRpaWpIT2dmWVJkemVUNkJlR3NhY2lDSHo?oc=5",
+   "source": "MLQ.ai",
+   "kind": "interview",
+   "thumbnail": null,
+   "description": "",
+   "published": "2026-12-15T11:49:05Z",
+   "topics": []
+  },
   {
    "id": "95cc873b03bd",
    "title": "MU, SNDK, SKHY In Focus: Counterpoint Says Smartphones With Recycled Memory Will Double Next Year Amid Record Chip Prices",
@@ -13,6 +24,17 @@
    "topics": []
   },
   {
+   "id": "02f00e6981ca",
+   "title": "‘Memory performance is AI performance’: SK hynix presents vision for integrated AI memory platform in IEDM 2026 plenary keynote",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FY2NIa0s5Tk0tcnVaWkoyRmVNX3dwQUZnTmRaOHpLV3pyaG96UlpIUTJsUjcwZ3VOVUVFbUtzUkxXSVI2Ymw4MjNQdW9hcHJ5dTVja2FoeWJtOEEwV2tTNV9RTWp0bFE?oc=5",
+   "source": "SK hynix",
+   "kind": "interview",
+   "thumbnail": null,
+   "description": "",
+   "published": "2026-12-15T08:32:45Z",
+   "topics": []
+  },
+  {
    "id": "d0438d26b807",
    "title": "SK hynix: \"Memory Is AI Performance\"... Unveils 'Customized AI Memory' Strategy",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RZFF6Y1Fxck41eWtWSDZrWUdHR1JYVGYtQmkzTUJMZWdHYmg1SjZTUk5NenpnZThpbEpDNGlYRk84LV95NC1veEw4THR1dG52bzFKMkZrNDdYUXpLWWMtYmM2TDM?oc=5",
@@ -21,6 +43,17 @@
    "thumbnail": null,
    "description": "",
    "published": "2026-12-15T07:09:42Z",
+   "topics": []
+  },
+  {
+   "id": "619eca900092",
+   "title": "SK Hynix Declares AI Memory Paradigm Shift: \"The Capacity and Price War Is Over\"",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wRjdPOWFYV2wyMkFfaHdqTURUOU5lQTZEWlRoVG5CeEVRUmhFbV9vTjZPMHp6S2ZsSEYzcFJRMThManlZMUxZMlpNWUVHTlM0bDhCNGI5bHJwSnlGTXMtQ1VKOU50SEpqdS01dUhIMmg2SGVadlE?oc=5",
+   "source": "BigGo Finance",
+   "kind": "interview",
+   "thumbnail": null,
+   "description": "",
+   "published": "2026-12-15T05:56:00Z",
    "topics": []
   },
   {
@@ -1552,17 +1585,6 @@
    "topics": [
     "industry"
    ]
-  },
-  {
-   "id": "622c77508c56",
-   "title": "The Fastest Arm CPU Is... An IBM Mainframe?",
-   "url": "https://www.youtube.com/watch?v=0oNqfLl6YPE",
-   "source": "TechTechPotato",
-   "kind": "video",
-   "thumbnail": "https://i1.ytimg.com/vi/0oNqfLl6YPE/hqdefault.jpg",
-   "description": "IBM's next-generation Z processor doesn't just run Z; it runs Arm natively too, and at 5.7 GHz that makes it the fastest Arm chip ever made. At Hot Chips 2026, IBM opened day one by unveiling a dual-ISA core that switches between z/Architecture and Armv9.3 on a per-thread…",
-   "published": "2026-10-16T13:00:24Z",
-   "topics": []
   }
  ],
  "courses": [
