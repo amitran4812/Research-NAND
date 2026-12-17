@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-17T06:25:40Z",
+ "updated": "2026-12-17T18:14:02Z",
  "items": [
+  {
+   "id": "5108541dddd5",
+   "title": "Ingot We Trust: Musk’s Moves Towards U.S. Solar Supremacy",
+   "url": "https://newsletter.semianalysis.com/p/ingot-we-trust-musks-moves-towards",
+   "source": "SemiAnalysis",
+   "kind": "article",
+   "thumbnail": "https://substackcdn.com/image/fetch/$s_!KBvG!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5:0.5!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F98d9d92d-add2-494e-b094-a81304ce6fa7_1536x1024.png",
+   "description": "How ChipBook data led us to Tesla's Fort Bend and SpaceX's Bastrop solar fabs, why the tools arrived years early, the HJT and TOPCon split, and what 2,102 crystal pullers mean in gigawatts and land",
+   "published": "2026-12-17T15:05:16Z",
+   "topics": []
+  },
+  {
+   "id": "0ab5cb2859a6",
+   "title": "Different AI services require different ‘optimal memory’ solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vRmg2WUdBV3ZscmJubFZKbnFCdDZ6NTIyR3NnLWYyQjZNT2pMclVUQWVTMVlSM2lVZTQzWFl2TEszX3lhdjFiLWE1Y1VRVHlDaEtveEc3QzBaaGZnV1E0?oc=5",
+   "source": "SK hynix",
+   "kind": "interview",
+   "thumbnail": null,
+   "description": "",
+   "published": "2026-12-17T08:01:29Z",
+   "topics": [
+    "dram",
+    "vlsi"
+   ]
+  },
+  {
+   "id": "70d88dcd30e8",
+   "title": "Indxx CEO: Korean Investors World's Most Global, Active; Healthcare, Copper Top 2027 Picks",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1NdVVsd0ZMUWJOZENRZ3VnQmtsNERfd05vUE95UUJrWU5idXVJbzhtbkEyMUtTQUV1UU5ERHNOUlZuRy1zR2ZiV1drLXM3aUE?oc=5",
+   "source": "매일경제",
+   "kind": "interview",
+   "thumbnail": null,
+   "description": "",
+   "published": "2026-12-17T05:18:30Z",
+   "topics": []
+  },
   {
    "id": "fc065b6686da",
    "title": "SK Hynix targets custom memory chips with new design strategy",
@@ -120,6 +156,17 @@
    "thumbnail": null,
    "description": "",
    "published": "2026-12-15T05:35:00Z",
+   "topics": []
+  },
+  {
+   "id": "96a9c0c3cda9",
+   "title": "Semiconductor leaders are now the 'popular kids'",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWVZhSkdhYW9sNklpai1vdURZVDgtTm9UMm5SQVA4bGJPZnU5WTFPTy12WXU0RXA4d2l3UnoyaUowQzBqRVJNMkdiY3JsVHpGTW03RU5sbzJRbTM0eDFwb2VHRFBHaFJmYjZUUXVqZGhjZXlSa0lhN090TmpSWTZocnVMWQ?oc=5",
+   "source": "SiliconANGLE",
+   "kind": "interview",
+   "thumbnail": null,
+   "description": "",
+   "published": "2026-12-14T19:27:00Z",
    "topics": []
   },
   {
