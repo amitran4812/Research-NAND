@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-16T21:33:17Z",
+ "updated": "2026-12-17T06:25:40Z",
  "items": [
+  {
+   "id": "fc065b6686da",
+   "title": "SK Hynix targets custom memory chips with new design strategy",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRGFWMVRST1B2OVgwbkJmeUNxOV9MRW1GVDZaT0tEUVFmZnNVS25TSVY3Q3c5bzJDa1M1N3ZwTUhWVE1tLWFYWl9OSmdudkhieVFST1NpRlRFRDgwakF6R3lyTDZ3NkV5VF9LSUhTQ1hiNUhnTmN6eldXU0VoUURNVm5na3c0R3V6bGE0UA?oc=5",
+   "source": "digitimes",
+   "kind": "interview",
+   "thumbnail": null,
+   "description": "",
+   "published": "2026-12-17T04:06:36Z",
+   "topics": []
+  },
+  {
+   "id": "8d58a72b8ea5",
+   "title": "Apple and Micron announce $8.5 billion deal for US-made memory chips",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRzY5RWZjUnhVMS1HM1VkdllNMzVnelN3dzhWTTQ1aUVad1pNeUhqM2l3R0JlTzZMeVFsTnY4RGxxTzVtWVExenVCc0pOemdUdV8tcnhVTmZ3bXRlbXJPRlA5dHZGbUdqNmZ6b1l1SVRFWnZSWkI0SXc2MDAtMjlqOWktaFNsbjdZNFgyM2VwNEd4OUduWVJ0cnVMUl9zc0U?oc=5",
+   "source": "Cryptopolitan",
+   "kind": "interview",
+   "thumbnail": null,
+   "description": "",
+   "published": "2026-12-16T22:24:25Z",
+   "topics": []
+  },
   {
    "id": "f69b7cf56234",
    "title": "SK hynix to Build Platform for Developing Memory Optimized for Customer AI Systems",
