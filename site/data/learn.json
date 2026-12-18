@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-17T18:14:02Z",
+ "updated": "2026-12-18T05:54:37Z",
  "items": [
+  {
+   "id": "bef0b3f1e40e",
+   "title": "The Missing Piece Between SRAM and HBM",
+   "url": "https://www.youtube.com/watch?v=pxkCeRGgvqM",
+   "source": "Asianometry",
+   "kind": "video",
+   "thumbnail": "https://i1.ytimg.com/vi/pxkCeRGgvqM/hqdefault.jpg",
+   "description": "Links: - Patreon (Support the channel directly!): https://www.patreon.com/Asianometry - X: https://twitter.com/asianometry - Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/ - LinkedIn (feel free to connect):…",
+   "published": "2026-12-17T23:00:21Z",
+   "topics": [
+    "dram",
+    "sram"
+   ]
+  },
   {
    "id": "5108541dddd5",
    "title": "Ingot We Trust: Musk’s Moves Towards U.S. Solar Supremacy",
@@ -112,6 +126,17 @@
    "thumbnail": null,
    "description": "",
    "published": "2026-12-15T08:32:45Z",
+   "topics": []
+  },
+  {
+   "id": "e2eec1cbb5dd",
+   "title": "Samsung, SK hynix look to peripheral circuits for next-generation AI memory",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xM0JyZmR1RE0tVkRHOGowYXdnVzNLbm1KT0lIMnFBbU9nTGM0Y0ItSzdsNlYxODNmbXZtQjlHVFY5eFg0cld2N1UxNmQ3NXpqaTJmc0NlVQ?oc=5",
+   "source": "헤럴드경제",
+   "kind": "interview",
+   "thumbnail": null,
+   "description": "",
+   "published": "2026-12-15T07:43:59Z",
    "topics": []
   },
   {
@@ -1674,19 +1699,6 @@
    "description": "Huawei Ascend 950PR Deep dive & µbenchmarks, DSv4.1 Flash Analysis, DeepSeek support for Ascend",
    "published": "2026-10-21T17:34:38Z",
    "topics": []
-  },
-  {
-   "id": "a5efb530b446",
-   "title": "Datacenters 2027: The Year of Acceleration, +50GW in a Single Year",
-   "url": "https://newsletter.semianalysis.com/p/datacenters-2027-the-year-of-acceleration",
-   "source": "SemiAnalysis",
-   "kind": "article",
-   "thumbnail": null,
-   "description": "60GW Under Construction, SemiAnalysis Leading Indicators, 1.3T of Lease Contracts Signed YTD, The Shortage Could Move to Chips",
-   "published": "2026-10-19T05:39:38Z",
-   "topics": [
-    "industry"
-   ]
   }
  ],
  "courses": [
