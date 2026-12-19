@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:02:54Z",
+ "updated": "2026-12-19T05:42:19Z",
  "items": [
   {
    "id": "doi:10.1016/j.compedu.2026.105802",
@@ -3477,9 +3477,9 @@
     "ai-general"
    ],
    "companies": [],
+   "image": "",
    "first_seen": "2026-12-18T05:52:29Z",
-   "week": "2026-W51",
-   "image": ""
+   "week": "2026-W51"
   },
   {
    "id": "arxiv:2612.27694",
@@ -3505,9 +3505,9 @@
     "ai-general"
    ],
    "companies": [],
+   "image": "",
    "first_seen": "2026-12-18T05:52:29Z",
-   "week": "2026-W51",
-   "image": ""
+   "week": "2026-W51"
   },
   {
    "id": "arxiv:2612.27692",
@@ -3536,9 +3536,9 @@
     "ai-general"
    ],
    "companies": [],
+   "image": "https://arxiv.org/html/2612.27692/2612.27692v1/retrieve.png",
    "first_seen": "2026-12-18T05:52:29Z",
-   "week": "2026-W51",
-   "image": "https://arxiv.org/html/2612.27692/2612.27692v1/retrieve.png"
+   "week": "2026-W51"
   },
   {
    "id": "doi:10.5281/zenodo.25315772",
@@ -4361,9 +4361,9 @@
     "ai-general"
    ],
    "companies": [],
+   "image": "https://arxiv.org/html/2612.27649/2612.27649v1/Relation_ast_similarity_2.png",
    "first_seen": "2026-12-18T05:52:29Z",
-   "week": "2026-W51",
-   "image": "https://arxiv.org/html/2612.27649/2612.27649v1/Relation_ast_similarity_2.png"
+   "week": "2026-W51"
   },
   {
    "id": "arxiv:2612.27648",
@@ -4393,9 +4393,9 @@
     "ai-general"
    ],
    "companies": [],
+   "image": "",
    "first_seen": "2026-12-18T05:52:29Z",
-   "week": "2026-W51",
-   "image": ""
+   "week": "2026-W51"
   },
   {
    "id": "arxiv:2612.27628",
@@ -4425,9 +4425,9 @@
     "ai-general"
    ],
    "companies": [],
+   "image": "",
    "first_seen": "2026-12-18T05:52:29Z",
-   "week": "2026-W51",
-   "image": ""
+   "week": "2026-W51"
   },
   {
    "id": "arxiv:2612.27623",
@@ -4457,9 +4457,9 @@
    "companies": [
     "AMD"
    ],
+   "image": "https://arxiv.org/html/2612.27623/2612.27623v1/acap_programming_optimization_v1.png",
    "first_seen": "2026-12-18T05:52:29Z",
-   "week": "2026-W51",
-   "image": "https://arxiv.org/html/2612.27623/2612.27623v1/acap_programming_optimization_v1.png"
+   "week": "2026-W51"
   },
   {
    "id": "arxiv:2612.27619",
@@ -4484,9 +4484,9 @@
     "ai-general"
    ],
    "companies": [],
+   "image": "",
    "first_seen": "2026-12-18T05:52:29Z",
-   "week": "2026-W51",
-   "image": ""
+   "week": "2026-W51"
   },
   {
    "id": "arxiv:2612.27611",
@@ -4510,9 +4510,9 @@
     "ai-general"
    ],
    "companies": [],
+   "image": "https://arxiv.org/html/2612.27611/2612.27611v1/fig_low_rank_agent_impact_heatmap_capabilities_metrics.png",
    "first_seen": "2026-12-18T05:52:29Z",
-   "week": "2026-W51",
-   "image": "https://arxiv.org/html/2612.27611/2612.27611v1/fig_low_rank_agent_impact_heatmap_capabilities_metrics.png"
+   "week": "2026-W51"
   },
   {
    "id": "arxiv:2612.27603",
@@ -4537,9 +4537,9 @@
     "sram"
    ],
    "companies": [],
+   "image": "https://arxiv.org/html/2612.27603/2612.27603v1/hd-vit_compute.png",
    "first_seen": "2026-12-18T05:52:29Z",
-   "week": "2026-W51",
-   "image": "https://arxiv.org/html/2612.27603/2612.27603v1/hd-vit_compute.png"
+   "week": "2026-W51"
   },
   {
    "id": "arxiv:2612.27558",
@@ -4567,9 +4567,9 @@
     "process"
    ],
    "companies": [],
+   "image": "https://arxiv.org/html/2612.27558/2612.27558v1/figures/hybrid_bonding_f1.png",
    "first_seen": "2026-12-18T05:52:29Z",
-   "week": "2026-W51",
-   "image": "https://arxiv.org/html/2612.27558/2612.27558v1/figures/hybrid_bonding_f1.png"
+   "week": "2026-W51"
   },
   {
    "id": "arxiv:2612.27557",
@@ -4596,9 +4596,9 @@
     "ai-general"
    ],
    "companies": [],
+   "image": "",
    "first_seen": "2026-12-18T05:52:29Z",
-   "week": "2026-W51",
-   "image": ""
+   "week": "2026-W51"
   },
   {
    "id": "arxiv:2612.27545",
@@ -4620,9 +4620,9 @@
     "ai-general"
    ],
    "companies": [],
+   "image": "",
    "first_seen": "2026-12-18T05:52:29Z",
-   "week": "2026-W51",
-   "image": ""
+   "week": "2026-W51"
   },
   {
    "id": "arxiv:2612.27039",
@@ -7990,7 +7990,7 @@
    "abstract": "Cardiovascular monitoring draws on electrical and haemodynamic signals acquired through diverse sensor configurations, yet missing channels and modalities constrain the information available for assessment. Electrical activation, arterial pressure and peripheral pulsation reflect successive events in the cardiac cycle, providing a physiological basis for predicting one waveform from another. Here we introduce CardioQuery, a query-driven cardiovascular foundation model pretrained on 17.3 million waveform windows comprising multilead electrocardiograms (ECGs), photoplethysmograms (PPGs) and arterial blood pressure (ABP). Structured target queries specify the channel, modality, temporal position and task, enabling a shared encoder-decoder to perform seven reconstruction and cross-modal prediction tasks without task-specific fine-tuning. Multiscale encoding and learnable temporal biases model waveform structure and cross-modal timing relationships. Joint ECG and PPG inputs improve ABP prediction over either modality alone, with the 117-million-parameter model achieving a waveform mean absolute error of 10.70 mmHg and a Pearson correlation of 0.920. After task adaptation, reconstructing 12-lead ECGs from leads I and II increased a fixed classifier's diagnostic area under the receiver operating characteristic curve from 0.7255 with zero-filled inputs to 0.8701. Frozen encoder representations support diagnosis across lead configurations and single-modality blood pressure estimation. External-cohort evaluation and controlled interventions characterize reconstruction transfer and the contributions of target queries and architectural components. CardioQuery connects direct waveform prediction from partial observations with reusable physiological representations for cardiovascular assessment.",
    "authors": [
     "Bo Cui",
-    "Yao-Wen Zhang",
+    "Yao-Hua Zhang",
     "M. Tabak",
     "Ying Wang"
    ],
@@ -16674,9 +16674,9 @@
    "companies": [],
    "arxiv_id": "2612.22539",
    "s2_url": "https://www.semanticscholar.org/paper/c2dbc127374c45a44a0d7c4ca8b473299597ac50",
+   "image": "https://arxiv.org/html/2612.22539/2612.22539v2/Figures/Figure1.png",
    "first_seen": "2026-12-18T18:01:44Z",
-   "week": "2026-W51",
-   "image": "https://arxiv.org/html/2612.22539/2612.22539v2/Figures/Figure1.png"
+   "week": "2026-W51"
   },
   {
    "id": "doi:10.6084/m9.figshare.34902909",
@@ -16853,10 +16853,10 @@
     "Yue Yu",
     "Nong Xiao"
    ],
-   "url": "https://arxiv.org/abs/2612.21696",
-   "pdf": null,
-   "doi": null,
-   "venue": "arXiv",
+   "url": "https://doi.org/10.48550/arxiv.2612.21696",
+   "pdf": "https://arxiv.org/pdf/2612.21696",
+   "doi": "10.48550/arxiv.2612.21696",
+   "venue": "arXiv.org",
    "source": "Semantic Scholar",
    "published": "2026-12-14T00:00:00Z",
    "cited_by": 0,
@@ -17130,19 +17130,19 @@
    "title": "Nanbeige4.3-3B: Effective On-Policy Distillation for Strong Compact Agents",
    "abstract": "We present Nanbeige4.3-3B, a compact model built on a Looped Transformer architecture with only 3B non-embedding parameters that delivers strong agentic and reasoning capabilities. Building on Nanbeige4.2-3B, we use Nanbeige4.3-33B as the teacher to strengthen the compact model's ability to handle long-horizon interactions. To bridge the teacher--student capability gap, we introduce On-Policy Distillation (OPD) between supervised fine-tuning (SFT) and reinforcement learning (RL). The objective combines dense token-level supervision on student-generated turns with response-level reward weighting, concentrating distillation on responses where the student has more to learn from the teacher. Our data curation pipeline preserves task diversity while upsampling critical decisions, challenging turns, and student errors, and filtering out turns with unreliable teacher supervision or limited room for improvement. Experiments show that our OPD method delivers substantial standalone gains and supports further improvements through subsequent RL. Across 41 benchmarks spanning coding, tool use, professional office work, deep search, and complex reasoning, Nanbeige4.3-3B outperforms all $\\le$4B baselines by a wide margin and takes the overall lead over larger 9B and 15B models. Its agentic performance is robust across diverse harnesses, leading the compared models in all nine tested benchmark--harness combinations. Even in fast, non-thinking mode, it outperforms similarly sized models with thinking enabled on the evaluated agentic tasks. These results demonstrate strong agentic capabilities at a compact parameter scale, supporting both reasoning-intensive and fast interactive workflows.",
    "authors": [
-    "Nan Yang",
+    "Nanbeige Lab",
+    "Chen Yang",
     "Cheng-Rui Huang",
     "Fu-Feng Lan",
     "Han-Hui Chen",
     "Hao Zhou",
     "Hao-Jia Lin",
-    "Jian-Yong Xia",
-    "Jia-Ying Zhu"
+    "Jian-Yong Xia"
    ],
-   "url": "https://arxiv.org/abs/2612.22025",
-   "pdf": null,
-   "doi": null,
-   "venue": "arXiv",
+   "url": "https://doi.org/10.48550/arxiv.2612.22025",
+   "pdf": "https://arxiv.org/pdf/2612.22025",
+   "doi": "10.48550/arxiv.2612.22025",
+   "venue": "arXiv.org",
    "source": "Semantic Scholar",
    "published": "2026-12-14T00:00:00Z",
    "cited_by": 0,
@@ -18191,10 +18191,10 @@
     "G. Kohlberg",
     "Shyamnath Gollakota"
    ],
-   "url": "https://arxiv.org/abs/2612.22680",
-   "pdf": "https://arxiv.org/pdf/2612.22680v1",
-   "doi": null,
-   "venue": "arXiv",
+   "url": "https://doi.org/10.48550/arxiv.2612.22680",
+   "pdf": "https://arxiv.org/pdf/2612.22680",
+   "doi": "10.48550/arxiv.2612.22680",
+   "venue": "arXiv.org",
    "source": "Semantic Scholar",
    "published": "2026-12-14T00:00:00Z",
    "cited_by": 1,
@@ -18332,10 +18332,10 @@
    "authors": [
     "Tien-Yu Chi"
    ],
-   "url": "https://arxiv.org/abs/2612.21299",
-   "pdf": null,
-   "doi": null,
-   "venue": "arXiv",
+   "url": "https://doi.org/10.48550/arxiv.2612.21299",
+   "pdf": "https://arxiv.org/pdf/2612.21299",
+   "doi": "10.48550/arxiv.2612.21299",
+   "venue": "arXiv.org",
    "source": "Semantic Scholar",
    "published": "2026-12-14T00:00:00Z",
    "cited_by": 0,
@@ -19182,6 +19182,31 @@
    "image": "https://arxiv.org/html/2612.20727/2612.20727v1/images_fig_1.png"
   },
   {
+   "id": "arxiv:2612.23081",
+   "arxiv_id": "2612.23081",
+   "title": "Decoupling Sequence Reading from Target-Selective Latent Recurrence via Asymmetric Two-Sweep Modelin",
+   "abstract": "Standard autoregressive models tie context reading and target computation in one uniform stack, forcing memory/compute to scale symmetrically over long histories and prediction frontiers. Homogeneous looped Transformers relax fixed depth via weight reuse but repeat full-sequence passes and overwrite shared residual workspace. We introduce Asymmetric Two-Sweep Architecture (ATSA), a backbone-agnostic paradigm separating linear-time reading and exclusive prefix maintenance from target-selective latent refinement. Pass 1 processes all N tokens once via a linear-time recurrent encoder, a dense latent sweep over a shared procedure library, and exclusive FP32 prefix memory; Pass 2 gathers only M<<N targets and re-executes same procedure weights conditioned on prefix memory plus Pass-2-only sparse Mixture-of-Experts bank. We prove a bfloat16 stagnation bound requiring FP32 prefix-memory accumulation, and show convexly pooled shared-weight multi-workspace branches incur collinear terminal gradients; a collapse confirmed empirically (W=3 cosine similarity 0.99895). In matched 124M from-scratch study (1.0B FineWeb-Edu tokens), ATSA outperforms modernized Transformer by 1.67 FineWeb-Edu PPL, 2.74 WikiText-103 PPL, 4.31 PPL on 2x length extrapolation, and +2.4 pp on LAMBADA while tracking identical 3:1 single-pass hybrid within 0.19 PPL at fewer parameters (Sweep 2 contributing -9.62 PPL). At 0.88B scale, Sweep-2-only MoE shows growing causal reliance under Experts-Off interventions; post-RL verifiable accuracy doubles (6.0% to 13.4%) with 75.0% unseen-harness agentic transfer; Two-Sweep Jacobian Lens demonstrates 93.5%-100.0% cross-sweep causal edit survival (vs. 18.7% in homogeneous loops) while diagnosing why memory gain alpha=0.1 caps prefix-slot amplitude. Exact streaming primitives sustain zero-offload 256K-token training and 5.44x-5.67x faster margin-verified decoding on one 16 GiB GPU.",
+   "authors": [
+    "Keqin Xie"
+   ],
+   "url": "https://arxiv.org/abs/2612.23081",
+   "pdf": "https://arxiv.org/pdf/2612.23081v1",
+   "doi": null,
+   "venue": "arXiv cs.LG",
+   "source": "arXiv",
+   "published": "2026-12-13T12:55:56Z",
+   "search_topic": "ai-hardware",
+   "hub": "ai",
+   "topics": [
+    "ai-general"
+   ],
+   "companies": [],
+   "image": "",
+   "first_seen": "2026-12-16T06:19:45Z",
+   "s2_url": "https://www.semanticscholar.org/paper/e90a87fd62b2426f9e2b0229ff0fcf61a35b7b64",
+   "week": "2026-W50"
+  },
+  {
    "id": "arxiv:2612.20695",
    "arxiv_id": "2612.20695",
    "title": "Token-Efficient Agent Skill Evolution via Adaptive Experience Selection and Empirical Convergence",
@@ -19608,10 +19633,10 @@
     "Yao Lu",
     "Zhi-Yao Xie"
    ],
-   "url": "https://arxiv.org/abs/2612.20526",
-   "pdf": "https://arxiv.org/pdf/2612.20526v1",
+   "url": "https://doi.org/10.48550/arxiv.2612.20526",
+   "pdf": "https://arxiv.org/pdf/2612.20526",
    "doi": "10.48550/arxiv.2612.20526",
-   "venue": "arXiv",
+   "venue": "arXiv.org",
    "source": "Semantic Scholar",
    "published": "2026-12-13T00:00:00Z",
    "cited_by": 0,
@@ -20309,35 +20334,6 @@
    ],
    "companies": [],
    "first_seen": "2026-12-15T10:28:46Z",
-   "week": "2026-W50"
-  },
-  {
-   "id": "arxiv:2612.23081",
-   "title": "Decoupling Sequence Reading from Target-Selective Latent Recurrence via Asymmetric Two-Sweep Modelin",
-   "abstract": "Standard autoregressive models tie context reading and target computation in one uniform stack, forcing memory/compute to scale symmetrically over long histories and prediction frontiers. Homogeneous looped Transformers relax fixed depth via weight reuse but repeat full-sequence passes and overwrite shared residual workspace. We introduce Asymmetric Two-Sweep Architecture (ATSA), a backbone-agnostic paradigm separating linear-time reading and exclusive prefix maintenance from target-selective latent refinement. Pass 1 processes all N tokens once via a linear-time recurrent encoder, a dense latent sweep over a shared procedure library, and exclusive FP32 prefix memory; Pass 2 gathers only M<<N targets and re-executes same procedure weights conditioned on prefix memory plus Pass-2-only sparse Mixture-of-Experts bank. We prove a bfloat16 stagnation bound requiring FP32 prefix-memory accumulation, and show convexly pooled shared-weight multi-workspace branches incur collinear terminal gradients; a collapse confirmed empirically (W=3 cosine similarity 0.99895). In matched 124M from-scratch study (1.0B FineWeb-Edu tokens), ATSA outperforms modernized Transformer by 1.67 FineWeb-Edu PPL, 2.74 WikiText-103 PPL, 4.31 PPL on 2x length extrapolation, and +2.4 pp on LAMBADA while tracking identical 3:1 single-pass hybrid within 0.19 PPL at fewer parameters (Sweep 2 contributing -9.62 PPL). At 0.88B scale, Sweep-2-only MoE shows growing causal reliance under Experts-Off interventions; post-RL verifiable accuracy doubles (6.0% to 13.4%) with 75.0% unseen-harness agentic transfer; Two-Sweep Jacobian Lens demonstrates 93.5%-100.0% cross-sweep causal edit survival (vs. 18.7% in homogeneous loops) while diagnosing why memory gain alpha=0.1 caps prefix-slot amplitude. Exact streaming primitives sustain zero-offload 256K-token training and 5.44x-5.67x faster margin-verified decoding on one 16 GiB GPU.",
-   "authors": [
-    "Ke-Qin Xie"
-   ],
-   "url": "https://arxiv.org/abs/2612.23081",
-   "pdf": "https://arxiv.org/pdf/2612.23081v1",
-   "doi": null,
-   "venue": "arXiv",
-   "source": "Semantic Scholar",
-   "published": "2026-12-13T00:00:00Z",
-   "cited_by": 0,
-   "s2_url": "https://www.semanticscholar.org/paper/e90a87fd62b2426f9e2b0229ff0fcf61a35b7b64",
-   "s2_fields": [
-    "Computer Science"
-   ],
-   "search_topic": "ai-hardware",
-   "hub": "ai",
-   "topics": [
-    "ai-general"
-   ],
-   "companies": [],
-   "arxiv_id": "2612.23081",
-   "image": "",
-   "first_seen": "2026-12-16T06:19:45Z",
    "week": "2026-W50"
   },
   {
@@ -46286,13 +46282,13 @@
   },
   {
    "id": "doi:10.35848/1347-4065/aecae2",
-   "title": "Effects of nitride thickness on charge storage and programming in Al 2 O 3 /Si 3 N 4 charge trap",
-   "abstract": "The effects of Si 3 N 4 thickness ( t N ) on programming in Al 2 O 3 /Si 3 N 4 (AN) devices were investigated using calibrated Sentaurus technology computer-aided design (TCAD) simulations. With the Al 2 O 3 thickness fixed, t N was varied from 2 to 8 nm to examine the areal density of stored charge ( Q ), the threshold voltage shift (Δ V th ), and the spatial distribution of trapped electrons. After 1 s of programming at 5 V, Q peaked at t N = 2 nm, whereas Δ V th peaked at t N = 3 nm. This difference illustrates how charge position affects Δ V th . For t N = 4–8 nm, increasing t N reduced charge accumulation and Δ V th , accompanied by a lower electric field in Si 3 N 4 . The direct injection peak moved with both t N and programming voltage ( V PGM ), and its displacement with t N was larger at lower V PGM . These results explain how t N affects charge storage and Δ V th through changes in electron injection and the distribution of trapped electrons.",
+   "title": "Effects of nitride thickness on charge storage and programming in Al2O3/Si3N4 charge trap devices",
+   "abstract": "The effects of Si3N4 thickness (tN) on programming in Al2O3/Si3N4 (AN) devices were investigated using calibrated Sentaurus technology computer-aided design simulations. With the Al2O3 thickness fixed, tN was varied from 2 to 8 nm to examine the areal density of stored charge (Q), the threshold voltage shift (ΔVth), and the spatial distribution of trapped electrons. After 1 s of programming at 5 V, Q peaked at tN = 2 nm, whereas ΔVth peaked at tN = 3 nm. This difference illustrates how charge position affects ΔVth. For tN = 4–8 nm, increasing tN reduced charge accumulation and ΔVth, accompanied by a lower electric field in Si3N4. The direct injection peak moved with both tN and programming voltage (VPGM), and its displacement with tN was larger at lower VPGM. These results explain how tN affects charge storage and ΔVth through changes in electron injection and the distribution of trapped electrons.",
    "authors": [
-    "Youngjin Jeon",
+    "Young-Jin Jeon",
     "Joon Hwang",
-    "M. Park",
-    "Jongho Lee",
+    "Min-Kyu Park",
+    "Jong-Ho Lee",
     "Myounggon Kang"
    ],
    "url": "https://doi.org/10.35848/1347-4065/aecae2",
@@ -46303,12 +46299,14 @@
    "published": "2026-12-07T00:00:00Z",
    "cited_by": 0,
    "s2_url": "https://www.semanticscholar.org/paper/93639faa654c3577ee97d378bdab2226429af109",
-   "s2_fields": [],
+   "s2_fields": [
+    "Physics"
+   ],
    "search_topic": "nand",
    "hub": "device",
    "topics": [
     "nand",
-    "modeling"
+    "dielectrics"
    ],
    "companies": [],
    "first_seen": "2026-12-08T23:55:32Z",
@@ -57739,7 +57737,7 @@
     "Hanwool Seong",
     "Jong-Bum Choi",
     "M. Jung",
-    "Joonhyun Kwon",
+    "Joon-Hyung Kwon",
     "Byoung-Chul Min",
     "Kyoung-Whan Kim",
     "Heonjin Choi",
@@ -71294,8 +71292,8 @@
     "dram"
    ],
    "companies": [],
-   "arxiv_id": "2610.27371",
    "image": "https://arxiv.org/html/2610.27371/2610.27371v2/Figures/2dvs3d.png",
+   "arxiv_id": "2610.27371",
    "first_seen": "2026-11-14T11:05:09Z",
    "s2_url": "https://www.semanticscholar.org/paper/fb14695938ea66e2cfbbba6d8672044b0eb85be6",
    "week": "2026-W49"
@@ -76429,7 +76427,7 @@
    "abstract": "Nonvolatile memory (NVM) devices are foundational for neuromorphic computing, yet conventional resistive synapses output only positive weights. Signed weights commonly require two-transistor–two-resistor (2T2R) differential cells or peripheral circuits, introducing hardware, programming, and conductance-matching overheads. In this work, we demonstrate an annealing-free, dual-functional ITO/HZO/Ti/Pt device that natively integrates ferroelectric and memristive switching within a single back-end-of-line (BEOL)-compatible stack. In the proposed two-transistor–one-resistor–one-capacitor (2T1R-1C) synapse, ferroelectric polarization encodes the weight sign, while multilevel resistive conductance independently encodes its magnitude. Using this topology and the measured device characteristics, we performed hardware-aware ResNet-18 inference simulations for PathMNIST classification. The proposed scheme avoids pairwise resistive random-access memory (RRAM) conductance matching and achieves a test area under the curve (AUC) of 0.915 under 4-bit quantization, demonstrating its potential for edge neuromorphic computing.",
    "authors": [
     "Xin-Hang Liu",
-    "Bin Cai",
+    "Bing-Qi Cai",
     "Jin-Hui Li",
     "Chao Wu",
     "Kun-hsein Chen",
@@ -93045,6 +93043,34 @@
    "companies": [],
    "first_seen": "2026-11-26T22:01:55Z",
    "field": "Materials Science",
+   "week": "2026-W48"
+  },
+  {
+   "id": "doi:10.5530/jcitation.20260015",
+   "title": "Indian Semiconductor Knowledge Base: Where is the Gap?",
+   "abstract": "This paper attempts to map the Indian knowledge base in the semiconductor industry using two output indicators: publications and patents. Publication data was downloaded from the Web of Science database, and Patent data was downloaded from the WIPO Patentscope database. The result shows that scientific publications in this area are increasing rapidly. China is at the top, followed by the USA. India ranks among the top 10 countries in scientific publications. Similar to scholarly publications, patenting activities are also increasing rapidly. Japan is in the leading position in patents, followed by the US and China. Compound Annual Growth Rate reveals a clear divergence between scientific production and technological innovation. Many countries exhibit strong growth in publications but not in patents. A few countries in Asia (China, South Korea) translate their scientific activities into technological outputs. This shows their strong innovation ecosystems, industrial policy, and R&D commercialization strategy. India has a significant knowledge base in terms of its publication activity. However, there is a substantial gap in the commercialization of technology. The gap lies primarily in establishing a complete, self-sufficient, and innovative ecosystem. This requires focused R&D in manufacturing, raw materials, and advanced packaging, as well as a concerted effort to bridge the talent and skills mismatch across the entire value chain.",
+   "authors": [
+    "Subhadip Mandal",
+    "Swapan Kumar Patra",
+    "Kanu Chakrabarty",
+    "Sankhayan Mukherjee"
+   ],
+   "url": "https://doi.org/10.5530/jcitation.20260015",
+   "pdf": "https://www.jcitation.org/article/5/3/424.pdf",
+   "doi": "10.5530/jcitation.20260015",
+   "venue": "Journal of Data Science, Informetrics, and Citation Studies",
+   "source": "Semantic Scholar",
+   "published": "2026-11-25T00:00:00Z",
+   "cited_by": 0,
+   "s2_url": "https://www.semanticscholar.org/paper/00c4d7823d422efa485e66c56ee6e234cd7e93c7",
+   "s2_fields": [],
+   "search_topic": "packaging",
+   "hub": "device",
+   "topics": [
+    "industry"
+   ],
+   "companies": [],
+   "first_seen": "2026-12-19T05:41:37Z",
    "week": "2026-W48"
   },
   {
@@ -160464,7 +160490,7 @@
    "abstract": "This paper presents QUARC, a highly energy-efficient analog–digital hybrid computing-in-memory (CIM) processor for ternary large language model (LLM) acceleration. QUARC leverages a high-density 3T1C embedded DRAM bitcell and introduces a quad-mode reconfigurable macro with causal-mask-adaptive operation to improve both macro- and system-level energy efficiency. The proposed architecture incorporates four key features. First, a sign-embedded ternary encoding scheme supports both ternary projection and multi-bit attention, enabling area-efficient analog MAC operations. Second, an in-column signed-magnitude SAR ADC reduces ADC area overhead by up to 87.5% and lowers ADC energy consumption by up to 82% through comparison skipping. Third, in-column partial-sum accumulation exploits in-memory digital computation to process only effective bits, reducing accumulation area and energy by 90.5% and 91%, respectively. Fourth, causal-mask-adaptive pipelining dynamically scales with the linearly increasing attention workload and eliminates redundant KV re-computations that can incur up to a $30\\times $ overhead. Implemented in a 28 nm CMOS process, the proposed CIM processor achieves a macro cell density of 1.91 Mb/mm2 and peak macro energy efficiencies of 390 TOPS/W and 48.2 TOPS/W for ternary projection and multi-bit attention, respectively. It also achieves system energy efficiency of 101.4 TOPS/W while maintaining a perplexity of 11.9 on WikiText-2 with 1.3B ternary-LLM.",
    "authors": [
     "Hoichang Jeong",
-    "Minsoo Kim",
+    "Min-Soo Kim",
     "Gyumin Choi",
     "K. Lee"
    ],
@@ -161385,6 +161411,36 @@
    ],
    "companies": [],
    "first_seen": "2026-11-14T11:05:09Z",
+   "week": "2026-W44"
+  },
+  {
+   "id": "doi:10.1109/peac70599.2026.11827677",
+   "title": "Mechanism Analysis and Experimental Verification of Drain-Source Voltage Slope Distortion in Active Dynamic Reverse Bias Testing of SiC MOSFETs",
+   "abstract": "Active dynamic reverse bias testing relies on controlled and repeatable fast reverse-bias voltage transitions at SiC MOSFET terminals. However, drain-source voltage slope distortion, manifested as local slowing or segmented voltage buildup, is not fully described by a single interval-averaged slew rate. This paper relates local slope evolution to transient charging-current support and nonlinear output-charge demand through a signed rate-balance formulation. Experiments on a commercial $\\mathbf{1 2 0 0} \\mathbf{V}$ SiC MOSFET investigate the effects of gate resistance, DC-link voltage, and decoupling-path configuration. The results show that the standard and adjacent interval slopes can respond differently to test conditions, while connection changes can also alter voltage overshoot. Measurements on two additional devices further show that a high standard-interval slope can coexist with substantial slowing in the adjacent interval. These results support combined assessment of interval slopes, voltage overshoot, and the complete waveform when selecting DRB settings. The effect of waveform segmentation on degradation remains to be established.",
+   "authors": [
+    "Zi-Yang Tong",
+    "Tong-Xi Lin",
+    "Hong-Hao Shi",
+    "Tian-Ling Shi",
+    "Xiao-Kang Zhang",
+    "Fei Wang"
+   ],
+   "url": "https://doi.org/10.1109/PEAC70599.2026.11827677",
+   "pdf": null,
+   "doi": "10.1109/PEAC70599.2026.11827677",
+   "venue": "IEEE Power Engineering and Automation Conference",
+   "source": "Semantic Scholar",
+   "published": "2026-11-01T00:00:00Z",
+   "cited_by": 0,
+   "s2_url": "https://www.semanticscholar.org/paper/4bbd642555b940db73af3c5957e6a8d3e861a78f",
+   "s2_fields": [],
+   "search_topic": "power-devices",
+   "hub": "device",
+   "topics": [
+    "power-devices"
+   ],
+   "companies": [],
+   "first_seen": "2026-12-19T05:41:37Z",
    "week": "2026-W44"
   },
   {
@@ -163957,7 +164013,7 @@
    "venue": "arXiv",
    "source": "Semantic Scholar",
    "published": "2026-11-01T00:00:00Z",
-   "cited_by": 0,
+   "cited_by": 1,
    "s2_url": "https://www.semanticscholar.org/paper/e26b9d8799acc298c95fce47f315cca55afa2669",
    "s2_fields": [
     "Computer Science"
@@ -174822,8 +174878,8 @@
     "process"
    ],
    "companies": [],
-   "s2_url": "https://www.semanticscholar.org/paper/69d15652562db76eac9e3a0914d0f786245c5436",
    "first_seen": "2026-11-14T11:05:09Z",
+   "s2_url": "https://www.semanticscholar.org/paper/69d15652562db76eac9e3a0914d0f786245c5436",
    "week": "2026-W43"
   },
   {
@@ -202247,320 +202303,6 @@
    "hub": "device",
    "topics": [
     "nand"
-   ],
-   "companies": [],
-   "first_seen": "2026-11-14T11:05:09Z",
-   "week": "2026-W39"
-  },
-  {
-   "id": "doi:10.17812/ajsmr.v12.i3.2026-30231",
-   "title": "Superconducting Devices, Thin Film Preparation Methods and Conducting Polymers as Sensor Devices",
-   "abstract": "Thin film technology has become the cornerstone of modern sensor manufacturing, enabling the convergence of miniaturisation, multifunctionality, and cost effective mass production. The ssuperconducting materials, thin-film technologies, and electrically conducting polymers represent three important areas of modern functional-materials research with applications extending from quantum electronics and energy technologies to chemical, environmental, biomedical, and wearable sensors. Superconductors exhibit zero electrical resistance below a critical temperature, expulsion of magnetic flux, and other quantum phenomena that enable highly sensitive electronic devices such as Josephson junctions, superconducting quantum interference devices (SQUIDs), superconducting detectors, resonators, and quantum circuits. This paper surveys the latest advances in deposition techniques ranging from magnetron sputtering and chemical vapour deposition to atomic layer deposition (ALD) and ink jet printed sol gel processes and examines how their unique material control capabilities translate into performance gains across the sensor spectrum (chemical, physical, and bio sensing) by integrating nanoscale thickness control (≤ 10 nm) with engineered micro architectures (e.g., porous Nano layers, multilayer stacks, and gradient index films), developers can tailor electrical, optical, and mechanical transduction pathways with unprecedented precision. Case studies on gas phase metal oxide chemi-resistors, piezo electric MEMS pressure sensors, and plasmonic biosensors illustrate the synergistic relationship between film composition, micro structure, and signal fidelity.",
-   "authors": [
-    "Krishnaiah Bogi"
-   ],
-   "url": "https://doi.org/10.17812/ajsmr.v12.i3.2026-30231",
-   "pdf": "https://ajsmrjournal.com/editorial/uploads/articles/4_pdf_780a2b5fdf131a85.pdf",
-   "doi": "10.17812/ajsmr.v12.i3.2026-30231",
-   "venue": "The American Journal of Science and Medical Research",
-   "source": "Semantic Scholar",
-   "published": "2026-09-26T00:00:00Z",
-   "cited_by": 0,
-   "s2_url": "https://www.semanticscholar.org/paper/e6803abd54ad130737136decf589e3dfaaa6166e",
-   "s2_fields": [],
-   "search_topic": "process",
-   "hub": "device",
-   "topics": [
-    "process"
-   ],
-   "companies": [],
-   "first_seen": "2026-11-14T11:05:09Z",
-   "week": "2026-W39"
-  },
-  {
-   "id": "doi:10.48550/arxiv.2609.32801",
-   "title": "PlanGuard: A Guardrail for Multi-Step Plan Safety in Embodied Agents",
-   "abstract": "Embodied task planners may produce multi-step plans whose subtask dependencies and interactions with the environment create physical risks during execution. Yet existing safeguards overlook such compositional risks, as general-purpose guardrails focus on semantic harm and embodied safety detectors assess subtasks in isolation. To address this gap, we introduce PlanGuard, the first pre-execution detector that evaluates the physical safety of a complete multi-step plan in its current environment. For training and evaluation, we construct a Multi-Step Plan Safety (MSP-Safe) dataset through paired task construction, plan generation using diverse planners, and safety annotation by three judges. Task-oriented SFT on MSP-Safe establishes fundamental plan-safety assessment capabilities, yet a substantial gap remains between compact models suitable for real-time deployment and stronger but costlier large models. Accordingly, we propose Strong-Teacher Adaptive Compensation for On-Policy Distillation (STAC-OPD), which provides compact models with adaptive strong-teacher supervision along their on-policy trajectories. It combines token-level distribution transfer from a fine-tuned strong teacher with probability-routed sequence-level compensation, retaining student-generated targets when the student favors the reference safety decision and using teacher-reconstructed targets otherwise. Across all test subsets, PlanGuard-2B achieves average 87.15% ACC and 87.21% F1, demonstrating effective whole-plan physical-risk detection at compact model scale. Code and dataset will be publicly released.",
-   "authors": [
-    "Jun-Chi Chen",
-    "Chang-Tao Miao",
-    "Yu Xiang",
-    "Zhen-Chao Jin",
-    "Hao-Jie Yuan",
-    "Qi Chu",
-    "Tao Gong",
-    "He Liu"
-   ],
-   "url": "https://doi.org/10.48550/arXiv.2609.32801",
-   "pdf": null,
-   "doi": "10.48550/arXiv.2609.32801",
-   "venue": "arXiv.org",
-   "source": "Semantic Scholar",
-   "published": "2026-09-26T00:00:00Z",
-   "cited_by": 0,
-   "s2_url": "https://www.semanticscholar.org/paper/9d9ef2bfb644db14dc812a8fbfee0a5adf942926",
-   "s2_fields": [
-    "Computer Science"
-   ],
-   "search_topic": "modeling",
-   "hub": "device",
-   "topics": [
-    "modeling"
-   ],
-   "companies": [],
-   "first_seen": "2026-11-14T11:05:09Z",
-   "week": "2026-W39"
-  },
-  {
-   "id": "doi:10.1109/icsit70359.2026.11766041",
-   "title": "Performance Analysis of Three Channels Nanosheet FET for Low Power Applications",
-   "abstract": "As the traditional MOSFET scaling has already reached its physical limitations, advanced Multigate transistors architectures such as gate all around (GAA) FinFET, nanowire, Nanotube and Nanosheet Field Effect Transistors (NSFETs) are being investigated. NSFETs is preferred over other architectures for sub-10 nm technology nodes attributed to its tremendous control over channels, diminished SCEs, enhanced drive current, and improved scalability compared to FinFET devices. This paper presents the design and analysis of a vertically staked three channels Nanosheet FET structure using visualTCAD device simulator. The electrical performance of NSFET also investigated and analyzed at different gate work function that shows tremendous improvement as IOFF changes from $\\sim {10}^{-{11}}$ to $\\sim {10}^{-{14}} \\mathrm{A} / {\\mu} \\mathrm{m}$. the designed device also shown the improvement in Ion/Ioff from ${1. 2 4 E}^{{+} {0 6}}$ to ${2. 7 7 E}^{{+} {06}^{{6}}}$ as dielectric constant changing from 7 to 21. This demonstrates that NSFET Technology offers significant improvements in device performance and energy efficiency, making it suitable for future ultra-scaled integrated circuits and high-performance low power applications.",
-   "authors": [
-    "Raj Kumar",
-    "Shashi Bala",
-    "Rekha Devi",
-    "Parveen Kumar",
-    "A. Garg"
-   ],
-   "url": "https://doi.org/10.1109/ICSIT70359.2026.11766041",
-   "pdf": "https://doi.org/10.1109/icsit70359.2026.11766041",
-   "doi": "10.1109/ICSIT70359.2026.11766041",
-   "venue": "2026 International Conference on Sustainability, Innovation & Technology (ICSIT)",
-   "source": "Semantic Scholar",
-   "published": "2026-09-26T00:00:00Z",
-   "cited_by": 0,
-   "s2_url": "https://www.semanticscholar.org/paper/c669f3ff9ad4c9a0c8336dfb91d219a1971b71f5",
-   "s2_fields": [],
-   "search_topic": "logic-devices",
-   "hub": "device",
-   "topics": [
-    "logic-devices",
-    "vlsi"
-   ],
-   "companies": [],
-   "first_seen": "2026-11-16T22:39:05Z",
-   "week": "2026-W39"
-  },
-  {
-   "id": "doi:10.1002/smll.75990",
-   "title": "Multistate Ferroelectric Memory for in‐Memory Differential Computing in C ‑Axis‑Oriented HZO‑ZrO 2 Films Enabled by Interfacial Engineering",
-   "abstract": "ABSTRACT The von Neumann bottleneck limits energy‐efficient computing. While ferroelectric hafnium zirconium oxide (HZO) memories are promising for in‐memory computing, achieving high speed, endurance, and reliable multilevel control remains challenging. This work addresses these challenges through interfacial engineering with an ultrathin ZrO 2 seed layer. Atomic‐resolution microscopy reveals that this interlayer promotes preferential c ‐axis orientation of the ferroelectric orthorhombic phase, aligning the polarization axis with the applied electric field. This enables nanosecond (6 ns) switching, long‐term retention (>10 4 s), and stable programming of 10 distinct polarization states. Based on these capabilities, we demonstrate an in‐memory differentiator within a single device. Analog values encoded as discrete polarization levels enable direct first‐ and second‐order derivative calculations, where the transient switching current represents the differential output. This atomic‐scale structural control provides a materials‐to‐system link that may facilitate real‐time, energy‐efficient data processing.",
-   "authors": [
-    "Xianyu Hu",
-    "Xinglong Wang",
-    "Kangping Songjian",
-    "Zixiong Liu",
-    "Zhongfeng Ning",
-    "Yunlei Zhong",
-    "Bowen Shen",
-    "Anquan Jiang"
-   ],
-   "url": "https://doi.org/10.1002/smll.75990",
-   "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/smll.75990",
-   "doi": "10.1002/smll.75990",
-   "venue": "Small",
-   "source": "OpenAlex",
-   "published": "2026-09-26T00:00:00Z",
-   "cited_by": 0,
-   "field": "Engineering",
-   "search_topic": "dielectrics",
-   "hub": "device",
-   "topics": [
-    "emerging-memory",
-    "dielectrics",
-    "reliability"
-   ],
-   "companies": [],
-   "first_seen": "2026-11-14T11:05:09Z",
-   "week": "2026-W39"
-  },
-  {
-   "id": "doi:10.1002/adfm.78752",
-   "title": "Imprint‐Controlled Tuning of Memory Windows in Ferroelectric Nonvolatile Memory Field‐Effect Transistors With Asymmetric Multilayers",
-   "abstract": "ABSTRACT Optimizing the memory characteristics of 2D ferroelectric nonvolatile memory field‐effect transistors (NVMFETs) remains challenging because interface‐trapped charges and fixed charges often induce threshold‐voltage instability and degrade device performance. Here, we demonstrate that ferroelectric imprint engineering in BaTiO 3 /PbTiO 3 (BTO/PTO) multilayer gate dielectrics provides a means of systematically tuning the electrical distinguishability of memory states in NVMFETs employing single‐layer graphene and monolayer MoS 2 channels. By varying the BTO/PTO thickness ratio, the imprint strength was systematically tuned through asymmetric shifts of the ferroelectric hysteresis loops. Interestingly, the dependence of the current‐state separation on imprint strength varied with the channel material. While graphene‐based devices exhibited a monotonic increase in current‐state separation with increasing imprint strength, MoS 2 ‐based devices showed a maximum current‐state separation at an intermediate imprint strength, reflecting the interplay between imprint‐induced polarization modulation and channel carrier transport. These results indicate that engineered ferroelectric imprint can serve as a device‐engineering parameter for tailoring the electrical distinguishability of memory states in 2D ferroelectric NVMFETs, providing guidance for channel‐specific optimization of nonvolatile memory devices.",
-   "authors": [
-    "Eunmi Lee",
-    "Elbadawy A. Kamoun",
-    "Jong Yeog Son",
-    "Ahmed I. Ali",
-    "Ahmed Bakr El Basaty",
-    "Mahmoud M. Maghawry"
-   ],
-   "url": "https://doi.org/10.1002/adfm.78752",
-   "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/adfm.78752",
-   "doi": "10.1002/adfm.78752",
-   "venue": "Advanced Functional Materials",
-   "source": "OpenAlex",
-   "published": "2026-09-26T00:00:00Z",
-   "cited_by": 0,
-   "field": "Engineering",
-   "search_topic": "dielectrics",
-   "hub": "device",
-   "topics": [
-    "materials",
-    "dielectrics"
-   ],
-   "companies": [],
-   "first_seen": "2026-11-14T11:05:09Z",
-   "week": "2026-W39"
-  },
-  {
-   "id": "doi:10.1021/acsami.6c14070",
-   "title": "Ga2O3-Engineered Buried-Channel Transport in Amorphous IGZO Thin-Film Transistors with Improved Mobility and Reliability for DRAM Cell Applications",
-   "abstract": "Amorphous In-Ga-Zn-O (IGZO) thin-film transistors (TFTs) are promising channel candidates for future DRAM cell transistors because of their ultralow off-state leakage, moderate mobility, low-temperature processability, and compatibility with conformal atomic layer deposition (ALD). However, the n-type nature of IGZO commonly leads to negative threshold voltage (Vth), which is unfavorable for DRAM cells that must maintain a low-leakage off state for long retention. In addition, mobility enhancement by increasing the In contribution or reducing Ga content generally pushes Vth further negative and degrades bias-stress reliability. Here, we report a co-designed Ga2O3/IGZO buried-channel stack that mitigates the trade-off among field-effect mobility (µFE), Vth, and bias-stress reliability. Across Devices 1-4, the designed gate-side Ga2O3 thickness, lower-IGZO thickness, and lower-IGZO composition were co-varied to maintain an approximately constant total semiconductor thickness and a positive Vth near 0.8-1.0 V. The optimized Device 3 with a designed 1.5 nm Ga2O3 region exhibited a median µFE of 14.6 ± 0.43 cm2 V-1 s-1, compared with 7.7 ± 0.39 cm2 V-1 s-1 for Device 1, while retaining a median Vth of 0.852 ± 0.020 V (n = 10 TFTs per stack). Separate reliability measurements showed a representative increase in constant-voltage-stress time-to-breakdown from 153 to 7890 s and a 27% lower mean PBTS-induced ΔVth for Device 3 than Device 1 at 104 s and 403 K (0.572 versus 0.786 V; n = 3 each). Structural, chemical, capacitance, and temperature-dependent transport analyses show that the 300 °C O2 anneal and 450 °C Al2O3 gate-dielectric ALD step convert the initially inserted Ga2O3/IGZO bilayer into a partially intermixed gate-side channel. A STEM-EDS-constrained, self-consistent one-dimensional Poisson analysis further shows that In redistribution shifts the calculated charge centroid and carrier-density maximum away from the Al2O3 interface at equal mobile sheet density. Together, these results support a displaced, depth-distributed buried channel that reduces exposure to the trap-sensitive dielectric interface while preserving effective gate control and high-temperature off-state margin.",
-   "authors": [
-    "Taeyoon Lee",
-    "Kwanwoo Song",
-    "Jeewon Bu",
-    "Youngmin Kim",
-    "Jun Hoe Heo",
-    "Jiwan Kim",
-    "Ho Won Jang"
-   ],
-   "url": "https://doi.org/10.1021/acsami.6c14070",
-   "pdf": null,
-   "doi": "10.1021/acsami.6c14070",
-   "venue": "ACS Applied Materials & Interfaces",
-   "source": "OpenAlex",
-   "published": "2026-09-26T00:00:00Z",
-   "cited_by": 0,
-   "field": "Engineering",
-   "search_topic": "dram",
-   "hub": "device",
-   "topics": [
-    "dram",
-    "materials",
-    "dielectrics",
-    "process",
-    "reliability",
-    "power-devices"
-   ],
-   "companies": [],
-   "first_seen": "2026-11-14T11:05:09Z",
-   "week": "2026-W39"
-  },
-  {
-   "id": "doi:10.1109/icsit70359.2026.11766047",
-   "title": "Energy-Efficient 90 NM Binarized Neural Network Inference ASIC for Real-Time Edge AI Image Classification",
-   "abstract": "Binarized Neural Networks (BNNs) replace the floating-point multiply-accumulate (MAC) operation found in conventional deep networks with a bit-wise XNOR followed by a population count, making them an attractive target for energyand area-constrained edge accelerators. This paper presents a fully synthesizable Application-Specific Integrated Circuit (ASIC) implementation of a 784-112-3 BNN classifier in a 90 nm CMOS technology. The proposed architecture comprises a 1024-bit XNOR-popcount hidden-layer datapath, a 128-bit output-layer datapath with signed bias accumulation, an embedded constant-weight read-only memory (ROM), and a finite-state-machine (FSM) controller that sequences neuron evaluation and selects the predicted class via an argmax stage. The design is described in synthesizable Verilog Hardware Description Language (HDL) and mapped using the Cadence Genus Synthesis Solution against the slow process-voltage-temperature (PVT) corner of a 90 nm standard-cell library. Post-synthesis results indicate a total cell count of 14,578, a chip area of $\\mathbf{0. 1 0 3 5} \\mathbf{~ m m}^{\\mathbf{2}}$, a total power dissipation of 6.99 mW, and a worst-case timing slack of 2.732 ns at a 100 MHz target frequency, corresponding to a maximum operating frequency of $\\mathbf{1 3 7. 6 ~ M H z}$ on the slow corner. A complete inference is performed in 123 clock cycles, yielding a per-inference latency of 893 ns and an energy consumption of 6.24 nJ per classification at the maximum frequency. Following synthesis, the design has been carried through a complete place-and-route signoff in Cadence Innovus on the same 90 nm PDK; the post-layout implementation closes timing at 120 MHz with a $\\mathbf{0. 1 5 1 ~ m m}^{2}$ core area and 8.20 mW power, while functional verification on a three-class subset of the MNIST handwritten-digit dataset yields a 98.7% test-set classification accuracy with bitexact RTL-Python agreement across 10,000 regression vectors. The achieved performance positions the proposed accelerator as a competitive candidate for always-on Internet-of-Things (IoT) and edge-AI applications where stringent area and energy budgets prohibit the use of conventional floating-point or fixed-point neural-network engines.",
-   "authors": [
-    "A. Sriram",
-    "Sundharesan G.",
-    "Adhi S.",
-    "Yashasvi L.",
-    "T. Prabakar"
-   ],
-   "url": "https://doi.org/10.1109/ICSIT70359.2026.11766047",
-   "pdf": "https://doi.org/10.1109/icsit70359.2026.11766047",
-   "doi": "10.1109/ICSIT70359.2026.11766047",
-   "venue": "2026 International Conference on Sustainability, Innovation & Technology (ICSIT)",
-   "source": "Semantic Scholar",
-   "published": "2026-09-26T00:00:00Z",
-   "cited_by": 0,
-   "s2_url": "https://www.semanticscholar.org/paper/1048b61b8d037813371c8c765fe2165176c7f849",
-   "s2_fields": [],
-   "search_topic": "vlsi",
-   "hub": "device",
-   "topics": [
-    "vlsi"
-   ],
-   "companies": [
-    "Cadence"
-   ],
-   "first_seen": "2026-11-16T07:05:00Z",
-   "week": "2026-W39"
-  },
-  {
-   "id": "arxiv:2609.32654",
-   "title": "Electro-Thermal Origins of Enhanced Performance and Scalability in Disc-Type Phase-Change Memory",
-   "abstract": "Disc-type phase-change memory is a promising device architecture for analog in-memory computing, enabled by the unique physical properties of ultra-thin phase-change materials and the device geometry. In this study, we develop a comparative analytical framework using compact electro-thermal models to examine the state dependent readout and programming behavior of these devices. The framework provides insight into the fundamental physical mechanisms responsible for their enhanced functionality and highlights promising directions for further device optimization and performance improvement.",
-   "authors": [
-    "G. Syed",
-    "Loris Coccia",
-    "S. Gautam",
-    "V. Jonnalagadda",
-    "Abu Sebastian"
-   ],
-   "url": "https://arxiv.org/abs/2609.32654",
-   "pdf": "https://arxiv.org/pdf/2609.32654v1",
-   "doi": null,
-   "venue": "arXiv",
-   "source": "Semantic Scholar",
-   "published": "2026-09-26T00:00:00Z",
-   "cited_by": 0,
-   "s2_url": "https://www.semanticscholar.org/paper/a02c4d930131fc2d3c9b61e3bfb8bc9b1d4d823d",
-   "s2_fields": [
-    "Physics"
-   ],
-   "search_topic": "emerging-memory",
-   "hub": "device",
-   "topics": [
-    "emerging-memory"
-   ],
-   "companies": [],
-   "arxiv_id": "2609.32654",
-   "image": "",
-   "first_seen": "2026-11-14T11:05:09Z",
-   "week": "2026-W39"
-  },
-  {
-   "id": "doi:10.48550/arxiv.2609.32486",
-   "title": "Elastic Selective Spectral Hybrids for Train-Once, Export-Many Budgeted Inference",
-   "abstract": "Deploying a language model under different computing and latency budgets calls for compact models with different quality-cost trade-offs. Towards this end, elastic spectral state space models provide ordered and temporally decomposed channels that can be truncated, but they are associated with linear time-invariant filters that cannot selectively preserve relevant past information or forget irrelevant information as the context evolves. To address this, we introduce the Elastic Selective Spectral Hybrid (ESSH), which realizes each Hankel spectral channel as an independent recurrent unit using fitted damped rotation modes. It also features an input-dependent decay and write/read gates that make temporal retention and state update input-dependent while preserving channel-wise truncation and a structured recurrence for efficient execution. ESSH combines these selective spectral mixers with sliding-window attention and jointly trains multiple capacities by reducing spectral-channel count and feed-forward width at different rates through a two-rate capacity map with full-model distillation. The resulting models support chunked parallel training and fused recurrent decoding while avoiding computation for discarded channels. At full capacity, ESSH achieves language-modeling quality comparable to similarly sized independently trained models, while smaller exports exhibit a smooth quality-cost trade-off. We validate the effectiveness of the proposed framework using language understanding, retrieval, cross-domain text, and DNA experiments, by assessing quality retention and the trade-off against independently trained and elastic baselines. At the 1.53B model configuration, fused batch-one decoding takes 1.37 ms per token on a B300, providing a 2.14-2.80x speedup over the tested Mamba-2 and Mamba-3 implementations and 3.03x over Transformer++ at matched parameter counts.",
-   "authors": [
-    "Da-Chuan Song",
-    "Chu-Chu Chen",
-    "Xuan Wang"
-   ],
-   "url": "https://doi.org/10.48550/arXiv.2609.32486",
-   "pdf": null,
-   "doi": "10.48550/arXiv.2609.32486",
-   "venue": "arXiv.org",
-   "source": "Semantic Scholar",
-   "published": "2026-09-26T00:00:00Z",
-   "cited_by": 0,
-   "s2_url": "https://www.semanticscholar.org/paper/3e445cf8a30b95901d7083ac463e1f5727eaec61",
-   "s2_fields": [
-    "Computer Science"
-   ],
-   "search_topic": "modeling",
-   "hub": "device",
-   "topics": [
-    "reliability"
-   ],
-   "companies": [],
-   "first_seen": "2026-11-14T11:05:09Z",
-   "week": "2026-W39"
-  },
-  {
-   "id": "doi:10.48550/arxiv.2609.32453",
-   "title": "DRAM: Delta-rule Recurrent Associative Memory for Robot Manipulation Policies",
-   "abstract": "Robotic manipulation is inherently history-dependent, yet most pretrained robotic policies condition on only the current observation or a short temporal window. Equipping such policies with long-term memory remains challenging: existing approaches either feed the backbone multi-frame observation windows, which substantially increase inference cost, or rely on pre-defined semantic features, which limit task generality and may also require the retraining of the backbone to adapt to the memory. We introduce DRAM (Delta-rule Recurrent Associative Memory), a plug-and-play memory module that can be attached to a wide range of pretrained robotic policies, endowing them with long-horizon memory without architectural modification or backbone retraining, requiring only task-specific post-training of the memory module and action expert. DRAM maintains a fixed-size associative memory using gated delta-rule linear attention, with a modified update that incorporates all tokens within each frame in parallel. An architecture-agnostic readout integrates historical context into action prediction across different policy architectures. Experiments show that DRAM consistently improves frozen pretrained policies over short-context baselines and alternative compact memory designs, validating its effectiveness as a fixed-size, post-hoc memory module trained with the backbone frozen.",
-   "authors": [
-    "Xin-Yu Zhao",
-    "Yixiang Shan",
-    "Tao Yang",
-    "Run-Yu Lei",
-    "Yi-Ming Zhao",
-    "Jia-Xing Fan",
-    "Zong-Bao Feng",
-    "Peng Jia"
-   ],
-   "url": "https://doi.org/10.48550/arXiv.2609.32453",
-   "pdf": null,
-   "doi": "10.48550/arXiv.2609.32453",
-   "venue": "arXiv.org",
-   "source": "Semantic Scholar",
-   "published": "2026-09-26T00:00:00Z",
-   "cited_by": 0,
-   "s2_url": "https://www.semanticscholar.org/paper/037774cc303f04cecb4d3123f90628b241ed7423",
-   "s2_fields": [
-    "Computer Science"
-   ],
-   "search_topic": "dram",
-   "hub": "device",
-   "topics": [
-    "dram"
    ],
    "companies": [],
    "first_seen": "2026-11-14T11:05:09Z",
