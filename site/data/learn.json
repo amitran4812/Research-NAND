@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:38:16Z",
+ "updated": "2026-12-20T17:40:08Z",
  "items": [
   {
    "id": "a7c9d3fa808e",
@@ -167,7 +167,7 @@
   {
    "id": "d0438d26b807",
    "title": "SK hynix: \"Memory Is AI Performance\"... Unveils 'Customized AI Memory' Strategy",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5sZzlsaHYyRGJlS2I1RjBxQ2llOVZrNFJLdFVGQnJOWElSZjRiQjNOZGNfb1BQdnl1RUtTa3Baa01LVGhSSE1JWUtHZWFoOWliWVluWmZSQmRRSlNHbzRORmJDZXhEVFZsMk1MUEdxODRxYzY1Zjg3cw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RZFF6Y1Fxck41eWtWSDZrWUdHR1JYVGYtQmkzTUJMZWdHYmg1SjZTUk5NenpnZThpbEpDNGlYRk84LV95NC1veEw4THR1dG52bzFKMkZrNDdYUXpLWWMtYmM2TDM?oc=5",
    "source": "아시아경제",
    "kind": "interview",
    "thumbnail": null,
@@ -1725,17 +1725,6 @@
    "thumbnail": null,
    "description": "Trainium Best for Inference? But now good for Training too, Native Trainium PyTorch, High Quality CI, TorchTitan, GPU Impossible Profiler",
    "published": "2026-10-23T19:06:44Z",
-   "topics": []
-  },
-  {
-   "id": "8633c87217b1",
-   "title": "The Huawei-DeepSeek Symbiosis",
-   "url": "https://newsletter.semianalysis.com/p/huawei-deepseek",
-   "source": "SemiAnalysis",
-   "kind": "article",
-   "thumbnail": null,
-   "description": "Huawei Ascend 950PR Deep dive & µbenchmarks, DSv4.1 Flash Analysis, DeepSeek support for Ascend",
-   "published": "2026-10-21T17:34:38Z",
    "topics": []
   }
  ],
