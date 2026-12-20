@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-19T17:36:46Z",
+ "updated": "2026-12-20T05:38:16Z",
  "items": [
+  {
+   "id": "a7c9d3fa808e",
+   "title": "China’s West Texas: Inside Inner Mongolia’s 34GW Datacenter Market",
+   "url": "https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias",
+   "source": "SemiAnalysis",
+   "kind": "article",
+   "thumbnail": "https://substackcdn.com/image/fetch/$s_!7jJ6!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F630c69aa-6153-4fab-a14d-8882198add26_1671x941.png",
+   "description": "Busy racks, full substations, the world’s tallest cooling tower and a large pipeline waiting on chips, power, and land",
+   "published": "2026-12-20T05:34:35Z",
+   "topics": []
+  },
   {
    "id": "bef0b3f1e40e",
    "title": "The Missing Piece Between SRAM and HBM",
@@ -156,7 +167,7 @@
   {
    "id": "d0438d26b807",
    "title": "SK hynix: \"Memory Is AI Performance\"... Unveils 'Customized AI Memory' Strategy",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RZFF6Y1Fxck41eWtWSDZrWUdHR1JYVGYtQmkzTUJMZWdHYmg1SjZTUk5NenpnZThpbEpDNGlYRk84LV95NC1veEw4THR1dG52bzFKMkZrNDdYUXpLWWMtYmM2TDM?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5sZzlsaHYyRGJlS2I1RjBxQ2llOVZrNFJLdFVGQnJOWElSZjRiQjNOZGNfb1BQdnl1RUtTa3Baa01LVGhSSE1JWUtHZWFoOWliWVluWmZSQmRRSlNHbzRORmJDZXhEVFZsMk1MUEdxODRxYzY1Zjg3cw?oc=5",
    "source": "아시아경제",
    "kind": "interview",
    "thumbnail": null,
