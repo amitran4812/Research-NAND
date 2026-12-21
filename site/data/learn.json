@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-20T17:40:08Z",
+ "updated": "2026-12-21T06:14:58Z",
  "items": [
+  {
+   "id": "edb927adbc52",
+   "title": "Onsens versus Geothermal Energy in Japan",
+   "url": "https://www.youtube.com/watch?v=DOG2lmRNMdA",
+   "source": "Asianometry",
+   "kind": "video",
+   "thumbnail": "https://i1.ytimg.com/vi/DOG2lmRNMdA/hqdefault.jpg",
+   "description": "Links: - Patreon (Support the channel directly!): https://www.patreon.com/Asianometry - X: https://twitter.com/asianometry - Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/ - LinkedIn (feel free to connect):…",
+   "published": "2026-12-20T23:00:39Z",
+   "topics": []
+  },
   {
    "id": "a7c9d3fa808e",
    "title": "China’s West Texas: Inside Inner Mongolia’s 34GW Datacenter Market",
@@ -11,6 +22,19 @@
    "description": "Busy racks, full substations, the world’s tallest cooling tower and a large pipeline waiting on chips, power, and land",
    "published": "2026-12-20T05:34:35Z",
    "topics": []
+  },
+  {
+   "id": "6415a6ffdfb7",
+   "title": "From Transistor Scaling to System-Level Reinvention: IEDM 2026 Insights and the Future of the Semiconductor Industry",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jY0pkdjM0dzY5bUR5SkVUdnFHNDJlZlBuajV0OXJ5bUcxQl9NWUprT0tzSkhkeEwxdDNfa0lCeVpGLW44WDZYcVlNczc5WVFyMlNiRGJwcTVkNG5WOXlsdm1HSjJwcDh6Mkw2VldNbURJX05fbldad09nTkRKYTQ?oc=5",
+   "source": "semivision",
+   "kind": "interview",
+   "thumbnail": null,
+   "description": "",
+   "published": "2026-12-19T13:07:48Z",
+   "topics": [
+    "logic-devices"
+   ]
   },
   {
    "id": "bef0b3f1e40e",
@@ -71,6 +95,17 @@
    "thumbnail": null,
    "description": "",
    "published": "2026-12-17T04:06:36Z",
+   "topics": []
+  },
+  {
+   "id": "4ed96b98f6d7",
+   "title": "SK hynix Presents Vision for Integrated AI Memory Platform at IEDM 2026",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNb1lGQUhQVGZvSmpkcWFTWXRNLWVLbGJfbk5xTzJVcmlabDZIQ0xlNVNLOFhoQkl0TlN3SjdQRzgwWWFuRU40TGNiTms1N0F0ZG5GZ2dydUtiV2d4dHZldU1vMkVFNnl2cXhsQUVLSElJeDl4eDA5YnJRay1Gb3JYbm9LNEQ1UVk3czkyUjFCRndVT1dabmo4YlRDcGdtQXlubng0ejZHN1FjWldCalFKa09VdXU?oc=5",
+   "source": "HPCwire",
+   "kind": "interview",
+   "thumbnail": null,
+   "description": "",
+   "published": "2026-12-16T22:45:21Z",
    "topics": []
   },
   {
