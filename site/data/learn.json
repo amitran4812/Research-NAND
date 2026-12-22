@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-22T07:09:22Z",
+ "updated": "2026-12-22T19:50:28Z",
  "items": [
+  {
+   "id": "9815224a2772",
+   "title": "Even If Nvidia Stumbles, HBM Won't — Why Samsung and SK Hynix Are Smiling",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9nMmdDdzJtU3BiWGRQV2xpWlhSZmxXUFhUQ2tkZ0hOb0NUX0FGcWVoM0ZDb2MtcHlHeDZzVFV5UEVnZ1FyVDhQYlpGOW9lbndPS2FlX0pEd1RobHhuU1hZNTFmSWJYNVpEbGNmNkx3S0JtY1NvakE?oc=5",
+   "source": "BigGo Finance",
+   "kind": "interview",
+   "thumbnail": null,
+   "description": "",
+   "published": "2026-12-21T12:15:43Z",
+   "topics": [
+    "dram"
+   ]
+  },
   {
    "id": "edb927adbc52",
    "title": "Onsens versus Geothermal Energy in Japan",
@@ -236,17 +249,6 @@
    "topics": []
   },
   {
-   "id": "619eca900092",
-   "title": "SK Hynix Declares AI Memory Paradigm Shift: \"The Capacity and Price War Is Over\"",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wRjdPOWFYV2wyMkFfaHdqTURUOU5lQTZEWlRoVG5CeEVRUmhFbV9vTjZPMHp6S2ZsSEYzcFJRMThManlZMUxZMlpNWUVHTlM0bDhCNGI5bHJwSnlGTXMtQ1VKOU50SEpqdS01dUhIMmg2SGVadlE?oc=5",
-   "source": "BigGo Finance",
-   "kind": "interview",
-   "thumbnail": null,
-   "description": "",
-   "published": "2026-12-15T05:56:00Z",
-   "topics": []
-  },
-  {
    "id": "e1bd70296a30",
    "title": "SK Hynix Declares Shift in AI Memory Paradigm: \"The Capacity-and-Price Race Is Over\"",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wRjdPOWFYV2wyMkFfaHdqTURUOU5lQTZEWlRoVG5CeEVRUmhFbV9vTjZPMHp6S2ZsSEYzcFJRMThManlZMUxZMlpNWUVHTlM0bDhCNGI5bHJwSnlGTXMtQ1VKOU50SEpqdS01dUhIMmg2SGVadlE?oc=5",
@@ -277,6 +279,17 @@
    "thumbnail": null,
    "description": "",
    "published": "2026-12-14T19:27:00Z",
+   "topics": []
+  },
+  {
+   "id": "619eca900092",
+   "title": "SK Hynix Declares AI Memory Paradigm Shift: \"The Capacity and Price War Is Over\"",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wRjdPOWFYV2wyMkFfaHdqTURUOU5lQTZEWlRoVG5CeEVRUmhFbV9vTjZPMHp6S2ZsSEYzcFJRMThManlZMUxZMlpNWUVHTlM0bDhCNGI5bHJwSnlGTXMtQ1VKOU50SEpqdS01dUhIMmg2SGVadlE?oc=5",
+   "source": "BigGo Finance",
+   "kind": "interview",
+   "thumbnail": null,
+   "description": "",
+   "published": "2026-12-14T08:00:00Z",
    "topics": []
   },
   {
@@ -1137,19 +1150,6 @@
    "topics": []
   },
   {
-   "id": "9815224a2772",
-   "title": "Even If Nvidia Stumbles, HBM Won't — Why Samsung and SK Hynix Are Smiling",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9nMmdDdzJtU3BiWGRQV2xpWlhSZmxXUFhUQ2tkZ0hOb0NUX0FGcWVoM0ZDb2MtcHlHeDZzVFV5UEVnZ1FyVDhQYlpGOW9lbndPS2FlX0pEd1RobHhuU1hZNTFmSWJYNVpEbGNmNkx3S0JtY1NvakE?oc=5",
-   "source": "BigGo Finance",
-   "kind": "interview",
-   "thumbnail": null,
-   "description": "",
-   "published": "2026-11-15T08:00:00Z",
-   "topics": [
-    "dram"
-   ]
-  },
-  {
    "id": "fea537e65eef",
    "title": "Musk Warns Nvidia's Supply Chain Vulnerable Without Jensen Huang",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeVpYQUpfUFJ2Sjc4SWRWQXZ4SEctejhJdG9Id1FVMjF5R0x6QnVhaUxtTWVCOThBYWlRYmJFaXlDTS1JeEs3ckRlc3lqODlpeVRIVTRFbVVXa1ZqMXVOd1FBTUh5YVZlZTJaX1VTQ3lKbHhaX2RncWkxRzZ1REhhQ3JPLUFvMDdm?oc=5",
@@ -1774,17 +1774,6 @@
    "thumbnail": "https://i3.ytimg.com/vi/RMoEgchfDmg/hqdefault.jpg",
    "description": "Links: - Patreon (Support the channel directly!): https://www.patreon.com/Asianometry - X: https://twitter.com/asianometry - Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/ - LinkedIn (feel free to connect):…",
    "published": "2026-10-24T19:00:36Z",
-   "topics": []
-  },
-  {
-   "id": "ace513f96962",
-   "title": "Amazon’s Trainium Takes a Strike at the Training King",
-   "url": "https://newsletter.semianalysis.com/p/amazons-trainium-takes-a-strike-at",
-   "source": "SemiAnalysis",
-   "kind": "article",
-   "thumbnail": null,
-   "description": "Trainium Best for Inference? But now good for Training too, Native Trainium PyTorch, High Quality CI, TorchTitan, GPU Impossible Profiler",
-   "published": "2026-10-23T19:06:44Z",
    "topics": []
   }
  ],
