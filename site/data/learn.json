@@ -1,6 +1,52 @@
 {
- "updated": "2026-12-22T19:50:28Z",
+ "updated": "2026-12-23T19:30:30Z",
  "items": [
+  {
+   "id": "912f1162c268",
+   "title": "Nvidia CEO sends clear message to stock investors on comeback",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWVExaDNPc0JwbXlWSFliUVJ4RTVSSXNjQ0dXOU9UWWF6MTZvRWtXcGdDR19PVHBUU3NoVE1DNVlzQ0JMeTI4LVp1TTJBU0xXVUtPRjNJb3JJaTRfbkMyZFVpT1c5SnNvZ3loUEg5UHNiNG5RYnIwclBmaTFwWkJ0X3hQLWJYVm82OGJHU0trOERWQm5IV0hz?oc=5",
+   "source": "TheStreet",
+   "kind": "interview",
+   "thumbnail": null,
+   "description": "",
+   "published": "2026-12-23T16:17:00Z",
+   "topics": []
+  },
+  {
+   "id": "0e3d8becc5b9",
+   "title": "Congress Is Sleepwalking Into War With China",
+   "url": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
+   "source": "SemiAnalysis",
+   "kind": "article",
+   "thumbnail": "https://substackcdn.com/image/fetch/$s_!XqR7!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9d051ffc-c1c9-4195-98d5-792cd0c771db_1672x941.png",
+   "description": "The Biggest Export Control Package of All Time: MATCH, BLADE, Super RASA and More",
+   "published": "2026-12-23T14:03:11Z",
+   "topics": []
+  },
+  {
+   "id": "dae1d1ec9faa",
+   "title": "Nvidia Credit Rating Downgraded Over Jensen Huang Scandal",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdEo5VHQwSlprYmJyekZjSnNWSjByay02bXZwcW1IZVh4djVvcVdaMXdvMGc5aHI5LS1GbUtjTDByZU5xQnJFN1ZFTDRVc2tjVmdhOEtZTmRNWktPcEVtdkktYW1aUGFRR1hNdVRpcXdYSmRrdFMwUzhNZTlsUGZ1cjI3NjhSbTF6UmViVktn?oc=5",
+   "source": "조선일보",
+   "kind": "interview",
+   "thumbnail": null,
+   "description": "",
+   "published": "2026-12-22T23:49:54Z",
+   "topics": []
+  },
+  {
+   "id": "3f66674fa440",
+   "title": "NVIDIA Expands AI Chip Security and Export Controls",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbGhoeUV2dnRBdjdmWnlPcVRaRlFzOXRvQ1YyNEVSR2U5NDc0ZUk4TXZDNW9wYllCQkVGQS13S0JuOFFNWkgyc0hhaFF2R1JFM2VuNllVaVp5QlM4Sm9ZSDdJY2RhaFg1VnJONXEwZGVCU0IwRGd5dDZhWGNwY21WNV9jMnBXZXFEeWFUNm1GaHVJekFOem1GNUNNZng?oc=5",
+   "source": "grafa.com",
+   "kind": "interview",
+   "thumbnail": null,
+   "description": "",
+   "published": "2026-12-22T20:57:00Z",
+   "topics": [
+    "industry"
+   ]
+  },
   {
    "id": "9815224a2772",
    "title": "Even If Nvidia Stumbles, HBM Won't — Why Samsung and SK Hynix Are Smiling",
@@ -15,6 +61,17 @@
    ]
   },
   {
+   "id": "10ead3f00574",
+   "title": "Intel CEO Lip-Bu Tan Says One Customer Has Committed Nearly $2.2 Billion To Crescent Island GPUs, With A Second Hyperscaler Expected To Follow",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcEZ2dXJnZTZWeF9SWjJkOUZOcnFaUVA4X2tyS1ZoTE83NVh0RHFfeWwzRHBUTERpNzYtNnEtdjVZdkVTOFhfUE9hZV9iX3E3bC1leGpTQl9ZU3FadEluUnRNLWJvUnhfb3ZuRzQza0ppeE4tNWxZaG84RUt6aTNicC1WSXNReVJ6ZWVBa3NzODA4VzYwbXZtcUtJS3lraWRYdllz0gGoAUFVX3lxTFBIbGJaZk40S3JhdFJXQl9BSks3SnowOFdYRmlJS1FIRGhRZ01IakZHT0tXUkJsWmVEWDQzYWZtck5TU2hGbFJNSDdiRlo0cGpzYkM3TV9LY3ZkSVZhdU1sekZsbDhKZGZMbmgwLVgxUDl0dkExM0dMcGhVQ3ZMOHhYSzdNWEFkU2U3S3JqZExkblZFSmh3VjJVYTZiOUZyRGRtV0kzWmtKRw?oc=5",
+   "source": "Wccftech",
+   "kind": "interview",
+   "thumbnail": null,
+   "description": "",
+   "published": "2026-12-21T08:05:24Z",
+   "topics": []
+  },
+  {
    "id": "edb927adbc52",
    "title": "Onsens versus Geothermal Energy in Japan",
    "url": "https://www.youtube.com/watch?v=DOG2lmRNMdA",
@@ -23,6 +80,17 @@
    "thumbnail": "https://i1.ytimg.com/vi/DOG2lmRNMdA/hqdefault.jpg",
    "description": "Links: - Patreon (Support the channel directly!): https://www.patreon.com/Asianometry - X: https://twitter.com/asianometry - Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/ - LinkedIn (feel free to connect):…",
    "published": "2026-12-20T23:00:39Z",
+   "topics": []
+  },
+  {
+   "id": "fcc954cf9ce6",
+   "title": "Intel CEO reveals nearly $2.2 billion order for its AI GPU",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UWF9tVjFFc2pPQmFtV1Fra2JGNG1rczlENFdDSlpxRDhHdHQ5SldONEswTUFUWVJKVWU4OUczOG9Pa1QxckNoMmRyUTczdVRzTVJHU3lYYzlDeUpyXzBaMG1fWmRsc1k?oc=5",
+   "source": "CTech",
+   "kind": "interview",
+   "thumbnail": null,
+   "description": "",
+   "published": "2026-12-20T08:10:00Z",
    "topics": []
   },
   {
@@ -47,6 +115,19 @@
    "published": "2026-12-19T13:07:48Z",
    "topics": [
     "logic-devices"
+   ]
+  },
+  {
+   "id": "79ace54a39a5",
+   "title": "Micron flags pressure on chip demand from export controls, China weakness",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRjIxREZqbm4wSjlaVHRnSkZFdkdGbGJsbS02cGkwMU5MZ29TTFc3ZFZYcEliWURaVk5PYXFvRlpzRnlxcHBZZ0EyallKbFRUV1ZqTlFiWXY0RUtoRm9pZ0M3VXpRcGpSc25TX0xNTjRvc2tjNDFyeWJ6WGhmZHZ3X3AtQW1KY2dTQmd0ZGRhRXM3TlpXQVJ0aS1hUjN2Mk1mcmZpcklPeEZGb1lBcGJCQTh3bw?oc=5",
+   "source": "WHTC",
+   "kind": "interview",
+   "thumbnail": null,
+   "description": "",
+   "published": "2026-12-18T02:14:19Z",
+   "topics": [
+    "industry"
    ]
   },
   {
@@ -183,15 +264,17 @@
    "topics": []
   },
   {
-   "id": "7ff7c199d976",
-   "title": "SK Hynix pitches custom AI memory built on one common cell at IEDM",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcFJnamVnVGozMVRkTHpzbGVoSzYwSHJBSU1fOXpIeUxTNy1yejRBS25BdG00Y0lsVVJlemcyZkcwVk5tZGZpYkEzZjl0QUhKdEJFM2JPWE5LOTlhZUhzZE1HNWtDSlh4TjRScGZWSlVhMzloTHFmRHRpaWpIT2dmWVJkemVUNkJlR3NhY2lDSHo?oc=5",
-   "source": "MLQ.ai",
+   "id": "45467c2d4020",
+   "title": "RAM price hikes: the latest on the global memory shortage",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5CVmg0WVdDUlNmTkV0c21IbWFsc1cwamg4cUUxbVZ3NHRBbU5oNGh2anZVME9pSUZuX1IwbHlPb0E5QUYxRE1hRWlBd1VFcWRxZXQtOWFKb21rX29wYzBaX2dNaVNmakMwam1JUGp5cER6YnZJRDlBU19MNA?oc=5",
+   "source": "The Verge",
    "kind": "interview",
    "thumbnail": null,
    "description": "",
-   "published": "2026-12-15T11:49:05Z",
-   "topics": []
+   "published": "2026-12-15T12:55:41Z",
+   "topics": [
+    "industry"
+   ]
   },
   {
    "id": "95cc873b03bd",
@@ -220,6 +303,17 @@
    "title": "SK hynix presents vision for integrated AI memory platform in IEDM 2026 plenary keynote",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMlBKQ3E5TlNRTFhoSTNYVTJKdG5WeHIzLXFXX1lWNi1NaDhlWmRiTVhQLV8zYXhJSVg3b2VqR29oeXdNWnlYY2ozbHZyM3pvTTVKMk5VV1lmenYtZ2VaTlZwNXIxT1lobmt0SEFLMVRKbGxIYThhdldVckxZZDFnSXlJTlNTSFpzY2hOWmE0aUN3ZktKYVN2SXdQbzZJaTd6aTBoVDBJakhiM3poYlVhYjN3MlN4NGc?oc=5",
    "source": "SK hynix",
+   "kind": "interview",
+   "thumbnail": null,
+   "description": "",
+   "published": "2026-12-15T08:00:00Z",
+   "topics": []
+  },
+  {
+   "id": "7ff7c199d976",
+   "title": "SK Hynix pitches custom AI memory built on one common cell at IEDM",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcFJnamVnVGozMVRkTHpzbGVoSzYwSHJBSU1fOXpIeUxTNy1yejRBS25BdG00Y0lsVVJlemcyZkcwVk5tZGZpYkEzZjl0QUhKdEJFM2JPWE5LOTlhZUhzZE1HNWtDSlh4TjRScGZWSlVhMzloTHFmRHRpaWpIT2dmWVJkemVUNkJlR3NhY2lDSHo?oc=5",
+   "source": "MLQ.ai",
    "kind": "interview",
    "thumbnail": null,
    "description": "",
@@ -326,6 +420,17 @@
    "topics": []
   },
   {
+   "id": "5d67c3b50375",
+   "title": "Himes says intelligence officials owe Congress answers on Nvidia security concerns",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVVRERFQ0UEdoMjJLSG1PcHFBZmlTaHJLa3F5S3B4QTBwdkhNZXVqdGVTcTJ3d2tjNmM1RXpCOFB5TkhrWUcwR1VzcWRTWE1DX0hOZ3JFOUNHeHJlanhlSlhBRERzSzZwclpwQjBOeV91TDNjYjlSczhzbElPX0RIa3I0YzFIM1MyMnBjSk83SGkzT1NmeGZvRTkxMHpHMzNPTE50c3gzVXA3NVF3c2c?oc=5",
+   "source": "Stamford Advocate",
+   "kind": "interview",
+   "thumbnail": null,
+   "description": "",
+   "published": "2026-12-12T09:16:50Z",
+   "topics": []
+  },
+  {
    "id": "a2933550c778",
    "title": "Is the US Running Out of People to Build Datacenters?",
    "url": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
@@ -381,6 +486,30 @@
    "description": "Links: - Patreon (Support the channel directly!): https://www.patreon.com/Asianometry - X: https://twitter.com/asianometry - Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/ - LinkedIn (feel free to connect):…",
    "published": "2026-12-10T23:00:06Z",
    "topics": []
+  },
+  {
+   "id": "aa7c9d2f83e9",
+   "title": "Nvidia CEO Jensen Huang Is Returning to Capitol Hill as Probes Into AI Chip Sales Deepen",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdkdRRkNCYVE3OFFmUTlqbG5RZENkNlVnNFZTOFE0b3AwMHVpbnp1YmJGQ0tlWWdMMUM4MUtyLVRRblpyS2lvcU5vWGNieDVIS050ME5hZ3hRTjJ3dTY0U29yM2podVQ4bDZhaGZKMHI5NEs5djlNVWtJMXk5QS1UMERNbC15akQ1dmtKNjRncnNNYzNXeldwQmJMNjlBWTZiTWtCTnI3LXR4R0x4WldXNHJtcm8xSm5QUzVDdQ?oc=5",
+   "source": "Broadband Breakfast",
+   "kind": "interview",
+   "thumbnail": null,
+   "description": "",
+   "published": "2026-12-10T20:21:11Z",
+   "topics": []
+  },
+  {
+   "id": "f756ad6c79c7",
+   "title": "Applied Materials Bets $5B on a New Model for Chip Innovation",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeFVNZ1JaX2hNSW1GcHFBMjRCZTN6ajRzQzQwS0JLaHVQZWNuNDlfVzVocTBYaU1RTU9XMGlIc29SVFVERnBPLTRtVkdfWlFZd2xHODQxblNUb1JmZ002STF0WV9ic1Nvb043WDdaeURXbzJXSE5jck9GX0czQnI0OUstYWxkdUFmLWtCRjFB?oc=5",
+   "source": "EE Times",
+   "kind": "interview",
+   "thumbnail": null,
+   "description": "",
+   "published": "2026-12-10T08:00:00Z",
+   "topics": [
+    "process"
+   ]
   },
   {
    "id": "9d9ab6660a66",
@@ -1763,17 +1892,6 @@
    "thumbnail": "https://i4.ytimg.com/vi/ksx5g5WvAIw/hqdefault.jpg",
    "description": "Links: - Patreon (Support the channel directly!): https://www.patreon.com/Asianometry - X: https://twitter.com/asianometry - Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/ - LinkedIn (feel free to connect):…",
    "published": "2026-10-25T23:00:15Z",
-   "topics": []
-  },
-  {
-   "id": "9b47e4f295c7",
-   "title": "Y2K Created a Software Export Gold Rush",
-   "url": "https://www.youtube.com/shorts/RMoEgchfDmg",
-   "source": "Asianometry",
-   "kind": "video",
-   "thumbnail": "https://i3.ytimg.com/vi/RMoEgchfDmg/hqdefault.jpg",
-   "description": "Links: - Patreon (Support the channel directly!): https://www.patreon.com/Asianometry - X: https://twitter.com/asianometry - Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/ - LinkedIn (feel free to connect):…",
-   "published": "2026-10-24T19:00:36Z",
    "topics": []
   }
  ],
