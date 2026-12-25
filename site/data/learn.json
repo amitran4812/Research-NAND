@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-24T19:23:18Z",
+ "updated": "2026-12-25T19:10:44Z",
  "items": [
+  {
+   "id": "38febd0ebda1",
+   "title": "This went about as well as expected",
+   "url": "https://www.youtube.com/watch?v=zsYdrr2iXfM",
+   "source": "TechTechPotato",
+   "kind": "video",
+   "thumbnail": "https://i3.ytimg.com/vi/zsYdrr2iXfM/hqdefault.jpg",
+   "description": "Welcome to Segfault and Friends, the tech-comedy hybrid where the jokes are underclocked and the warranty is long gone. Join us as we ply three fan-favorite YouTubers - Jeff from Craft Computing, Wendell from Level1Techs, and Luke from Linus Media Group - with comedic inputs to…",
+   "published": "2026-12-25T18:19:28Z",
+   "topics": []
+  },
+  {
+   "id": "0ab5cb2859a6",
+   "title": "Different AI services require different ‘optimal memory’ solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE15cWRDa0lfQXEtNlhpRFVkZURNWTBYSjg1Vk9RbHhjWTdBUm0zaHJpbFoxZ3NIa2lvQkkzc1hKOV9Rakp0MjR1TEJjY0Q5QXZIOE5TYXZUbERCQ1kzMzFKNkxLWQ?oc=5",
+   "source": "SK hynix",
+   "kind": "interview",
+   "thumbnail": null,
+   "description": "",
+   "published": "2026-12-24T06:22:50Z",
+   "topics": [
+    "dram",
+    "vlsi"
+   ]
+  },
   {
    "id": "0ab5cb2859a6",
    "title": "Different AI services require different ‘optimal memory’ solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026",
@@ -327,10 +352,10 @@
    "topics": []
   },
   {
-   "id": "9a77c85a459b",
-   "title": "SK hynix presents vision for integrated AI memory platform in IEDM 2026 plenary keynote",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMlBKQ3E5TlNRTFhoSTNYVTJKdG5WeHIzLXFXX1lWNi1NaDhlWmRiTVhQLV8zYXhJSVg3b2VqR29oeXdNWnlYY2ozbHZyM3pvTTVKMk5VV1lmenYtZ2VaTlZwNXIxT1lobmt0SEFLMVRKbGxIYThhdldVckxZZDFnSXlJTlNTSFpzY2hOWmE0aUN3ZktKYVN2SXdQbzZJaTd6aTBoVDBJakhiM3poYlVhYjN3MlN4NGc?oc=5",
-   "source": "SK hynix",
+   "id": "7ff7c199d976",
+   "title": "SK Hynix pitches custom AI memory built on one common cell at IEDM",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcFJnamVnVGozMVRkTHpzbGVoSzYwSHJBSU1fOXpIeUxTNy1yejRBS25BdG00Y0lsVVJlemcyZkcwVk5tZGZpYkEzZjl0QUhKdEJFM2JPWE5LOTlhZUhzZE1HNWtDSlh4TjRScGZWSlVhMzloTHFmRHRpaWpIT2dmWVJkemVUNkJlR3NhY2lDSHo?oc=5",
+   "source": "MLQ.ai",
    "kind": "interview",
    "thumbnail": null,
    "description": "",
@@ -338,10 +363,10 @@
    "topics": []
   },
   {
-   "id": "7ff7c199d976",
-   "title": "SK Hynix pitches custom AI memory built on one common cell at IEDM",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcFJnamVnVGozMVRkTHpzbGVoSzYwSHJBSU1fOXpIeUxTNy1yejRBS25BdG00Y0lsVVJlemcyZkcwVk5tZGZpYkEzZjl0QUhKdEJFM2JPWE5LOTlhZUhzZE1HNWtDSlh4TjRScGZWSlVhMzloTHFmRHRpaWpIT2dmWVJkemVUNkJlR3NhY2lDSHo?oc=5",
-   "source": "MLQ.ai",
+   "id": "9a77c85a459b",
+   "title": "SK hynix presents vision for integrated AI memory platform in IEDM 2026 plenary keynote",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMlBKQ3E5TlNRTFhoSTNYVTJKdG5WeHIzLXFXX1lWNi1NaDhlWmRiTVhQLV8zYXhJSVg3b2VqR29oeXdNWnlYY2ozbHZyM3pvTTVKMk5VV1lmenYtZ2VaTlZwNXIxT1lobmt0SEFLMVRKbGxIYThhdldVckxZZDFnSXlJTlNTSFpzY2hOWmE0aUN3ZktKYVN2SXdQbzZJaTd6aTBoVDBJakhiM3poYlVhYjN3MlN4NGc?oc=5",
+   "source": "SK hynix",
    "kind": "interview",
    "thumbnail": null,
    "description": "",
@@ -1909,17 +1934,6 @@
    "thumbnail": "https://i1.ytimg.com/vi/hBOyX0lfbQs/hqdefault.jpg",
    "description": "Links: - Patreon (Support the channel directly!): https://www.patreon.com/Asianometry - X: https://twitter.com/asianometry - Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/ - LinkedIn (feel free to connect):…",
    "published": "2026-10-26T23:00:20Z",
-   "topics": []
-  },
-  {
-   "id": "e51c340870fc",
-   "title": "The Lintel Conquest of UNIX",
-   "url": "https://www.youtube.com/watch?v=ksx5g5WvAIw",
-   "source": "Asianometry",
-   "kind": "video",
-   "thumbnail": "https://i4.ytimg.com/vi/ksx5g5WvAIw/hqdefault.jpg",
-   "description": "Links: - Patreon (Support the channel directly!): https://www.patreon.com/Asianometry - X: https://twitter.com/asianometry - Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/ - LinkedIn (feel free to connect):…",
-   "published": "2026-10-25T23:00:15Z",
    "topics": []
   }
  ],
