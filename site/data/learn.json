@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:02:55Z",
+ "updated": "2026-12-27T06:21:50Z",
  "items": [
   {
    "id": "38febd0ebda1",
@@ -11,20 +11,6 @@
    "description": "Welcome to Segfault and Friends, the tech-comedy hybrid where the jokes are underclocked and the warranty is long gone. Join us as we ply three fan-favorite YouTubers - Jeff from Craft Computing, Wendell from Level1Techs, and Luke from Linus Media Group - with comedic inputs to…",
    "published": "2026-12-25T18:19:28Z",
    "topics": []
-  },
-  {
-   "id": "0ab5cb2859a6",
-   "title": "Different AI services require different ‘optimal memory’ solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE15cWRDa0lfQXEtNlhpRFVkZURNWTBYSjg1Vk9RbHhjWTdBUm0zaHJpbFoxZ3NIa2lvQkkzc1hKOV9Rakp0MjR1TEJjY0Q5QXZIOE5TYXZUbERCQ1kzMzFKNkxLWQ?oc=5",
-   "source": "SK hynix",
-   "kind": "interview",
-   "thumbnail": null,
-   "description": "",
-   "published": "2026-12-24T06:22:50Z",
-   "topics": [
-    "dram",
-    "vlsi"
-   ]
   },
   {
    "id": "0ab5cb2859a6",
@@ -43,26 +29,12 @@
   {
    "id": "0ab5cb2859a6",
    "title": "Different AI services require different ‘optimal memory’ solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9TNFU3N2R2cS0ydU1oVGhES1RuSGZOQ0czdTRuTEt1NDRFVlhNU2FleDBwWnFzMXNZSkJrbVYzNGVhbDNWZ1BGS1I2WTFjZWduTnZ2NTk3bmJ5TnVmeUVoLW9B?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE15cWRDa0lfQXEtNlhpRFVkZURNWTBYSjg1Vk9RbHhjWTdBUm0zaHJpbFoxZ3NIa2lvQkkzc1hKOV9Rakp0MjR1TEJjY0Q5QXZIOE5TYXZUbERCQ1kzMzFKNkxLWQ?oc=5",
    "source": "SK hynix",
    "kind": "interview",
    "thumbnail": null,
    "description": "",
    "published": "2026-12-24T06:22:50Z",
-   "topics": [
-    "dram",
-    "vlsi"
-   ]
-  },
-  {
-   "id": "0ab5cb2859a6",
-   "title": "Different AI services require different ‘optimal memory’ solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5VQTRwdlR3NVdIVTRiaEJEdnhpRTNINHZYRm42LVIyeFYzSlNXNURpVHRKNGl1dGlHM2dXWndBMXZnZS1iU3lMbXNlM2pYUHVXR09lX2JZNFBlWmJhNTdlSG53?oc=5",
-   "source": "SK hynix",
-   "kind": "interview",
-   "thumbnail": null,
-   "description": "",
-   "published": "2026-12-24T06:22:49Z",
    "topics": [
     "dram",
     "vlsi"
@@ -231,6 +203,20 @@
    "thumbnail": null,
    "description": "",
    "published": "2026-12-17T08:00:00Z",
+   "topics": [
+    "dram",
+    "vlsi"
+   ]
+  },
+  {
+   "id": "0ab5cb2859a6",
+   "title": "Different AI services require different ‘optimal memory’ solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vRmg2WUdBV3ZscmJubFZKbnFCdDZ6NTIyR3NnLWYyQjZNT2pMclVUQWVTMVlSM2lVZTQzWFl2TEszX3lhdjFiLWE1Y1VRVHlDaEtveEc3QzBaaGZnV1E0?oc=5",
+   "source": "SK hynix",
+   "kind": "interview",
+   "thumbnail": null,
+   "description": "",
+   "published": "2026-12-17T05:56:05Z",
    "topics": [
     "dram",
     "vlsi"
@@ -1901,17 +1887,6 @@
    "thumbnail": "https://i2.ytimg.com/vi/ub00LkAWPe4/hqdefault.jpg",
    "description": "Links: - Patreon (Support the channel directly!): https://www.patreon.com/Asianometry - X: https://twitter.com/asianometry - Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/ - LinkedIn (feel free to connect):…",
    "published": "2026-10-28T22:00:14Z",
-   "topics": []
-  },
-  {
-   "id": "908327a8a8b1",
-   "title": "The Million Kilometer Earthquake Detector",
-   "url": "https://www.youtube.com/shorts/-dkjlB3slSo",
-   "source": "Asianometry",
-   "kind": "video",
-   "thumbnail": "https://i2.ytimg.com/vi/-dkjlB3slSo/hqdefault.jpg",
-   "description": "Links: - Patreon (Support the channel directly!): https://www.patreon.com/Asianometry - X: https://twitter.com/asianometry - Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/ - LinkedIn (feel free to connect):…",
-   "published": "2026-10-27T22:00:13Z",
    "topics": []
   }
  ],
