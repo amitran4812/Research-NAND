@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T06:21:50Z",
+ "updated": "2026-12-27T18:24:22Z",
  "items": [
   {
    "id": "38febd0ebda1",
@@ -29,7 +29,7 @@
   {
    "id": "0ab5cb2859a6",
    "title": "Different AI services require different ‘optimal memory’ solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE15cWRDa0lfQXEtNlhpRFVkZURNWTBYSjg1Vk9RbHhjWTdBUm0zaHJpbFoxZ3NIa2lvQkkzc1hKOV9Rakp0MjR1TEJjY0Q5QXZIOE5TYXZUbERCQ1kzMzFKNkxLWQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9TNFU3N2R2cS0ydU1oVGhES1RuSGZOQ0czdTRuTEt1NDRFVlhNU2FleDBwWnFzMXNZSkJrbVYzNGVhbDNWZ1BGS1I2WTFjZWduTnZ2NTk3bmJ5TnVmeUVoLW9B?oc=5",
    "source": "SK hynix",
    "kind": "interview",
    "thumbnail": null,
@@ -38,6 +38,34 @@
    "topics": [
     "dram",
     "vlsi"
+   ]
+  },
+  {
+   "id": "0ab5cb2859a6",
+   "title": "Different AI services require different ‘optimal memory’ solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMMGRWTGlENWhCb0owekJDR1ZvbGRWWFd0aDBZZnhsaFVZS1RBcGdZcTh1N1dGMC1IRlZkZTBKT1h4YVR1UFVMV1p5a0JfYVliNG1rbW9idk1DdXRPSlBiQ2N3?oc=5",
+   "source": "SK hynix",
+   "kind": "interview",
+   "thumbnail": null,
+   "description": "",
+   "published": "2026-12-24T06:22:49Z",
+   "topics": [
+    "dram",
+    "vlsi"
+   ]
+  },
+  {
+   "id": "47c2f004df5a",
+   "title": "Market Sees DRAM Surplus Next Year, Industry Warns of Years-Long Shortage",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb1NEU0F3OVIwU1NSdGJsLTVKUk82QUl3eXRpYkhvTkd6cHFPVmJXNEN5MW1rVnRRYUlPNFRzS3FzOFpsRC1NX2hIV0l2cVViZ1UxbVBTSjB3V2lqaXZfek5US3E3NTZuZTE1OWptb2Z4MmJKcmZyRGFYQndqVzdvckR2LU9lZVZl?oc=5",
+   "source": "조선일보",
+   "kind": "interview",
+   "thumbnail": null,
+   "description": "",
+   "published": "2026-12-24T02:26:38Z",
+   "topics": [
+    "dram",
+    "industry"
    ]
   },
   {
@@ -108,6 +136,17 @@
    "thumbnail": null,
    "description": "",
    "published": "2026-12-21T08:05:24Z",
+   "topics": []
+  },
+  {
+   "id": "9391e41875e0",
+   "title": "Micron's Stock Falls Despite Record Results, Echoing Samsung and SK Hynix",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTXB1XzQtMXNQbFVKQVNZOWs3c1RfT01RVkRpT2hSUElrVXBQZDNYWVJyZ256dXZ3VzMxRHpsRHRpYzVXZkpwLVhuNkNQeWhzOWRvV0lLQlZDdlJlNkV5N0V4OFVvNjFRbHNsSjlybl9Zek9nT2NtYVdac1NwWUVqU3hDOS0xTzhQckNOaE1B?oc=5",
+   "source": "조선일보",
+   "kind": "interview",
+   "thumbnail": null,
+   "description": "",
+   "published": "2026-12-21T05:42:10Z",
    "topics": []
   },
   {
@@ -203,20 +242,6 @@
    "thumbnail": null,
    "description": "",
    "published": "2026-12-17T08:00:00Z",
-   "topics": [
-    "dram",
-    "vlsi"
-   ]
-  },
-  {
-   "id": "0ab5cb2859a6",
-   "title": "Different AI services require different ‘optimal memory’ solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vRmg2WUdBV3ZscmJubFZKbnFCdDZ6NTIyR3NnLWYyQjZNT2pMclVUQWVTMVlSM2lVZTQzWFl2TEszX3lhdjFiLWE1Y1VRVHlDaEtveEc3QzBaaGZnV1E0?oc=5",
-   "source": "SK hynix",
-   "kind": "interview",
-   "thumbnail": null,
-   "description": "",
-   "published": "2026-12-17T05:56:05Z",
    "topics": [
     "dram",
     "vlsi"
