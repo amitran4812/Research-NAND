@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-28T07:18:14Z",
+ "updated": "2026-12-28T23:14:06Z",
  "items": [
+  {
+   "id": "8ccc46c9fdd9",
+   "title": "SK hynix Completes Development and Begins Mass Production of ‘HBM4E’",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9JVEFLWVhOS0xuMlUxU01Hc1NhVzZFZnNZMThmMmJwb2NtazBRQkJzVXRVVk53eVV5NnJKcmV1dFN0Z3NrQnR5clRIeGJuSmRiT3NHbVRja05FQTZZS1BoQ3d3?oc=5",
+   "source": "SK hynix",
+   "kind": "interview",
+   "thumbnail": null,
+   "description": "",
+   "published": "2026-12-28T06:16:19Z",
+   "topics": []
+  },
+  {
+   "id": "e78025dacd13",
+   "title": "Looking Back at 2026",
+   "url": "https://www.youtube.com/watch?v=so5AeaU7srU",
+   "source": "Asianometry",
+   "kind": "video",
+   "thumbnail": "https://i4.ytimg.com/vi/so5AeaU7srU/hqdefault.jpg",
+   "description": "Links: - Patreon (Support the channel directly!): https://www.patreon.com/Asianometry - X: https://twitter.com/asianometry - Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/ - LinkedIn (feel free to connect):…",
+   "published": "2026-12-27T23:00:31Z",
+   "topics": []
+  },
   {
    "id": "38febd0ebda1",
    "title": "This went about as well as expected",
@@ -16,20 +38,6 @@
    "id": "0ab5cb2859a6",
    "title": "Different AI services require different ‘optimal memory’ solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zbTQzcURpUEwtSXd5ZFdMZTJxTHoyc2k5bmhSVzBEbmZNVUtqVnBpUVNWMWpmV1IwVzU0ZFhVM3B4YXE0bEhKcXZEUWVLNDBmSE5yVjlOb1M4Rk1PSzFLa1B3?oc=5",
-   "source": "SK hynix",
-   "kind": "interview",
-   "thumbnail": null,
-   "description": "",
-   "published": "2026-12-24T06:22:50Z",
-   "topics": [
-    "dram",
-    "vlsi"
-   ]
-  },
-  {
-   "id": "0ab5cb2859a6",
-   "title": "Different AI services require different ‘optimal memory’ solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9TNFU3N2R2cS0ydU1oVGhES1RuSGZOQ0czdTRuTEt1NDRFVlhNU2FleDBwWnFzMXNZSkJrbVYzNGVhbDNWZ1BGS1I2WTFjZWduTnZ2NTk3bmJ5TnVmeUVoLW9B?oc=5",
    "source": "SK hynix",
    "kind": "interview",
    "thumbnail": null,
@@ -1883,30 +1891,6 @@
    "description": "",
    "published": "2026-10-30T07:00:00Z",
    "topics": []
-  },
-  {
-   "id": "47f657e831ed",
-   "title": "Why Edison Lost the Battle of the Currents",
-   "url": "https://www.youtube.com/shorts/iajgS3611BM",
-   "source": "Asianometry",
-   "kind": "video",
-   "thumbnail": "https://i2.ytimg.com/vi/iajgS3611BM/hqdefault.jpg",
-   "description": "Links: - Patreon (Support the channel directly!): https://www.patreon.com/Asianometry - X: https://twitter.com/asianometry - Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/ - LinkedIn (feel free to connect):…",
-   "published": "2026-10-29T22:00:06Z",
-   "topics": []
-  },
-  {
-   "id": "e35e79c10b02",
-   "title": "Conference Season! // The Tech Poutine 29th October 2026",
-   "url": "https://www.youtube.com/watch?v=OHtNaTeiQPQ",
-   "source": "TechTechPotato",
-   "kind": "video",
-   "thumbnail": "https://i4.ytimg.com/vi/OHtNaTeiQPQ/hqdefault.jpg",
-   "description": "George and I are at the OCP Global Summit. We clear six weeks of backlog: Diamond Rapids motherboards sitting on the show floor two quarters early, the Qualcomm and Arm countersuit closing with Arm owing two dollars, Japan paying for two GlobalFoundries fabs in New York, and…",
-   "published": "2026-10-29T16:30:30Z",
-   "topics": [
-    "process"
-   ]
   }
  ],
  "courses": [
