@@ -1,8 +1,8 @@
 {
  "title": "Nano Node",
  "tagline": "Nanoscale devices, memory & VLSI — news and research, twice a day",
- "updated": "2026-12-27T18:24:22Z",
- "edition": "evening",
+ "updated": "2026-12-28T07:18:14Z",
+ "edition": "morning",
  "llm": {
   "enabled": false,
   "model": null
@@ -111,24 +111,29 @@
  ],
  "weeks": [
   {
+   "key": "2026-W53",
+   "label": "Dec 28 – Jan 03, 2027",
+   "count": 16
+  },
+  {
    "key": "2026-W52",
    "label": "Dec 21 – Dec 27, 2026",
-   "count": 595
+   "count": 606
   },
   {
    "key": "2026-W51",
    "label": "Dec 14 – Dec 20, 2026",
-   "count": 966
+   "count": 963
   },
   {
    "key": "2026-W50",
    "label": "Dec 07 – Dec 13, 2026",
-   "count": 976
+   "count": 972
   },
   {
    "key": "2026-W49",
    "label": "Nov 30 – Dec 06, 2026",
-   "count": 1207
+   "count": 1206
   },
   {
    "key": "2026-W48",
@@ -153,7 +158,7 @@
   {
    "key": "2026-W44",
    "label": "Oct 26 – Nov 01, 2026",
-   "count": 521
+   "count": 525
   },
   {
    "key": "2026-W43",
@@ -168,12 +173,7 @@
   {
    "key": "2026-W41",
    "label": "Oct 05 – Oct 11, 2026",
-   "count": 150
-  },
-  {
-   "key": "2026-W40",
-   "label": "Sep 28 – Oct 04, 2026",
-   "count": 1
+   "count": 126
   }
  ]
 }

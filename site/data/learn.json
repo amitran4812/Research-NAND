@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:24:22Z",
+ "updated": "2026-12-28T07:18:14Z",
  "items": [
   {
    "id": "38febd0ebda1",
@@ -223,6 +223,19 @@
    ]
   },
   {
+   "id": "8fda156f2500",
+   "title": "Interview: Atomera tackles 4F² DRAM challenges",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWG1xT1ZXUzE5NlhoSlo5U3l0M0YzOFNYLVV4bTgwQ05INjcwSlhpM3NPU2NjSF9jejZJblJPYzhELVh1YldZTFBkLWJYUm4zS1locWZqcGUyaG5vMFBUZzJOcWprWGE1bTUwdnBrWUc1OGI2Z1N0S1VvcWZXOG1IT2JRcW9nOXRSekx6a2JYZHRpX2RHMWc?oc=5",
+   "source": "Mobile World Live",
+   "kind": "interview",
+   "thumbnail": null,
+   "description": "",
+   "published": "2026-12-17T17:01:58Z",
+   "topics": [
+    "dram"
+   ]
+  },
+  {
    "id": "5108541dddd5",
    "title": "Ingot We Trust: Musk’s Moves Towards U.S. Solar Supremacy",
    "url": "https://newsletter.semianalysis.com/p/ingot-we-trust-musks-moves-towards",
@@ -242,6 +255,20 @@
    "thumbnail": null,
    "description": "",
    "published": "2026-12-17T08:00:00Z",
+   "topics": [
+    "dram",
+    "vlsi"
+   ]
+  },
+  {
+   "id": "0ab5cb2859a6",
+   "title": "Different AI services require different ‘optimal memory’ solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vRmg2WUdBV3ZscmJubFZKbnFCdDZ6NTIyR3NnLWYyQjZNT2pMclVUQWVTMVlSM2lVZTQzWFl2TEszX3lhdjFiLWE1Y1VRVHlDaEtveEc3QzBaaGZnV1E0?oc=5",
+   "source": "SK hynix",
+   "kind": "interview",
+   "thumbnail": null,
+   "description": "",
+   "published": "2026-12-17T05:56:05Z",
    "topics": [
     "dram",
     "vlsi"
@@ -1880,39 +1907,6 @@
    "topics": [
     "process"
    ]
-  },
-  {
-   "id": "7fba4082a92c",
-   "title": "Intel’s CEO Is ‘Disappointed’ It Couldn’t Meet ‘Strong’ CPU Demand, Cites ‘Near-Term Challenges’",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTnU3QS1QemRBdm5mby1xMVQ3Rm4tVVJjYmU3MGJBV2dLZ0VoZzVjN3poNElEb1hBWUdCVUYxRkt6N0FzYk1GNGpmbW5HWGhZdHdqMk9OUXVWNTA1cEhnZ0FDVEhSeUI5dkhFVDdqdVJycVZpd1BvVVNuTHNFeGZyXzdvMERrMnhKSnI3VXZHQXo4UXRpWG1uc1NKT1BYaTk2ZlpVcUFPYk1TbmRHUXRmSTlEal9TVUlzMElNT05RRzFZZkZ0SmhQYnlEckpKZDFITkNvV2thOV81QQ?oc=5",
-   "source": "CRN",
-   "kind": "interview",
-   "thumbnail": null,
-   "description": "",
-   "published": "2026-10-29T07:00:00Z",
-   "topics": []
-  },
-  {
-   "id": "e221657e121b",
-   "title": "Andreessen Horowitz's Fund: Samsung, SK Hynix as Critical as Nvidia",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNLWUxZFFlb2ZoLThhZHpsUjlZN3h0YVR1QUp0NmwwS3R5OHlMQkRFdjdQVEt1OXE5QW9hOTlyaWFLT0RtQjdYRUlXUnd3Q0hwTDdKa1VZbVFSdnJzODJuMzBXdXNILUVHcGMwUnJlXzM0bjJ1T3J1LW1uZXBlWjM0YVRGYWNudVRm?oc=5",
-   "source": "조선일보",
-   "kind": "interview",
-   "thumbnail": null,
-   "description": "",
-   "published": "2026-10-29T07:00:00Z",
-   "topics": []
-  },
-  {
-   "id": "4c04efbeb2bb",
-   "title": "Edison’s Half Mile Problem",
-   "url": "https://www.youtube.com/shorts/ub00LkAWPe4",
-   "source": "Asianometry",
-   "kind": "video",
-   "thumbnail": "https://i2.ytimg.com/vi/ub00LkAWPe4/hqdefault.jpg",
-   "description": "Links: - Patreon (Support the channel directly!): https://www.patreon.com/Asianometry - X: https://twitter.com/asianometry - Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/ - LinkedIn (feel free to connect):…",
-   "published": "2026-10-28T22:00:14Z",
-   "topics": []
   }
  ],
  "courses": [
