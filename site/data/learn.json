@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T07:45:04Z",
+ "updated": "2026-12-29T20:35:41Z",
  "items": [
   {
    "id": "8ccc46c9fdd9",
@@ -97,6 +97,20 @@
    "description": "The Biggest Export Control Package of All Time: MATCH, BLADE, Super RASA and More",
    "published": "2026-12-23T14:03:11Z",
    "topics": []
+  },
+  {
+   "id": "ca7b0babf3ad",
+   "title": "DRAM Outlook Divides as Supply Glut Fears Clash With Chipmakers' Shortage Warnings",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcDZnZUZGenFzdzBVOXVPNjJNUEJUd0dQY0hVRGhteTVMMEE3Q0c4VmI3QkJiQjZ2azA4UHpzUzR1elNIaVZoTW13VDE1QmhkS1VLNTg4dmIwRTVNek1FcnVremRVck85YjIxSFc3YTZDMzh0d09FX3hjalJhbHlYUm5NeHVMUmgx?oc=5",
+   "source": "조선일보",
+   "kind": "interview",
+   "thumbnail": null,
+   "description": "",
+   "published": "2026-12-23T08:32:46Z",
+   "topics": [
+    "dram",
+    "industry"
+   ]
   },
   {
    "id": "dae1d1ec9faa",
@@ -1869,17 +1883,6 @@
    "topics": [
     "dram"
    ]
-  },
-  {
-   "id": "80506b158faa",
-   "title": "Silicon Valley Walks the Jagged Edge",
-   "url": "https://www.youtube.com/watch?v=gADulYiRSww",
-   "source": "Asianometry",
-   "kind": "video",
-   "thumbnail": "https://i4.ytimg.com/vi/gADulYiRSww/hqdefault.jpg",
-   "description": "Links: - Patreon (Support the channel directly!): https://www.patreon.com/Asianometry - X: https://twitter.com/asianometry - Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/ - LinkedIn (feel free to connect):…",
-   "published": "2026-10-30T14:00:40Z",
-   "topics": []
   }
  ],
  "courses": [
