@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-31T07:11:07Z",
+ "updated": "2026-12-31T20:18:00Z",
  "items": [
+  {
+   "id": "20dbb493433e",
+   "title": "SK hynix Presents Its Technology Vision at Supercomputing 2026",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZGh2bkNTU2J3Qkg4ajBXb29QcEdjSFYyM3l2WnF2dE43aTBCZzNSR3ZxRE9RZE5IVFN4WmN5dHJQWktnVkdlZEdNM21VUmdoWGg4cWZTb3BIRjZqMVRBSjQwdHRYWTAxZjJ6RFJJRm02d092QTBCVWdHR1VscHdUbEk5aFotXzdzNjZKVFJqNjNEQTJKQ2c?oc=5",
+   "source": "SK hynix",
+   "kind": "interview",
+   "thumbnail": null,
+   "description": "",
+   "published": "2026-12-30T22:45:32Z",
+   "topics": []
+  },
   {
    "id": "30b7218deb5d",
    "title": "SK hynix Presents Its Next-Generation AI Infrastructure Vision at OCP Global Summit 2026",
@@ -59,7 +70,7 @@
   {
    "id": "0ab5cb2859a6",
    "title": "Different AI services require different ‘optimal memory’ solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zbTQzcURpUEwtSXd5ZFdMZTJxTHoyc2k5bmhSVzBEbmZNVUtqVnBpUVNWMWpmV1IwVzU0ZFhVM3B4YXE0bEhKcXZEUWVLNDBmSE5yVjlOb1M4Rk1PSzFLa1B3?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfZFJhaXJVNm9vV285OWx1aWJHQ1NLLTdWS2ktRWNmbkQzUk9KeGZWNDVMdXhWNUFYTmlCdk16VWtOZzIxbWRhTzM4bWlaOEdIOUxlYmU3Z2VxbUg1em9UdFVB?oc=5",
    "source": "SK hynix",
    "kind": "interview",
    "thumbnail": null,
@@ -1855,17 +1866,6 @@
    "thumbnail": "https://i2.ytimg.com/vi/y5YKL75e78Y/hqdefault.jpg",
    "description": "Links: - Patreon (Support the channel directly!): https://www.patreon.com/Asianometry - X: https://twitter.com/asianometry - Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/ - LinkedIn (feel free to connect):…",
    "published": "2026-11-01T23:40:14Z",
-   "topics": []
-  },
-  {
-   "id": "67a5ea053167",
-   "title": "The Datacenter Backlash Goes Bipartisan: Next Week's Midterms and the 2028 Buildout",
-   "url": "https://newsletter.semianalysis.com/p/the-datacenter-backlash-goes-bipartisan",
-   "source": "SemiAnalysis",
-   "kind": "article",
-   "thumbnail": null,
-   "description": "2027 is largely locked in. 2028 is less secure: a prolonged Texas permit freeze is now the biggest single risk to the US buildout, and both parties are running on tighter rules",
-   "published": "2026-11-01T18:40:45Z",
    "topics": []
   }
  ],
