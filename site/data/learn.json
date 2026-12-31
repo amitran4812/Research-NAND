@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-30T20:03:54Z",
+ "updated": "2026-12-31T07:11:07Z",
  "items": [
+  {
+   "id": "30b7218deb5d",
+   "title": "SK hynix Presents Its Next-Generation AI Infrastructure Vision at OCP Global Summit 2026",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRWlQOE9OdmdxVFRnQXIwVnNUQTNkTEE5UnVEVUxabV94NGU0MXBTZVN6OFV0NEhZTC05aWJkQUN4VEhuNUI1Z2ZYQ2ZGWHBfZUVlQU1tZ282aDk2anE1bWtDTWpPNmgwOWlIdWV6WUpLUlhibUFpbnVkZGFTZmEwdDNVcVVXYVRVRWpBTTQtTm1wM2NWZXc4Z2lxSVlpMEstRUR1cFdwTmFpdC12RTR3eWZJREFrQjVV?oc=5",
+   "source": "SK hynix",
+   "kind": "interview",
+   "thumbnail": null,
+   "description": "",
+   "published": "2026-12-30T19:15:34Z",
+   "topics": []
+  },
   {
    "id": "0f5293166fd0",
    "title": "Google’s AI chip production to approach Nvidia’s next year",
@@ -288,20 +299,6 @@
    "thumbnail": null,
    "description": "",
    "published": "2026-12-17T08:00:00Z",
-   "topics": [
-    "dram",
-    "vlsi"
-   ]
-  },
-  {
-   "id": "0ab5cb2859a6",
-   "title": "Different AI services require different ‘optimal memory’ solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vRmg2WUdBV3ZscmJubFZKbnFCdDZ6NTIyR3NnLWYyQjZNT2pMclVUQWVTMVlSM2lVZTQzWFl2TEszX3lhdjFiLWE1Y1VRVHlDaEtveEc3QzBaaGZnV1E0?oc=5",
-   "source": "SK hynix",
-   "kind": "interview",
-   "thumbnail": null,
-   "description": "",
-   "published": "2026-12-17T05:56:05Z",
    "topics": [
     "dram",
     "vlsi"
@@ -1870,30 +1867,6 @@
    "description": "2027 is largely locked in. 2028 is less secure: a prolonged Texas permit freeze is now the biggest single risk to the US buildout, and both parties are running on tighter rules",
    "published": "2026-11-01T18:40:45Z",
    "topics": []
-  },
-  {
-   "id": "c3668905da12",
-   "title": "A $300,000 Computer Pushed TCS Into Exports",
-   "url": "https://www.youtube.com/shorts/TTGOXA5OgY4",
-   "source": "Asianometry",
-   "kind": "video",
-   "thumbnail": "https://i1.ytimg.com/vi/TTGOXA5OgY4/hqdefault.jpg",
-   "description": "Links: - Patreon (Support the channel directly!): https://www.patreon.com/Asianometry - X: https://twitter.com/asianometry - Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/ - LinkedIn (feel free to connect):…",
-   "published": "2026-11-01T07:00:31Z",
-   "topics": []
-  },
-  {
-   "id": "d8d8dddbf79c",
-   "title": "OpenAI CEO Altman Pours Cold Water on Local AI: 'DRAM Is More Efficient Concentrated in Data Centers'",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DTEFUaEVGdTBOOUVBOGtKS2M0d2lkRGVTZmplNjVZcFdrX0M0WURJRUg1c0RNRy1pdDMybENRWV9mOHlRdmtEUHNsdDRKbHI5VUU4d3YzM3piRkJZTjNLNk5tdTI5c2dGUkwzUEI1M1lsUEhJbnc?oc=5",
-   "source": "BigGo Finance",
-   "kind": "interview",
-   "thumbnail": null,
-   "description": "",
-   "published": "2026-11-01T07:00:00Z",
-   "topics": [
-    "dram"
-   ]
   }
  ],
  "courses": [
