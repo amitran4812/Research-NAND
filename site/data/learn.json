@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:18:00Z",
+ "updated": "2027-01-01T07:36:29Z",
  "items": [
   {
    "id": "20dbb493433e",
@@ -32,6 +32,17 @@
    "thumbnail": null,
    "description": "",
    "published": "2026-12-30T04:51:00Z",
+   "topics": []
+  },
+  {
+   "id": "f7b091946603",
+   "title": "OpenAI CRO: ‘Nobel Prize-Level AI Within 2 Years’ — The Era of Long-Term Memory Is Next",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BMXZVaG9FLUFwMDExUHY5SDNKUGN3N1o3dlB4V2cweUE2WmJZV0Q1eHdkMnZPZmdndmJCMmQ2d18zZEdOYkNpMVNES2ViTDd6XzAwYmoxNm53azlMM0VPNmR4ZHRMQ3pyWE5NaWRra1FSRkIwWmc?oc=5",
+   "source": "BigGo Finance",
+   "kind": "interview",
+   "thumbnail": null,
+   "description": "",
+   "published": "2026-12-29T10:51:58Z",
    "topics": []
   },
   {
@@ -1834,39 +1845,6 @@
    "topics": [
     "industry"
    ]
-  },
-  {
-   "id": "c2ee97472f42",
-   "title": "GDPx: Measuring Frontier Model Capabilities Across the Most Valuable Domains",
-   "url": "https://newsletter.semianalysis.com/p/gdpx-measuring-frontier-model-capabilities",
-   "source": "SemiAnalysis",
-   "kind": "article",
-   "thumbnail": null,
-   "description": "A frontier benchmark spanning RSI, hardware design, cyber, bio, finance, legal, quant trading, chip design, software engineering, materials science, and alignment",
-   "published": "2026-11-02T01:51:42Z",
-   "topics": []
-  },
-  {
-   "id": "03dff39ff109",
-   "title": "What was OpenAI CEO Sam Altman's intention when he said that 'RAM (memory) is better stored in data centers than owned by individuals'?",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1lRktHQjBuQldYX0xQWEVEQTBHRnQwUDNkTTB3TDZjNDZUcDhTSjlBM3RMRm9ibzdRSlpoUHN4T0JQNUNjU21GS2NSaGRYSnRlVWNlQ3pLN2lxOGZUUlhuV1hBdk1EOEVlLVJDUWFacnREajRNRkVLcHFFUHhBZw?oc=5",
-   "source": "GIGAZINE",
-   "kind": "interview",
-   "thumbnail": null,
-   "description": "",
-   "published": "2026-11-02T01:46:00Z",
-   "topics": []
-  },
-  {
-   "id": "8b58adb3daf7",
-   "title": "The Rise of GLM and China’s Zhipu AI",
-   "url": "https://www.youtube.com/watch?v=y5YKL75e78Y",
-   "source": "Asianometry",
-   "kind": "video",
-   "thumbnail": "https://i2.ytimg.com/vi/y5YKL75e78Y/hqdefault.jpg",
-   "description": "Links: - Patreon (Support the channel directly!): https://www.patreon.com/Asianometry - X: https://twitter.com/asianometry - Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/ - LinkedIn (feel free to connect):…",
-   "published": "2026-11-01T23:40:14Z",
-   "topics": []
   }
  ],
  "courses": [
