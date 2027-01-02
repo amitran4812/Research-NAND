@@ -1,6 +1,28 @@
 {
- "updated": "2027-01-01T20:35:06Z",
+ "updated": "2027-01-02T07:04:32Z",
  "items": [
+  {
+   "id": "adfba74bd745",
+   "title": "Abacus Semiconductor",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBuTnhVTHJLVzd0S0ZRaDE0ZmZGNXdGSDhJbTJSWnZsRlhrZW93cXFRZlZYZzdzaVV1bk5FSl94RnQ0VXR1dzQwUHg0SmxwRVJlTUE?oc=5",
+   "source": "yespress.io",
+   "kind": "interview",
+   "thumbnail": null,
+   "description": "",
+   "published": "2027-01-01T23:49:36Z",
+   "topics": []
+  },
+  {
+   "id": "996a105bc1c8",
+   "title": "Axel Kloth - Founder, President and CEO, Abacus Semiconductor",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9mYWx3R1B3OEFJdDB5RDIzYUNZWGt3bWZ4eXZNNERtRjJ5U1BWVy1yUUVWOXNPTW4wRzBSWjJrbjN6M21h?oc=5",
+   "source": "yespress.io",
+   "kind": "interview",
+   "thumbnail": null,
+   "description": "",
+   "published": "2027-01-01T04:18:29Z",
+   "topics": []
+  },
   {
    "id": "20dbb493433e",
    "title": "SK hynix Presents Its Technology Vision at Supercomputing 2026",
@@ -164,7 +186,7 @@
    "kind": "interview",
    "thumbnail": null,
    "description": "",
-   "published": "2026-12-22T23:49:54Z",
+   "published": "2026-12-23T08:00:00Z",
    "topics": []
   },
   {
@@ -1821,17 +1843,6 @@
    "topics": [
     "industry"
    ]
-  },
-  {
-   "id": "b09ac21494ae",
-   "title": "The Special Antibiotic Collected in Indonesia",
-   "url": "https://www.youtube.com/shorts/9LMvGwOT1a0",
-   "source": "Asianometry",
-   "kind": "video",
-   "thumbnail": "https://i2.ytimg.com/vi/9LMvGwOT1a0/hqdefault.jpg",
-   "description": "Links: - Patreon (Support the channel directly!): https://www.patreon.com/Asianometry - X: https://twitter.com/asianometry - Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/ - LinkedIn (feel free to connect):…",
-   "published": "2026-11-03T04:00:28Z",
-   "topics": []
   }
  ],
  "courses": [
